@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com;">
+    <title>MSc Astrophysik - Module Overview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .filters {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .filter-section {
+            margin-bottom: 15px;
+        }
+
+        .filter-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .filter-section h4 {
+            margin-bottom: 10px;
+            color: #495057;
+            font-size: 0.9em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 20px;
+            background: #e9ecef;
+            color: #495057;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            background: #dee2e6;
+        }
+
+        .filter-btn.active {
+            background: #007bff;
+            color: white;
+        }
+
+        .modules-container {
+            padding: 30px;
+        }
+
+        .module-group {
+            margin-bottom: 40px;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .module-group-header {
+            padding: 20px;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+
+        .module-group-header.elective-840 {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+        }
+
+        .module-group-header.elective-850 {
+            background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+        }
+
+        .module-group-header.required {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+        }
+
+        .module-group-header.thesis {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+        }
+
+        .course-box {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border-left: 4px solid #007bff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .course-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(0,123,255,0.3), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+
+        .course-box:hover::before {
+            transform: translateX(100%);
+        }
+
+        .course-box:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+        }
+
+        .course-box.elective-840 {
+            border-left-color: #e74c3c;
+        }
+
+        .course-box.elective-840::before {
+            background: linear-gradient(90deg, transparent, rgba(231,76,60,0.3), transparent);
+        }
+
+        .course-box.elective-850 {
+            border-left-color: #9b59b6;
+        }
+
+        .course-box.elective-850::before {
+            background: linear-gradient(90deg, transparent, rgba(155,89,182,0.3), transparent);
+        }
+
+        .course-box.required {
+            border-left-color: #27ae60;
+        }
+
+        .course-box.required::before {
+            background: linear-gradient(90deg, transparent, rgba(39,174,96,0.3), transparent);
+        }
+
+        .course-box.thesis {
+            border-left-color: #f39c12;
+        }
+
+        .course-box.thesis::before {
+            background: linear-gradient(90deg, transparent, rgba(243,156,18,0.3), transparent);
+        }
+
+        .course-code {
+            font-size: 1.1em;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .course-title {
+            font-size: 1.05em;
+            color: #495057;
+            margin-bottom: 16px;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+
+        .course-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+
+        .course-ects {
+            background: linear-gradient(135deg, #e9ecef 0%, #f8f9fa 100%);
+            padding: 6px 12px;
+            border-radius: 16px;
+            font-weight: 600;
+            color: #495057;
+            border: 1px solid #dee2e6;
+        }
+
+        .course-semester {
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 3% auto;
+            padding: 0;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 900px;
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px 40px;
+            border-radius: 20px 20px 0 0;
+            position: relative;
+        }
+
+        .modal-header h2 {
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 1.8em;
+        }
+
+        .modal-header .module-code {
+            opacity: 0.85;
+            font-size: 1.1em;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .modal-body {
+            padding: 40px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .modal-section {
+            margin-bottom: 35px;
+        }
+
+        .modal-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .modal-section h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .info-field {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+
+        .field-title {
+            color: #2c3e50;
+            margin: 0 0 10px 0;
+            font-size: 1.1em;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+
+        .field-content {
+            color: #495057;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            font-size: 0.95em;
+        }
+
+        .close {
+            color: rgba(255,255,255,0.7);
+            float: right;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            right: 25px;
+            top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .close:hover {
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .content-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .content-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #f1f1f1;
+        }
+
+        .content-list li:last-child {
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            .courses-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .course-box {
+                padding: 20px;
+            }
+
+            .course-title {
+                font-size: 0.95em;
+            }
+
+            .modal-content {
+                margin: 5% auto;
+                width: 95%;
+            }
+
+            .modal-header {
+                padding: 25px 30px;
+            }
+
+            .modal-body {
+                padding: 30px 25px;
+            }
+
+            .info-field {
+                padding: 16px;
+            }
+        }
+        .copy-modulos-btn {
+            background: #6c757d; color: white; border: none; padding: 10px 20px;
+            border-radius: 25px; font-size: 0.9em; cursor: pointer; transition: background 0.2s;
+        }
+        .copy-modulos-btn:hover { background: #5a6268; }
+    </style>
+</head>
+<body>
+    <div style="display:flex; gap:16px; justify-content:center; align-items:center; flex-wrap:wrap; margin:32px 0 16px 0;">
+        <a href="../../index.html" style="background:#2c3e50;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">Inicio</a>
+        <a href="https://www.physik-astro.uni-bonn.de/en/studying/degree-programs/master-of-science-in-astrophysics" target="_blank" style="background:#e65100;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(230,81,0,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">Pagina Oficial</a>
+        <a href="planificador.html" style="background:#27ae60;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(39,174,96,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">Planificador</a>
+        <button type="button" id="copy-modulos-btn" class="copy-modulos-btn">Copiar modulos.md</button>
+    </div>
+    <div class="container">
+        <div class="header">
+            <h1>MSc Astrophysik</h1>
+            <p>Universität Bonn - Master Program</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="total-modules">0</div>
+                <div class="stat-label">Total Modules</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="required-modules">0</div>
+                <div class="stat-label">Required</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="elective-modules">0</div>
+                <div class="stat-label">Elective</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="total-ects">0</div>
+                <div class="stat-label">Total ECTS</div>
+            </div>
+        </div>
+
+        <div class="filters">
+            <div class="filter-section">
+                <h4>Module Type</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" data-category="type">All Modules</button>
+                    <button class="filter-btn" data-filter="required" data-category="type">Required</button>
+                    <button class="filter-btn" data-filter="elective" data-category="type">Elective</button>
+                    <button class="filter-btn" data-filter="thesis" data-category="type">Thesis</button>
+                </div>
+            </div>
+            <div class="filter-section">
+                <h4>Semester</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" data-category="semester">All Semesters</button>
+                    <button class="filter-btn" data-filter="1st" data-category="semester">1st Semester</button>
+                    <button class="filter-btn" data-filter="2nd" data-category="semester">2nd Semester</button>
+                    <button class="filter-btn" data-filter="3rd" data-category="semester">3rd Semester</button>
+                    <button class="filter-btn" data-filter="4th" data-category="semester">4th Semester</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modules-container" id="modules-container">
+            <!-- Module groups will be dynamically generated here -->
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2 id="modal-title">Module Title</h2>
+                <div class="module-code" id="modal-code">Module Code</div>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be dynamically generated here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let modulesData = [];
+        let currentFilters = {
+            type: 'all',
+            semester: 'all'
+        };
+        let currentModalIndex = null;
+        let currentModalCourses = null;
+        let currentSectionId = null;
+
+        // Module structure for Bonn MSc Astrophysics
+        const moduleStructure = {
+            'physics601': {
+                name: 'Advanced Laboratory Course',
+                type: 'required',
+                semester: '1st',
+                courses: ['physics601']
+            },
+            'astro608': {
+                name: 'Theoretical Astrophysics',
+                type: 'required',
+                semester: '1st',
+                courses: ['astro608']
+            },
+            'astro810': {
+                name: 'Compulsory Astrophysics I',
+                type: 'required',
+                semester: '1st',
+                courses: ['astro811', 'astro812']
+            },
+            'astro820': {
+                name: 'Compulsory Astrophysics II',
+                type: 'required',
+                semester: '2nd',
+                courses: ['astro821', 'astro822']
+            },
+            'astro830': {
+                name: 'Seminar: Astrophysics',
+                type: 'required',
+                semester: '2nd',
+                courses: ['astro830']
+            },
+            'astro840': {
+                name: 'Elective Advanced Lectures: Observational Astronomy',
+                type: 'elective-840',
+                semester: '2nd',
+                courses: ['astro831', 'astro841', 'astro842', 'astro843', 'astro845', 'astro846', 'astro847', 'astro848', 'astro849', 'astro8401', 'astro8402', 'astro8403', 'astro8404', 'astro8405']
+            },
+            'astro850': {
+                name: 'Elective Advanced Lectures: Modern Astrophysics',
+                type: 'elective-850',
+                semester: '2nd',
+                courses: ['astro831', 'astro851', 'astro852', 'astro8531', 'astro854', 'astro856', 'astro857', 'astro858', 'astro859', 'astro8501', 'astro8502', 'astro8503', 'astro8504', 'astro8505', 'astro8506', 'astro8507', 'astro8508']
+            },
+            'astro940': {
+                name: 'Scientific Exploration of the Master Thesis Topic',
+                type: 'thesis',
+                semester: '3rd',
+                courses: ['astro940']
+            },
+            'astro950': {
+                name: 'Methods and Project Planning',
+                type: 'thesis',
+                semester: '3rd',
+                courses: ['astro950']
+            },
+            'astro960': {
+                name: 'Master Thesis',
+                type: 'thesis',
+                semester: '4th',
+                courses: ['astro960']
+            }
+        };
+
+        // Course information - REMOVED: All information will come from JSON
+        // const courseInfo = { ... } - DELETED
+
+        async function loadModules() {
+            try {
+                const response = await fetch('MSc Astrophysik.json');
+                const data = await response.json();
+                
+                // Process the JSON data to match our structure
+                modulesData = processModuleData(data);
+                
+                displayModules();
+                updateStats();
+            } catch (error) {
+                console.error('Error loading modules:', error);
+                // If JSON loading fails, show error
+                modulesData = [];
+                displayModules();
+                updateStats();
+            }
+        }
+
+        function processModuleData(data) {
+            // Create a structured array from JSON data
+            const processedData = [];
+            const seenCourses = new Set(); // Para evitar duplicados
+            
+            if (!data.modules) {
+                return processedData;
+            }
+            
+            data.modules.forEach(module => {
+                // Handle modules with course object
+                if (module.course) {
+                    const courseKey = module.course.courseNo;
+                    if (courseKey && !seenCourses.has(courseKey)) {
+                        seenCourses.add(courseKey);
+                        
+                        // Filtrar cursos no válidos
+                        if (isValidCourse(module.course)) {
+                            processedData.push({
+                                moduleCode: module.moduleNo || '',
+                                courseCode: module.course.courseNo || '',
+                                moduleName: module.title || '',
+                                courseTitle: module.course.title || '',
+                                type: getTypeFromCategory(module.category || ''),
+                                semester: getSemesterFromString(module.course.semester || ''),
+                                ects: module.course.cp || 0,
+                                moduleGroup: module.moduleNo || ''
+                            });
+                        }
+                    }
+                }
+                // Handle modules with elements array
+                else if (module.elements && Array.isArray(module.elements)) {
+                    module.elements.forEach(element => {
+                        const courseKey = element.number;
+                        if (courseKey && element.title && !seenCourses.has(courseKey)) {
+                            seenCourses.add(courseKey);
+                            
+                            // Filtrar cursos no válidos
+                            if (isValidCourse(element)) {
+                                processedData.push({
+                                    moduleCode: module.moduleNo || '',
+                                    courseCode: element.number || '',
+                                    moduleName: module.title || '',
+                                    courseTitle: element.title || '',
+                                    type: getTypeFromCategory(module.category || ''),
+                                    semester: getSemesterFromString(element.semester || ''),
+                                    ects: element.creditPoints || 0,
+                                    moduleGroup: module.moduleNo || ''
+                                });
+                            }
+                        }
+                    });
+                }
+            });
+            
+            return processedData;
+        }
+
+        function isValidCourse(course) {
+            // Filtrar cursos que no son cursos reales
+            const invalidPatterns = [
+                'astro84*',
+                'astro85*', 
+                'see catalogue',
+                'Selected 84* courses from catalogue',
+                'Selected 85* courses from catalogue',
+                'Astrophysics Courses from Cologne marked',
+                'Also possible classes from M.Sc. in Physics',
+                'Active Galactic Nuclei (OA)',
+                'Methods of Experimental Astrophysics (OA)',
+                'The Fourier-Transform and its Applications (OA)',
+                'Astrophysics II (MA)',
+                'Star Formation (MA)',
+                'Galaxy Dynamics (MA)'
+            ];
+            
+            const title = course.title || '';
+            const number = course.number || course.courseNo || '';
+            
+            // Verificar si el título o número contiene patrones inválidos
+            for (const pattern of invalidPatterns) {
+                if (title.includes(pattern) || number.includes(pattern)) {
+                    return false;
+                }
+            }
+            
+            // Verificar que tenga información mínima válida
+            return title.trim() !== '' && number.trim() !== '';
+        }
+
+        function getTypeFromCategory(category) {
+            if (!category) return 'unknown';
+            const lowerCategory = category.toLowerCase();
+            if (lowerCategory.includes('required') || lowerCategory.includes('compulsory')) return 'required';
+            if (lowerCategory.includes('elective')) return 'elective';
+            if (lowerCategory.includes('thesis')) return 'thesis';
+            return 'unknown';
+        }
+
+        function getSemesterFromString(semesterStr) {
+            if (!semesterStr) return 'unknown';
+            const lowerSemester = semesterStr.toLowerCase();
+            if (lowerSemester.includes('1') || lowerSemester.includes('first') || lowerSemester.includes('wt')) return '1st';
+            if (lowerSemester.includes('2') || lowerSemester.includes('second') || lowerSemester.includes('st')) return '2nd';
+            if (lowerSemester.includes('3') || lowerSemester.includes('third')) return '3rd';
+            if (lowerSemester.includes('4') || lowerSemester.includes('fourth')) return '4th';
+            return 'unknown';
+        }
+
+        function updateStats() {
+            const total = modulesData.length;
+            const required = modulesData.filter(m => m.type === 'required').length;
+            const elective = modulesData.filter(m => m.type.startsWith('elective')).length;
+            const thesis = modulesData.filter(m => m.type === 'thesis').length;
+            
+            const totalECTS = modulesData.reduce((sum, module) => sum + (module.ects || 0), 0);
+
+            // Verificar que los elementos existan antes de actualizar
+            const totalModulesEl = document.getElementById('total-modules');
+            const requiredModulesEl = document.getElementById('required-modules');
+            const electiveModulesEl = document.getElementById('elective-modules');
+            const totalEctsEl = document.getElementById('total-ects');
+
+            if (totalModulesEl) totalModulesEl.textContent = total;
+            if (requiredModulesEl) requiredModulesEl.textContent = required;
+            if (electiveModulesEl) electiveModulesEl.textContent = elective;
+            if (totalEctsEl) totalEctsEl.textContent = totalECTS;
+        }
+
+        function displayModules() {
+            const container = document.getElementById('modules-container');
+            container.innerHTML = '';
+
+            // Group modules by their module group
+            const moduleGroups = {};
+            modulesData.forEach(module => {
+                if (!moduleGroups[module.moduleGroup]) {
+                    moduleGroups[module.moduleGroup] = [];
+                }
+                moduleGroups[module.moduleGroup].push(module);
+            });
+
+            // Create module groups
+            Object.entries(moduleGroups).forEach(([moduleCode, courses]) => {
+                const moduleInfo = moduleStructure[moduleCode];
+                if (!moduleInfo) return;
+
+                const filteredCourses = courses.filter(course => {
+                    // Check type filter
+                    if (currentFilters.type !== 'all') {
+                        if (currentFilters.type === 'elective' && !course.type.startsWith('elective')) return false;
+                        if (currentFilters.type === 'required' && course.type !== 'required') return false;
+                        if (currentFilters.type === 'thesis' && course.type !== 'thesis') return false;
+                    }
+                    
+                    // Check semester filter
+                    if (currentFilters.semester !== 'all' && course.semester !== currentFilters.semester) {
+                        return false;
+                    }
+                    
+                    return true;
+                });
+
+                if (filteredCourses.length === 0) return;
+
+                const moduleGroup = document.createElement('div');
+                moduleGroup.className = 'module-group';
+                
+                const header = document.createElement('div');
+                header.className = `module-group-header ${moduleInfo.type}`;
+                header.style.cursor = 'pointer'; // Hacer que parezca clickeable
+                header.onclick = () => showModuleInfo(moduleCode, moduleInfo, filteredCourses);
+                header.innerHTML = `
+                    <strong>${moduleCode}</strong> - ${moduleInfo.name}
+                    <div style="font-size: 0.8em; opacity: 0.8; margin-top: 5px;">
+                        ${moduleInfo.semester} Semester • ${filteredCourses.length} courses
+                    </div>
+                `;
+                
+                const coursesGrid = document.createElement('div');
+                coursesGrid.className = 'courses-grid';
+                
+                filteredCourses.forEach((course, index) => {
+                    const courseBox = document.createElement('div');
+                    courseBox.className = `course-box ${course.type}`;
+                    courseBox.onclick = (e) => {
+                        e.stopPropagation(); // Evitar que se propague al header
+                        showModuleDetails(course, index, filteredCourses);
+                    };
+                    
+                    courseBox.innerHTML = `
+                        <div class="course-code">${course.courseCode}</div>
+                        <div class="course-title">${course.courseTitle}</div>
+                        <div class="course-details">
+                            <span class="course-ects">${course.ects} CP</span>
+                            <span class="course-semester">${course.semester}</span>
+                        </div>
+                    `;
+                    
+                    coursesGrid.appendChild(courseBox);
+                });
+                
+                moduleGroup.appendChild(header);
+                moduleGroup.appendChild(coursesGrid);
+                container.appendChild(moduleGroup);
+            });
+        }
+
+        async function showModuleInfo(moduleCode, moduleInfo, courses) {
+            const modal = document.getElementById('moduleModal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalCode = document.getElementById('modal-code');
+            const modalBody = document.getElementById('modal-body');
+
+            modalTitle.textContent = moduleInfo.name;
+            modalCode.textContent = moduleCode;
+
+            // Buscar la info del módulo en el JSON
+            let detailedInfo = null;
+            try {
+                const response = await fetch('MSc Astrophysik.json');
+                const data = await response.json();
+                if (data.modules) {
+                    detailedInfo = data.modules.find(module => module.moduleNo === moduleCode);
+                }
+            } catch (error) {
+                console.log('Could not load detailed info from JSON:', error);
+            }
+
+            let bodyHTML = '';
+
+            if (detailedInfo) {
+                // Mostrar información del módulo (excluyendo course y elements)
+                const moduleInfo = { ...detailedInfo };
+                delete moduleInfo.course;
+                delete moduleInfo.elements;
+                
+                const moduleFields = Object.entries(moduleInfo).filter(([key, value]) => 
+                    value !== undefined && value !== null && value !== ''
+                );
+                
+                if (moduleFields.length > 0) {
+                    bodyHTML += `<div class="modal-section"><h3>Module Information</h3>`;
+                    moduleFields.forEach(([key, value]) => {
+                        bodyHTML += `
+                            <div class="info-field">
+                                <h4 class="field-title">${key}</h4>
+                                <div class="field-content">${value}</div>
+                            </div>
+                        `;
+                    });
+                    bodyHTML += `</div>`;
+                }
+
+                // Mostrar lista de cursos del módulo
+                if (courses.length > 0) {
+                    bodyHTML += `<div class="modal-section"><h3>Courses in this Module</h3>`;
+                    courses.forEach(course => {
+                        bodyHTML += `
+                            <div class="info-field">
+                                <h4 class="field-title">${course.courseCode}</h4>
+                                <div class="field-content">${course.courseTitle} (${course.ects} CP)</div>
+                            </div>
+                        `;
+                    });
+                    bodyHTML += `</div>`;
+                }
+            } else {
+                bodyHTML = `<div style="padding: 30px; color: #c00; font-weight: bold;">No module data found in JSON.</div>`;
+            }
+
+            modalBody.innerHTML = bodyHTML;
+            modal.style.display = 'block';
+        }
+
+        async function showModuleDetails(course, index = null, filteredCourses = null, sectionId = null) {
+            const modal = document.getElementById('moduleModal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalCode = document.getElementById('modal-code');
+            const modalBody = document.getElementById('modal-body');
+
+            // Guardar el índice y la lista de cursos actuales
+            if (filteredCourses) {
+                currentModalCourses = filteredCourses;
+            }
+            if (index !== null) {
+                currentModalIndex = index;
+            }
+            if (sectionId !== null) {
+                currentSectionId = sectionId;
+            }
+
+            modalTitle.textContent = course.courseTitle;
+            modalCode.textContent = course.courseCode;
+
+            // Buscar la info literal del JSON
+            let detailedInfo = null;
+            try {
+                const response = await fetch('MSc Astrophysik.json');
+                const data = await response.json();
+                if (data.modules) {
+                    detailedInfo = data.modules.find(module => {
+                        // Buscar por courseNo si el módulo tiene un objeto course
+                        if (module.course && module.course.courseNo === course.courseCode) {
+                            return true;
+                        }
+                        // Buscar en elements si el módulo tiene elements
+                        if (module.elements) {
+                            return module.elements.some(element => 
+                                element.number === course.courseCode || 
+                                element.title === course.courseTitle
+                            );
+                        }
+                        return false;
+                    });
+                }
+            } catch (error) {
+                console.log('Could not load detailed info from JSON:', error);
+            }
+
+            let bodyHTML = '';
+
+            // Mostrar solo los campos que existen literalmente en el JSON
+            if (detailedInfo) {
+                // Si el módulo tiene un objeto 'course', mostrar la información del course
+                if (detailedInfo.course) {
+                    const courseInfo = detailedInfo.course;
+                    bodyHTML += `<div class="modal-section"><h3>Course Information</h3>`;
+                    Object.entries(courseInfo).forEach(([key, value]) => {
+                        if (value !== undefined && value !== null && value !== '') {
+                            bodyHTML += `
+                                <div class="info-field">
+                                    <h4 class="field-title">${key}</h4>
+                                    <div class="field-content">${value}</div>
+                                </div>
+                            `;
+                        }
+                    });
+                    bodyHTML += `</div>`;
+                } 
+                // Si el módulo tiene 'elements', buscar el elemento específico
+                else if (detailedInfo.elements) {
+                    const element = detailedInfo.elements.find(el => 
+                        el.number === course.courseCode || 
+                        el.title === course.courseTitle
+                    );
+                    
+                    if (element) {
+                        bodyHTML += `<div class="modal-section"><h3>Course Information</h3>`;
+                        Object.entries(element).forEach(([key, value]) => {
+                            if (value !== undefined && value !== null && value !== '') {
+                                bodyHTML += `
+                                    <div class="info-field">
+                                        <h4 class="field-title">${key}</h4>
+                                        <div class="field-content">${value}</div>
+                                    </div>
+                                `;
+                            }
+                        });
+                        bodyHTML += `</div>`;
+                    }
+                }
+                
+                // Mostrar información del módulo si existe (excluyendo course y elements)
+                const moduleInfo = { ...detailedInfo };
+                delete moduleInfo.course;
+                delete moduleInfo.elements;
+                
+                const moduleFields = Object.entries(moduleInfo).filter(([key, value]) => 
+                    value !== undefined && value !== null && value !== ''
+                );
+                
+                if (moduleFields.length > 0) {
+                    bodyHTML += `<div class="modal-section"><h3>Module Information</h3>`;
+                    moduleFields.forEach(([key, value]) => {
+                        bodyHTML += `
+                            <div class="info-field">
+                                <h4 class="field-title">${key}</h4>
+                                <div class="field-content">${value}</div>
+                            </div>
+                        `;
+                    });
+                    bodyHTML += `</div>`;
+                }
+            } else {
+                bodyHTML = `<div style="padding: 30px; color: #c00; font-weight: bold;">No data found in JSON for this course/module.</div>`;
+            }
+
+            modalBody.innerHTML = bodyHTML;
+            modal.style.display = 'block';
+
+            // Scroll automático a la sección activa (si aplica)
+            if (currentSectionId) {
+                const section = document.getElementById('section-' + currentSectionId);
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        function getTypeDisplayName(type) {
+            switch(type) {
+                case 'required': return 'Required Module';
+                case 'elective-840': return 'Elective - Observational Astronomy';
+                case 'elective-850': return 'Elective - Modern Astrophysics';
+                case 'thesis': return 'Thesis Module';
+                default: return type;
+            }
+        }
+
+        function setCurrentSection(sectionId) {
+            currentSectionId = sectionId;
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            loadModules();
+            
+            // Filter button event listeners
+            document.querySelectorAll('.filter-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const filterType = this.getAttribute('data-category');
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Update active button
+                    document.querySelectorAll(`[data-category="${filterType}"]`).forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                    
+                    // Update current filters
+                    currentFilters[filterType] = filterValue;
+                    
+                    // Re-display modules
+                    displayModules();
+                });
+            });
+            
+            // Modal close button
+            document.querySelector('.close').addEventListener('click', function() {
+                document.getElementById('moduleModal').style.display = 'none';
+            });
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                const modal = document.getElementById('moduleModal');
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+
+        // Navegación por teclado
+        window.addEventListener('keydown', function(event) {
+            const modal = document.getElementById('moduleModal');
+            if (modal.style.display !== 'block') return;
+            if (!currentModalCourses || currentModalIndex === null) return;
+
+            if (event.key === 'ArrowRight') {
+                // Siguiente curso
+                let nextIndex = currentModalIndex + 1;
+                if (nextIndex >= currentModalCourses.length) nextIndex = 0;
+                showModuleDetails(currentModalCourses[nextIndex], nextIndex, currentModalCourses, currentSectionId);
+                event.preventDefault();
+            } else if (event.key === 'ArrowLeft') {
+                // Curso anterior
+                let prevIndex = currentModalIndex - 1;
+                if (prevIndex < 0) prevIndex = currentModalCourses.length - 1;
+                showModuleDetails(currentModalCourses[prevIndex], prevIndex, currentModalCourses, currentSectionId);
+                event.preventDefault();
+            }
+        });
+        document.getElementById('copy-modulos-btn').onclick = function copyModulosMd() {
+            fetch('modulos.md').then(r => r.text()).then(t => navigator.clipboard.writeText(t)).then(() => {
+                var b = document.getElementById('copy-modulos-btn'); var x = b.textContent; b.textContent = 'Copiado'; setTimeout(() => { b.textContent = x; }, 2000);
+            }).catch(() => alert('No se encontró modulos.md'));
+        };
+    </script>
+</body>
+</html>

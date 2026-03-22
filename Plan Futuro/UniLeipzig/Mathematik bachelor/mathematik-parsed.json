@@ -1,0 +1,1158 @@
+{
+  "studiengang": "Bachelor of Science Mathematik",
+  "universität": "Universität Leipzig",
+  "typ": "Bachelor of Science",
+  "dauer_semester": 6,
+  "ects_gesamt": 180,
+  "module": [
+    {
+      "code": "10-MAT-BM001",
+      "title_full": "Analysis 1",
+      "title_en": "Analysis 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM001",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Analysis 1\" (4SWS)\nÜbung \"Hörsaalübung Analysis 1\" (2SWS)\nÜbung \"Analysis 1\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Analysis 1\" können die Studierenden\ngrundlegende Begriffe der Analysis definieren. Sie können den axiomatischen\nAufbau der Analysis erklären. Die Studierenden kennen mathematische\nBeweisprinzipien und weisen dies nach, indem sie diese selbstständig auf\nProblemstellungen anwenden. Sie sind in der Lage, auch in kleinen Gruppen\nFragestellungen zu bearbeiten und zu diskutieren.\n\nWesentliche Inhalte sind:\n- Axiomatische Grundlagen der Analysis\n- Konvergenz und Grenzwerte\n- Reihen reeller und komplexer Zahlen\n- Stetigkeit und Differenzierbarkeit von Funktionen einer reellen Variablen\n- gleichmäßige Konvergenz, Taylorreihe\n- Integralbegriff, partielle Integration und Substitutionsformel\n- Potenzreihen\n- elementare Funktionen (auch in komplexen Zahlen), darunter\nExponentialfunktion und trigonometrische Funktionen, Eigenschaften elementarer\nFunktionen\nDie Prüfungsleistung im Modul ist unbenotet und wird mit bestanden oder nicht\nbestanden bewertet.",
+      "lehrformen": "• Vorlesung \"Analysis 1\" (4 SWS) = 60 h Präsenzzeit und 90 h Selbststudium =\n150 h\n• Übung \"Hörsaalübung Analysis 1\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Analysis 1\" (2 SWS) = 30 h Präsenzzeit und 45 h Selbststudium = 75 h",
+      "literaturangabe": "A. Deitmar: Analysis\nO. Forster: Analysis 1\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Analysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM003",
+      "title_full": "Lineare Algebra 1",
+      "title_en": "Lineare Algebra 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM003",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Lineare Algebra 1\" (4SWS)\nÜbung \"Hörsaalübung Lineare Algebra 1\" (2SWS)\nÜbung \"Lineare Algebra 1\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Lineare Algebra 1\" können die\nStudierenden grundlegenden algebraische Begriffe definieren. Sie können den\naxiomatisch deduktiven Aufbau der Mathematik erklären. Die Studierenden\nkennen mathematische Beweisprinzipien und weisen dies nach, indem sie diese\nselbstständig auf Problemstellungen anwenden. Sie sind in der Lage, auch in\nkleinen Gruppen Fragestellungen zu bearbeiten und zu diskutieren.\n\nWesentliche Inhalte sind:\n- mathematische Grundlagen (Aussagen- und Quantorenlogik, Abbildungen,\nÄquivalenzrelationen)\n- Grundbegriffe der Algebra (Gruppen, Ringe, Körper, Beispiele)\n- Vektorräume, Basen und Dimension, lineare Abbildungen\n- Grundlagen der Matrizentheorie, lineare Gleichungssysteme\n- Gaußsches Eliminationsverfahren, Determinanten, Polynome, Eigenwerte\n- Diagonalisierung von Endomorphismen\nDie Prüfungsleistung im Modul ist unbenotet und wird mit bestanden oder nicht\nbestanden bewertet.",
+      "lehrformen": "• Vorlesung \"Lineare Algebra 1\" (4 SWS) = 60 h Präsenzzeit und 90 h\nSelbststudium = 150 h\n• Übung \"Hörsaalübung Lineare Algebra 1\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Lineare Algebra 1\" (2 SWS) = 30 h Präsenzzeit und 45 h Selbststudium\n= 75 h",
+      "literaturangabe": "Siegfried Bosch: Lineare Algebra\nGerd Fischer: Lineare Algebra\nSerge Lang: Linear Algebra\nFalko Lorenz: Lineare Algebra I+II\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Algebra",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "12-PHY-BPEP1M",
+      "title_full": "Experimentalphysik 1 - Mechanik",
+      "title_en": "Experimentalphysik 1 - Mechanik",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BPEP1M",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 180 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Experimentalphysik 1 - Mechanik\" (4SWS)\nÜbung \"Experimentalphysik 1 - Mechanik\" (2SWS)\nE-Learning-Veranstaltung \"Mathematische Rechenmethoden in der\nPhysik\" (0SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden erfassen die grundlegenden Begriffe, Phänomene und Konzepte\nder Mechanik und beherrschen grundlegende Rechenmethoden der Physik. Nach\naktiver Teilnahme am Modul sind sie in der Lage, Aufgaben aus der Mechanik zu\nanalysieren und unter Anwendung geeigneter mathematischer Lösungsverfahren\nselbstständig zu bearbeiten sowie die erworbenen Kenntnisse auf neue\nProblemstellungen übertragen. Sie können ihre Lösungen zu Aufgaben der\nMechanik argumentativ darstellen und begründen sowie die Bedeutung\nmathematischer Methoden in der Physik an Beispielen erläutern.\n\n- Kinematik und Dynamik des Massenpunktes, Newtonsche Gesetze, Kraft\n- Galilei-Transformation, beschleunigte Bezugssysteme, Trägheitskräfte\n- Erhaltungssätze: Impuls, Energie, Drehimpuls\n- Gravitation und Planetenbewegung\n- Spezielle Relativitätstheorie\n- Massenpunktsysteme, Stoßgesetze\n- Statik und Dynamik starrer Körper\n- Schwingungen, Fourieranalyse\n- Wellen\n- Mechanik deformierbarer Körper\n- Mechanik ruhender und bewegter Fluide\n- Klassisches Chaos\n- mathematische Rechen- und Lösungsverfahren (lineare und krummlinige\nKoordinatentransformationen, elementare Differentialgleichungen erster und\nzweiter Ordnung, (Mehrfach)integrale, Oberflächenintegrale, Grundzüge der\nVektoranalysis).",
+      "lehrformen": "• Vorlesung \"Experimentalphysik 1 - Mechanik\" (4 SWS) = 60 h Präsenzzeit und\n100 h Selbststudium = 160 h\n• Übung \"Experimentalphysik 1 - Mechanik\" (2 SWS) = 30 h Präsenzzeit und 50 h\nSelbststudium = 80 h\n• E-Learning-Veranstaltung \"Mathematische Rechenmethoden in der Physik\" (0\nSWS) = 0 h Präsenzzeit und 60 h Selbststudium = 60 h",
+      "literaturangabe": "- W. Demtröder \"Experimentalphysik 1 - Mechanik und Wärme\" Springer 2021,\nhttps://link.springer.com/book/10.1007/978-3-662-62728-0\n- H. Fischer / H. Kaul: Mathematik für Physiker, Band 1, Vieweg+Teubner\n- Boas, M.L.: Mathematical Methods in the Physical Sciences, Wiley",
+      "verantwortlich": "Direktor/in Peter-Debye-Institut für Physik der weichen Materie / Direktor/in Felix-\nBloch-Institut für Festkörperphysik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM002",
+      "title_full": "Analysis 2",
+      "title_en": "Analysis 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM002",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Analysis 2\" (4SWS)\nÜbung \"Hörsaalübung Analysis 2\" (2SWS)\nÜbung \"Analysis 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Analysis 2\" können die Studierenden\nweiterführende analytische Begriffe und Konzepte definieren. Sie können korrekte\nLösungsansätze zu konkreten Problemstellungen der mehrdimensionalen Analysis\npräsentieren. Sie sind in der Lage, auch in kleinen Gruppen Fragestellungen zu\nbearbeiten und zu diskutieren.\n\nWesentliche Inhalte sind:\n- metrische und normierte Räume, Stetigkeit und Kompaktheit in ihnen, als\nAnwendung der Banachsche Fixpunktsatz\n- Funktionen mehrerer reeller Variablen, deren Stetigkeit und Differenzierbarkeit\n- partielle Ableitungen, Satz von Schwarz\n- Taylorformel und lokale Extrema im Mehrdimensionalen\n- Satz über implizite Funktionen, der Inverse Funktionensatz und Lagrange\nMultiplikatoren\n- gewöhnliche Differentialgleichungen und der Satz von Picard- Lindelöf\n- lineare Differentialgleichungssysteme erster und zweiter Ordnung",
+      "lehrformen": "• Vorlesung \"Analysis 2\" (4 SWS) = 60 h Präsenzzeit und 90 h Selbststudium =\n150 h\n• Übung \"Hörsaalübung Analysis 2\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Analysis 2\" (2 SWS) = 30 h Präsenzzeit und 45 h Selbststudium = 75 h",
+      "literaturangabe": "A. Deitmar: Analysis\nO. Forster: Analysis 2\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Analysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM004",
+      "title_full": "Lineare Algebra 2",
+      "title_en": "Lineare Algebra 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM004",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Lineare Algebra 2\" (4SWS)\nÜbung \"Hörsaalübung Lineare Algebra 2\" (2SWS)\nÜbung \"Lineare Algebra 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Lineare Algebra 2\" können die\nStudierenden weiterführende algebraische Begriffe und Konzepte definieren. Sie\nkönnen korrekte Lösungsansätze zu konkreten Problemstellungen der linearen\nAlgebra präsentieren. Sie sind in der Lage, auch in kleinen Gruppen\nFragestellungen zu bearbeiten und zu diskutieren.\n\nWesentliche Inhalte sind:\n- Normalformen von Endomorphismen\n- quadratische Formen und Bilinearformen\n- Euklidische und unitäre Vektorräume\n- Hauptachsentransformation\n- geometrische Anwendungen\n- Elemente der multilinearen Algebra",
+      "lehrformen": "• Vorlesung \"Lineare Algebra 2\" (4 SWS) = 60 h Präsenzzeit und 90 h\nSelbststudium = 150 h\n• Übung \"Hörsaalübung Lineare Algebra 2\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Lineare Algebra 2\" (2 SWS) = 30 h Präsenzzeit und 45 h Selbststudium\n= 75 h",
+      "literaturangabe": "Siegfried Bosch: Lineare Algebra\nGerd Fischer: Lineare Algebra\nSerge Lang: Linear Algebra\nFalko Lorenz: Lineare Algebra I+II\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Algebra",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "12-PHY-BPEP2",
+      "title_full": "Experimentalphysik 2 - Wärme- und Elektrizitätslehre",
+      "title_en": "Experimentalphysik 2 - Wärme- und Elektrizitätslehre",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BPEP2",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 180 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Portfolio\n\nVorlesung \"Experimentalphysik 2 - Wärme- und Elektrizitätslehre\"\n(5SWS)\nÜbung \"Experimentalphysik 2 - Wärme- und Elektrizitätslehre\"\n(2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden erfassen die grundlegenden Begriffe, Phänomene und Konzepte\nder Wärme- und Elektrizitätslehre. Nach aktiver Teilnahme am Modul sind sie in\nder Lage, Aufgaben aus der Wärme- und Elektrizitätslehre zu analysieren und\nselbstständig zu lösen. Sie können die erworbenen Kenntnisse auf typische\nExperimente anwenden und auf neue Problemstellungen übertragen. Sie sind in\nder Lage, mit Begriffen der Wärme- und Elektrizitätslehre wissenschaftlich zu\ndiskutieren und ihre Lösungen zu Aufgaben der Wärme- und Elektrizitätslehre\nargumentativ darzustellen und zu begründen.\n\nWärmelehre:\n- Hauptsätze der Thermodynamik, Temperatur, Wärmekapazität\n- Kinetische Gastheorie, Maxwell-Boltzmann-Verteilung\n- Ideales und Reales Gas\n- Entropie, Kreisprozesse und thermodynamische Maschinen\n- Phasenübergänge\n- Wärmeleitung.\nElektrizitätslehre:\n- Statische elektrische Felder: Coulombsches Gesetz, elektrische Ladung,\nelektrisches Feld, Potential und Spannung, elektrischer Dipol, Kondensator,\ndielektrische Verschiebung, Gaußsches Gesetz.\n- Statische magnetische Felder: Stromdichte, Magnetfeld, Biot-Savartsches\nGesetz, Kräfte auf Leiter, magnetischer Dipol, Amperesches Gesetz.\n- Bewegte Ladungen: Ladungsträger in elektrischen und magnetischen Feldern,\nLorentzkraft.\n- Elektromagnetische Eigenschaften der Materie: Metalle, Halbleiter, Dielektrika,\nFerroelektrika, Elektrolyte und galvanische Elemente, Dia- und Paramagnetismus,\nFerromagnetika, Ohmsches Gesetz, Kirchhoffsche Regeln, magneto- und\nthermoelektrische Effekte.\n- Zeitabhängige Felder: Maxwell Gleichungen, magnetischer Fluss, Induktivität,",
+      "lehrformen": "• Vorlesung \"Experimentalphysik 2 - Wärme- und Elektrizitätslehre\" (5 SWS) = 75\nh Präsenzzeit und 145 h Selbststudium = 220 h\n• Übung \"Experimentalphysik 2 - Wärme- und Elektrizitätslehre\" (2 SWS) = 30 h\nPräsenzzeit und 50 h Selbststudium = 80 h",
+      "literaturangabe": "- W. Demtröder \"Experimentalphysik 1 - Mechanik und Wärme\" Springer 2021,\nhttps://link.springer.com/book/10.1007/978-3-662-62728-0\n- W. Demtröder \"Experimentalphysik 2 - Elektrizität und Optik\" Springer 2017,\nhttps://link.springer.com/book/10.1007/978-3-662-55790-7",
+      "verantwortlich": "Direktor/in Peter-Debye-Institut für Physik der weichen Materie / Direktor/in Felix-\nBloch-Institut für Festkörperphysik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Physik\n- B.Sc. Meteorologie\n- B.Sc. Mathematik",
+      "teilnahmevoraussetzungen": "keine"
+    },
+    {
+      "code": "10-MAT-BM005",
+      "title_full": "Algebra 1",
+      "title_en": "Algebra 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM005",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Algebra 1\" (4SWS)\nÜbung \"Algebra 1\" (2SWS)\nE-Learning-Veranstaltung \"Overview of linear algebra\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Algebra 1\" können die Studierenden die\ngrundlegenden Begriffe der Gruppen-, Ring- und Körpertheorie definieren. Sie\nkönnen das Anwenden der Galoistheorie auf klassische geometrische\nKonstruktionsprobleme erklären. Sie sind in der Lage, selbstständig einfache\nalgebraische Beweise zu führen. Sie können grundlegende Konzepte der linearen\nAlgebra in englischer Sprache formulieren.\n\nWesentliche Inhalte sind:\n- Gruppen (Grundbegriffe, Permutationsgruppen und Satz von Cayley,\nIsomorphiesätze, Sylow-Sätze, auflösbare und nilpotente Gruppen, direkte und\nsemidirekte Produkte, freie Gruppen)\n- Ringe (Grundbegriffe, Teilbarkeit, Euklidische Ringe, Hauptidealringe,\nPrimfaktorzerlegung in Polynomringen, Grundbegriffe der Modultheorie)\n- Körper (Grundbegriffe, Körpererweiterungen, Konstruktionen mit Zirkel und\nLineal, Automorphismen und Galois-Erweiterungen, Hauptsatz der Galoistheorie,\nRadikalerweiterungen und auflösbare Gruppen)\n\nDie E-Learning-Veranstaltung \"Overview of linear algebra\" ist in englischer\nSprache.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Lineare Algebra 1\" (10-MAT-BM003) und \"Lineare\nAlgebra 2\" (10-MAT-BM004) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Algebra 1\" (4 SWS) = 60 h Präsenzzeit und 105 h Selbststudium =\n165 h\n• Übung \"Algebra 1\" (2 SWS) = 30 h Präsenzzeit und 60 h Selbststudium = 90 h\n• E-Learning-Veranstaltung \"Overview of linear algebra\" (1 SWS) = 15 h\nPräsenzzeit und 30 h Selbststudium = 45 h",
+      "literaturangabe": "S. Bosch: Algebra\nS. Lang: Algebra\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Algebra",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM006",
+      "title_full": "Einführung in die Programmierung",
+      "title_en": "Einführung in die Programmierung",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM006",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsleistung, mit Wichtung: 1\n\nPraktikum \"Einführung in die Programmierung\" (2SWS)\nÜbung \"Presenting mathematics\" (1SWS)\n\nUNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "Nach Abschluss des Moduls können die Studierenden einfache Algorithmen in\neiner Programmiersprache implementieren. Sie können einfache Algorithmen\nevaluieren und verbessern. Sie sind in der Lage, ein wissenschaftliches Dokument\nund eine Präsentation mit geeigneter Software in englischer Sprache zu erstellen\nund vorzutragen.\n\nWesentliche Inhalte sind:\n- Erlernen einer Programmiersprache wie z.B. python oder julia\n- kurze Einführung in Software zur Erstellung mathematischer Dokumente und\nPräsentationen\n\nDie Übung \"Presenting mathematics\" wird in englischer Sprache abgehalten.\nDie Prüfungsleistung im Modul besteht aus einer komplexen Programmieraufgabe\nund einer Präsentation im Umfang von 15 Minuten. Das Modul ist unbenotet und\nwird mit bestanden oder nicht bestanden bewertet.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003), \"Lineare Algebra 2\" (10-MAT-\nBM004) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Praktikum \"Einführung in die Programmierung\" (2 SWS) = 30 h Präsenzzeit und\n75 h Selbststudium = 105 h\n• Übung \"Presenting mathematics\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung der Abteilung Numerik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM007",
+      "title_full": "Maß- und Integrationstheorie",
+      "title_en": "Maß- und Integrationstheorie",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM007",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Maß- und Integrationstheorie\" (4SWS)\nÜbung \"Maß- und Integrationstheorie\" (2SWS)\nE-Learning-Veranstaltung \"Overview of analysis\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Maß- und Integrationstheorie\" können die\nStudierenden die grundlegenden Begriffe der Maß- und Integrationstheorie\ndefinieren. Sie können Flächeninhalte oder Integrale von Funktionen im Rahmen\nvon Modellproblemen ausrechnen und ihr Vorgehen begründen. Sie können\ngrundlegende Konzepte der Analysis in englischer Sprache formulieren.\n\nWesentliche Inhalte sind:\n- Integrationstheorie und Anwendungen: Lebesgue-Integral insbesondere für das\nn-dimensionale Lebesgue-Maß (aber auch Zählmaß und Dirac-Maß)\n- Satz über monotone Konvergenz und Majorantenkriterium\n- Satz von Fubini für das Lebesgue-Maß (Produktmaße)\n- Transformationsformel\n- Untermannigfaltigkeiten des R^n\n- Integration auf Untermannigfaltigkeiten\n- Gaußscher Satz im Euklidischen Raum\n- Stokes’scher Satz in R^3\n\nDie E-Learning-Veranstaltung \"Overview of analysis\" ist in englischer Sprache.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001) und \"Analysis 2\" (10-\nMAT-BM002) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Maß- und Integrationstheorie\" (4 SWS) = 60 h Präsenzzeit und 105 h\nSelbststudium = 165 h\n• Übung \"Maß- und Integrationstheorie\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• E-Learning-Veranstaltung \"Overview of analysis\" (1 SWS) = 15 h Präsenzzeit\nund 30 h Selbststudium = 45 h",
+      "literaturangabe": "A. Deitmar: Analysis\nO. Forster: Analysis 3\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Analysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM102",
+      "title_full": "Funktionentheorie",
+      "title_en": "Funktionentheorie",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM102",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Funktionentheorie\" (3SWS)\nÜbung \"Funktionentheorie\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Funktionentheorie\" können die\nStudierenden die grundlegenden Eigenschaften holomorpher Funktionen\naufzählen. Sie können die wichtigsten Sätze der Funktionentheorie formulieren\nund deren Beweise skizzieren. Sie können die Methoden der komplexen Analysis\nanwenden, um damit Integrale auszurechnen. Sie sind in der Lage, geometrische\nAspekte der Funktionentheorie zu erläutern.\n\nWesentliche Inhalte sind:\n- Holomorphe Funktionen\n- Potenzreihen\n- Kurvenintegrale\n- Fundamentalsätze über holomorphe Funktionen\n- Laurentreihen\n- Singularitäten holomorpher Funktionen\n- Residuenkalkül mit Anwendungen\n- geometrische Aspekte der Funktionentheorie wie z.B. Riemannscher\nAbbildungssatz oder hyperbolische Geometrie\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001) und \"Analysis 2\" (10-\nMAT-BM002) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Funktionentheorie\" (3 SWS) = 45 h Präsenzzeit und 60 h\nSelbststudium = 105 h\n• Übung \"Funktionentheorie\" (1 SWS) = 15 h Präsenzzeit und 30 h Selbststudium\n= 45 h",
+      "literaturangabe": "K. Jänich: Funktionentheorie\nW. Fischer, I. Lieb: Einführung in die komplexe Analysis: Elemente der\nFunktionentheorie\nK. Fritzsche: Grundkurs Funktionentheorie\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Analysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "12-PHY-BTP1M",
+      "title_full": "Theoretische Physik 1 - Theoretische Mechanik",
+      "title_en": "Theoretische Physik 1 - Theoretische Mechanik",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BTP1M",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 180 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Theoretische Physik 1 - Theoretische Mechanik\"\n(4SWS)\nÜbung \"Mathematische Methoden in der Theoretischen Mechanik\"\n(2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden erhalten einen Einblick in die formale Beschreibung\nphysikalischer Theorien sowie der Anwendung mathematischer Methoden am\nBeispiel der Mechanik. Nach aktiver Teilnahme am Modul sind sie in der Lage, die\nerworbenen Kenntnisse über mathematische und physikalische Konzepte und\nBegriffe mündliche und schriftlich darzustellen und zu erläutern. Sie können\nModellprobleme aus der klassischen Mechanik unter Auswahl geeigneter\nanalytischer und geometrischer Methoden selbständig mathematisch korrekt lösen\nund physikalisch interpretieren.\n\nNewtonsche Mechanik:\n- Newtonsche Axiome\n- Nichtinertialsysteme\n- Erhaltungssätze\n- Keplerproblem\n- Mechanik der Massepunkte und starren Körper\n- kleine Schwingungen\nLagrange-Methoden:\n- Zwangsbedingungen\n- Lagrange-Gleichungen 1. und 2. Art\n- Noether-Theorem\n- Hamiltonsches Prinzip\nHamiltonsche Mechanik:\n- Hamiltonsche Gleichungen\n- kanonische Transformationen\n- Hamilton-Jacobi-Gleichung\n- Integrable Systeme\nGeometrische Aspekte der Mechanik:\n-Systeme mit Symmetrien\n-Symplektische Mannigfaltigkeiten, Lagrange-Mannigfaltigkeiten\n-Kanonische Transformationen\n-Anwendungen auf spezielle Beispiele aus der Physik",
+      "lehrformen": "• Vorlesung \"Theoretische Physik 1 - Theoretische Mechanik\" (4 SWS) = 60 h\nPräsenzzeit und 120 h Selbststudium = 180 h\n• Übung \"Mathematische Methoden in der Theoretischen Mechanik\" (2 SWS) = 30\nh Präsenzzeit und 90 h Selbststudium = 120 h",
+      "literaturangabe": "- J. Hohnerkamp, H. Römer: \"Theoretical Physics: A Classical Approach\",\nSpringer, 1993\n- H. Goldstein, C.P. Poole, J. Safko: \"Classical Mechanics\", Wiley, 2006\n- V.I. Arnold: Mathematical Methods in Classical Mechanics, Springer, 1997",
+      "verantwortlich": "Direktor/in des Instituts für Theoretische Physik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik",
+      "teilnahmevoraussetzungen": "keine"
+    },
+    {
+      "code": "10-MAT-BM008",
+      "title_full": "Funktionalanalysis 1",
+      "title_en": "Funktionalanalysis 1",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM008",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Funktionalanalysis 1\" (3SWS)\nÜbung \"Funktionalanalysis 1\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Funktionalanalysis 1\" können die\nStudierenden die Grundbegriffe der Funktionalanalysis benennen, auch in\nenglischer Sprache. Sie können grundlegende topologische und algebraische\nEigenschaften unendlich dimensionaler normierter Räume und linearer\nAbbildungen zwischen diesen beschreiben. Sie sind in der Lage, die elementaren\nGrundprinzipien der Funktionalanalysis mündlich und schriftlich darzustellen, diese\nan konkreten Problemen anzuwenden und einfache Modellprobleme selbständig\nzu bearbeiten.\n\nWesentliche Inhalte sind:\n- normierte Räume, Hilberträume, Banachräume, Dualräume\n- beschränkte Operatoren\n- Satz von Hahn-Banach, Satz von Baire\n- Anwendungen\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002) und \"Maß- und Integrationstheorie\" (10-MAT-BM007) oder gleichwertige\nKenntnisse",
+      "lehrformen": "• Vorlesung \"Funktionalanalysis 1\" (3 SWS) = 45 h Präsenzzeit und 60 h\nSelbststudium = 105 h\n• Übung \"Funktionalanalysis 1\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h",
+      "literaturangabe": "D. Werner \"Funktionalanalysis\", 3te Auflage, Springer-Verlag, Berlin, 2000.\nJ. Conway, \"A course in functional analysis\", 2te Auflage, Springer-Verlag, New\nYork, 1990.\nB. Reed, B. Simon \"Methods of modern mathematical physics. I. Functional\nanalysis.\" Second edition. Academic Press, New York, 1980.\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Funktionalanalysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM009",
+      "title_full": "Grundlagen der Numerik",
+      "title_en": "Grundlagen der Numerik",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM009",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Grundlagen der Numerik\" (4SWS)\nÜbung \"Grundlagen der Numerik\" (2SWS)\nÜbung \"Problems in algorithmic mathematics\" (1SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden können grundlegende numerische Algorithmen angeben.\nSie können selber numerische Algorithmen entwickeln und sie korrekt\nimplementieren. Sie können, auch in kleinen Gruppen, die entwickelten\nAlgorithmen beschreiben und evaluieren. Sie sind in der Lage, einfache Probleme\nder algorithmischen Mathematik in englischer Sprache zu erklären.\n\nWesentliche Inhalte sind:\n- Kondition, Stabilität und Rundungsfehler\n- numerische Algorithmen zum Lösen linearer Gleichungssysteme, zur\nApproximation von Lösungen von nichtlinearen Gleichungssystemen, zur\nInterpolation, zur Ausgleichsrechnung, zur Quadratur und zur Berechnung von\nEigenwert-Problemen von Matrizen\n\nDie Übung \"Problems in algorithmic mathematics\" wird in englischer Sprache\nabgehalten.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003), \"Lineare Algebra 2\" (10-MAT-\nBM004) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Grundlagen der Numerik\" (4 SWS) = 60 h Präsenzzeit und 105 h\nSelbststudium = 165 h\n• Übung \"Grundlagen der Numerik\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Übung \"Problems in algorithmic mathematics\" (1 SWS) = 15 h Präsenzzeit und\n30 h Selbststudium = 45 h",
+      "literaturangabe": "J. Stoer, R. Bulirsch: Numerische Mathematik, Teil I und II, Springer\nP. Deuflhard, A. Hohmann: Numerische Mathematik, Teil I, W. de Gruyter\nM. Herrmann: Numerische Mathematik, W. de Gruyter\nS. Bartels: Numerik 3x9, Springer\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Numerik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM010",
+      "title_full": "Wahrscheinlichkeitstheorie 1",
+      "title_en": "Wahrscheinlichkeitstheorie 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM010",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Wahrscheinlichkeitstheorie 1\" (4SWS)\nÜbung \"Wahrscheinlichkeitstheorie 1\" (2SWS)\nÜbung \"Problems in probability\" (1SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden können die grundlegenden Definitionen der\nWahrscheinlichkeitstheorie benennen, auch in englischer Sprache. Sie können\nBeispiele für Zufallsverteilungen angeben und erläutern. Sie sind in der Lage,\neinfache Beweise der Wahrscheinlichkeitstheorie selbständig zu führen und zu\nanalysieren. Sie können einfache Probleme der Wahrscheinlichkeitstheorie in\nenglischer Sprache diskutieren.\n\nWesentliche Inhalte sind:\n- grundlegende Konzepte: Wahrscheinlichkeitsraum, Zufallsvariable,\nUnabhängigkeit, Verteilung, Erwartungswert, Varianz, Konvergenzbegriffe\n- Beispiele für Verteilungen; Borel-Cantelli-Lemmas, Gesetz der großen Zahlen\nund zentraler Grenzwertsatz für Summen von i.i.d. Zufallsvariablen\n\nDie Übung \"Problems in probability\" wird in englischer Sprache abgehalten.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Maß- und Integrationstheorie\" (10-MAT-BM007) oder gleichwertige\nKenntnisse",
+      "lehrformen": "• Vorlesung \"Wahrscheinlichkeitstheorie 1\" (4 SWS) = 60 h Präsenzzeit und 105 h\nSelbststudium = 165 h\n• Übung \"Wahrscheinlichkeitstheorie 1\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Übung \"Problems in probability\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung der Abteilung Stochastik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM101",
+      "title_full": "Differential Equations and Dynamical Systems",
+      "title_en": "Differential Equations and Dynamical Systems",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM101",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Referat (20 Min.) mit schriftlicher Ausarbeitung (2 Wochen) zur Übung\n\nVorlesung \"Differential Equations and Dynamical Systems\" (2SWS)\nÜbung \"Differential Equations and Dynamical Systems\" (2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden kennen die wesentlichen Grundlagen der Theorie der\nGewöhnlichen Differentialgleichungen und grundlegender qualitativer Konzepte.\nSie sind in der Lage, die erworbenen Kenntnisse über Konzepte und Begriffe\nmündlich und schriftlich darzustellen und zu erläutern, diese an konkreten\nProblemen anzuwenden, einfache Modellprobleme selbständig zu bearbeiten, zu\nlösen und ihr Vorgehen zu begründen.\n\nWesentliche Inhalte sind:\n- Existenz und Eindeutigkeit, Stetigkeit, Phasenraum, Flüsse\n- Lineare Systeme: autonom und nicht-autonom, homogen und inhomogen,\nKlassifikation, höhere Ordnungen\n- Nicht-Lineare Systeme - lokale Theorie, Linearisierung, Satz v. Grobman-\nHartman\n- Qualitative und Globale Theorie, Dynamische Systeme:\nz.B. Lyapunovstabilität, Limesmengen, Attraktionen, Lyapunovfunktionen\n\nDie Lehrveranstaltungen werden in englischer Sprache gehalten. Studien- und\nPrüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003) und \"Lineare Algebra 2\" (10-MAT-\nBM004) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Differential Equations and Dynamical Systems\" (2 SWS) = 30 h\nPräsenzzeit und 30 h Selbststudium = 60 h\n• Übung \"Differential Equations and Dynamical Systems\" (2 SWS) = 30 h\nPräsenzzeit und 60 h Selbststudium = 90 h",
+      "literaturangabe": "V. I. Arnold: Gewöhnliche Differentialgleichungen, Springer, 2. Auflage\nH. Amann: Gewöhnliche Differentialgleichungen, de Gruyter Lehrbuch\nW. Walter: Gewöhnliche Differentialgleichungen, Springer\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Professur für Mathematik in den Naturwissenschaften",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM202",
+      "title_full": "Externes Praktikum",
+      "title_en": "Externes Praktikum",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM202",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsbericht (Bearbeitungszeit: 4 Wochen), mit Wichtung: 1\n\nPraktikum \"Externes Praktikum\" (0SWS)\n\nUNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "Die Studierenden wenden ihre im Studium erlernten Kompetenzen in einer\npraktischen Umgebung an. Sie konkretisieren durch den praktischen Einsatz ihres\nWissens in einem Betrieb oder einer (internationalen) Forschungseinrichtung ihre\nindividuelle Lernbiographie, die sie von anderen Bachelorabsolventen:innen\nabgrenzt. Sie sind in der Lage, sich durch die Arbeit außerhalb der Universität,\neinen erste Orientierung auf dem Arbeitsmarkt zu verschaffen.\n\nDie Studierenden suchen sich einen Betrieb, eine Firma oder ein internationales\nForschungsinstitut, in der sie ihre im Studium erworbenen analytischen und\nproblemlösenden Fähigkeiten anwenden, um Aufgabenstellungen aus dem\nmathematischen Bereich zu bewältigen. Zusammen mit dem Betrieb, der Firma\noder der Forschungseinrichtung wird eine Aufgabenstellung entwickelt, die\ninnerhalb des vorgegebenen Workloads zu bewältigen ist. Diese Aufgabenstellung\nzeigt detailliert, welches Projekt bearbeitet werden soll, worin darin die\nanalytischen und problemlösenden Fähigkeiten der Studierenden zum Tragen\nkommen und welche Kompetenzen die Studierenden dabei erlangen. Diese\nAufgabenstellung wird dem Prüfungsausschuss vorgestellt, der darüber\nentscheidet ob das angestrebte Praktikum den Ansprüchen genügt\n(Prüfungsvorleistung). Am Ende des Praktikums stellen die Studierenden in einem\nPraktikumsbericht dar, woran sie gearbeitet haben und in welchem Rahmen sie\nneben Fach- und Methodenkompetenzen im Bereich der Mathematik auch ihre\nSelbst- und Sozialkompetenzen erweitert haben.\nDie Prüfungsleistung im Modul ist unbenotet und wird mit bestanden oder nicht\nbestanden bewertet.\n\nTeilnahmevoraus-\nsetzungen\n\nGenehmigung der Aufgabenstellung vor Beginn des Praktikums durch den\nPrüfungsausschuss",
+      "lehrformen": "• Praktikum \"Externes Praktikum\" (0 SWS) = 0 h Präsenzzeit und 150 h\nSelbststudium = 150 h",
+      "literaturangabe": "keine",
+      "verantwortlich": "Leitung des Mathematischen Instituts",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM301",
+      "title_full": "Algebra 2",
+      "title_en": "Algebra 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM301",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Algebra 2\" (4SWS)\nÜbung \"Algebra 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Algebra 2\" können die Studierenden\ndie erworbenen Kenntnisse über weiterführende algebraische Konzepte und\nBegriffe mündlich und schriftlich darstellen und erläutern. Sie können diese an\nkonkreten Problemen anwenden, einfache Modellprobleme selbstständig\nbearbeiten und ihr Vorgehen begründen.\n\nWesentliche Inhalte sind:\n- weiterführende Themen der Algebra\n- kommutative Algebra (Ringe und Ideale, Polynomringe und Nullstellensatz,\nLokalisierung, Primärzerlegung, Noethersche Ringe, Artinsche Ringe,\nDedekindringe)\n- Darstellungstheorie endlicher Gruppen (Grundbegriffe, Zerlegung von\nDarstellungen, Lemma von Schur, Charaktertheorie, Beispiele)\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Lineare Algebra 1\" (10-MAT-BM003), \"Lineare\nAlgebra 2\" (10-MAT-BM004) und \"Algebra 1\" (10-MAT-BM005) oder gleichwertige\nKenntnisse",
+      "lehrformen": "• Vorlesung \"Algebra 2\" (4 SWS) = 60 h Präsenzzeit und 120 h Selbststudium =\n180 h\n• Übung \"Algebra 2\" (2 SWS) = 30 h Präsenzzeit und 90 h Selbststudium = 120 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung der Abteilung Algebra",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM304",
+      "title_full": "Introduction to Graph Theory",
+      "title_en": "Introduction to Graph Theory",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM304",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Introduction to graph theory\" (2SWS)\nÜbung \"Introduction to graph theory\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Introduction to Graph Theory\" können die\nStudierenden die Grundbegriffe der Graphentheorie benennen und an Beispielen\nerklären. Sie sind in der Lage, die erworbenen Kenntnisse über Konzepte und\nBegriffe mündlich und schriftlich darzustellen und zu erläutern, diese an konkreten\nProblemen anzuwenden, einfache Modellprobleme selbständig zu bearbeiten, zu\nlösen und ihr Vorgehen zu begründen.\n\nWesentliche Inhalte sind:\n- elementare enumerative Kombinatorik\n- Grundbegriffe der Graphentheorie\n- Matchings und Satz von Hall, Max-Flow-Min-Cut-Theorem\n- Baumweite und Strukturbäume\n- planare Graphen und Satz von Kuratowski\n- Cayley-Formel\n- aufspannende Bäume, Matrix-Baum-Theorem\n- Färbungen und Ramsey-Theorie\n- Lovász-Local-Lemma\n- Expander-Graphen\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003) und \"Lineare Algebra 2\" (10-MAT-\nBM004) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Introduction to graph theory\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Übung \"Introduction to graph theory\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Professur für Theoretische Mathematik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "12-PHY-BTP2M",
+      "title_full": "Theoretische Physik 2 - Quantenmechanik",
+      "title_en": "Theoretische Physik 2 - Quantenmechanik",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BTP2M",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 180 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Theoretische Physik 2 - Quantenmechanik\" (4SWS)\nÜbung \"Mathematische Methoden in der Quantenmechanik\"\n(2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden erfassen die physikalischen Grundzüge der Quantenmechanik\nund die Anwendung funktionalanalytischer Methoden in der Physik. Nach aktiver\nTeilnahme am Modul sind die Studierenden in der Lage, die erlernten\nGrundbegriffe und Konzepte auf quantenmechanische Modellprobleme\nanzuwenden und ihr Vorgehen zu erläutern. Sie können abstrakte analytische\nMethoden auch im konkreten physikalischen Kontext korrekt anwenden und\nfachgerecht präsentieren.\n\n- Elementare Phänomene, Schrödingergleichung, Superpositionsprinzip, Zustände\nim Hilbertraum\n- Observable, Operatoren im Hilbertraum, Erwartungswert, Spektrum, Streuung,\nZeitentwicklung, Unschärferelation\n- Eindimensionale Probleme\n- Theorie des Drehimpuls, Spin\n- Zentralpotentiale, Einführung in Streutheorie und Störungstheorie\n- mathematischer Formalismus der Quantenmechanik (Selbstadjungierte\nOperatoren auf Hilberträumen, Spektraltheorie, Distributionen,\nFouriertransformation, Anwendung auf relevante Beispiele der Quantenmechanik)",
+      "lehrformen": "• Vorlesung \"Theoretische Physik 2 - Quantenmechanik\" (4 SWS) = 60 h\nPräsenzzeit und 120 h Selbststudium = 180 h\n• Übung \"Mathematische Methoden in der Quantenmechanik\" (2 SWS) = 30 h\nPräsenzzeit und 90 h Selbststudium = 120 h",
+      "literaturangabe": "- A. Messiah: \"Quantum Mechanics\", Dover, 1999\n- F. Schwabl: \"Quantenmechanik\", Springer, 2008\n- B. Reed, B. Simon \"Methods of modern mathematical physics I, II”. Second\nedition. Academic Press, New York, 1980.",
+      "verantwortlich": "Direktor/in des Instituts für Theoretische Physik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM011",
+      "title_full": "Bachelor Seminar Mathematics",
+      "title_en": "Bachelor Seminar Mathematics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM011",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (60 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1\n\nSeminar \"Bachelorseminar Mathematik\" (2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden können komplexe mathematische Inhalte im Selbststudium unter\nAnleitung erarbeiten, didaktisch aufbereiten und anschaulich, verständlich und\nfachlich korrekt vortragen. Sie können Fragen zum Vortragsthema beantworten\nund sich einer kritischen Diskussion stellen. Sie sind in der Lage, fachliche Fragen\nzu Vorträgen zu formulieren und Vorträge konstruktiv-kritisch zu begleiten.\n\nDie Studierenden werden in ein ausgewähltes Thema der Mathematik eingeführt.\nDurch Lektüre von Fachliteratur wird das Thema vertieft erarbeitet und dann in\nVorträgen der Studierenden präsentiert. In jedem Semester bieten mehrere\nAbteilungen des Instituts für Mathematik ein Seminar an, das im Rahmen des\nBachelorseminars belegt werden kann.\n\nDie Lehrveranstaltung findet in der Regel in englischer Sprache statt. Studien- und\nPrüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Algebra 1\" (10-MAT-BM005) und \"Maß- und\nIntegrationstheorie\" (10-MAT-BM007) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Seminar \"Bachelorseminar Mathematik\" (2 SWS) = 30 h Präsenzzeit und 120 h\nSelbststudium = 150 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in der Lehrveranstaltung.",
+      "verantwortlich": "Leitung des Mathematischen Instituts",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM201",
+      "title_full": "Projektpraktikum",
+      "title_en": "Projektpraktikum",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM201",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "mindestens jedes zweite Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Projektarbeit, mit Wichtung: 1\n\nPraktikum \"Mathematisches Projekt\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Projektpraktikum\" beherrschen die\nStudierenden Methoden und Herangehensweisen zur Konzeption und\nImplementierung konkreter Probleme aus Bereichen wie Numerik, Optimierung\noder Stochastik innerhalb einer Testumgebung. Sie sind in der Lage, in einem\nTeam zu arbeiten, Experimente durchzuführen und auszuwerten.\n\nKomplexere Aufgabenstellungen aus einem geeigneten Gebiet wie z.B.  Numerik,\nOptimierung oder Aufarbeitung und algorithmische Umsetzung in einer\nfachspezifischen Programmiersprache bzw. Softwareumgebung in kleinen\nGruppen; experimentelle Untersuchungen\nDie Prüfungsleistung im Modul besteht aus einer Präsentation im Umfang von 20\nMinuten und einer schriftlichen Ausarbeitung, die innerhalb von 4 Wochen zu\nerstellen ist. Das Modul ist unbenotet und wird mit bestanden oder nicht bestanden\nbewertet.",
+      "lehrformen": "• Praktikum \"Mathematisches Projekt\" (2 SWS) = 30 h Präsenzzeit und 120 h\nSelbststudium = 150 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung des Mathematischen Instituts",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM203",
+      "title_full": "Tutorenpraktikum",
+      "title_en": "Tutorenpraktikum",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM203",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsbericht (Bearbeitungszeit: 4 Wochen), mit Wichtung: 1\n\nSeminar \"Konsultation zur fachlichen Begleitung der Tutor:innen\"\n(1SWS)\nPraktikum \"Betreuung eines Tutoriums\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der erfolgreichen Teilnahme am Modul „Tutorenpraktikum“ können die\nStudierenden mathematische Sachverhalte verständlich und zielgruppengerecht\n(evtl. für Studienanfänger oder für Nichtmathematiker) darstellen. Sie sind in der\nLage, mathematische Argumentationen zu beurteilen und zu bewerten. Sie\nkönnen auf verschiedenen hierarchischen Stufen innerhalb des Lehrbetriebs\n(Dozent:in, Assistent:innen, Student:innen in der Übungsgruppe, andere\nÜbungsleiter:innen) kommunizieren und vertiefen ihre zuvor im Studium\nerworbenen Kenntnisse durch die Anwendung dieser im eigenen Lehrbetrieb. Sie\nkönnen geeignete Lehrmaterialien konzipieren sowie Lehr-Lernveranstaltungen\nzielgerichtet planen, durchführen und evaluieren.\n\nDie Betreuung eines Tutoriums, ergänzende Darstellung und Erläuterung von\nHerleitungen und mathematischen Beweisen aus der Vorlesung und Korrigieren\nvon Übungsaufgaben, Erstellung von ergänzenden Lehrmaterialien, Lernen durch\nLehren, Reflexion der Tutorentätigkeit anhand von Zwischenfeedbacks und\nAbschlussevaluation, Anfertigen eines reflektierenden Berichts über die Tätigkeit\nals Tutor:in.\nDurch die fachliche Begleitung der Tutor:innen im Rahmen von wöchentlichen\nKonsultationen und Reflexionsgesprächen wird dieses Modul insbesondere Erst-\nTutor:innen empfohlen.\nDie Prüfungsleistung im Modul ist unbenotet und wird mit bestanden oder nicht\nbestanden bewertet.\n\nTeilnahmevoraus-\nsetzungen\n\nDie Studierenden müssen sich erfolgreich um eine Tutorenstelle am\nMathematischen Institut bewerben. Die Teilnahme am Modul ist ausgeschlossen,\nwenn bereits das Modul \"Didaktische Qualifizierung der Tätigkeit als Tutor\" (30-\nSQM-40) belegt wurde.",
+      "lehrformen": "• Seminar \"Konsultation zur fachlichen Begleitung der Tutor:innen\" (1 SWS) = 15 h\nPräsenzzeit und 15 h Selbststudium = 30 h\n• Praktikum \"Betreuung eines Tutoriums\" (2 SWS) = 30 h Präsenzzeit und 90 h\nSelbststudium = 120 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in der Lehrveranstaltung.",
+      "verantwortlich": "Studiendekan:in Mathematik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM302",
+      "title_full": "Functional Analysis 2",
+      "title_en": "Functional Analysis 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM302",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Functional Analysis 2\" (4SWS)\nÜbung \"Functional Analysis 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Functional Analysis 2\" können die\nStudierenden die grundlegenden Konzepte der Funktionalanalysis mündlich und\nschriftlich skizzieren. Sie können analytische Werkzeuge auch im abstrakten\nKontext korrekt anwenden. Sie sind in der Lage, Modellprobleme selbständig zu\nlösen und ihre Ergebnisse fachgerecht zu präsentieren.\n\nWesentliche Inhalte sind:\n- Hauptsätze der Funktionalanalysis\n- schwache Topologie\n- schwach*-Topologie\n- adjungierte Operatoren\n- kompakte Operatoren\n- Spektraltheorie\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Maß- und Integrationstheorie\" (10-MAT-BM007) und \"Funktionalanalysis\n1\" (10-MAT-BM008) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Functional Analysis 2\" (4 SWS) = 60 h Präsenzzeit und 120 h\nSelbststudium = 180 h\n• Übung \"Functional Analysis 2\" (2 SWS) = 30 h Präsenzzeit und 90 h\nSelbststudium = 120 h",
+      "literaturangabe": "J. Conway, \"A course in functional analysis\", 2. Auflage, Springer-Verlag, New\nYork, 1990.\nB. Reed, B. Simon \"Methods of modern mathematical physics. I. Functional\nanalysis.\" Second edition. Academic Press, New York, 1980.\nN. Dunford, J. Schwartz, \"Linear Operators. Part I. General Theory\", John Wiley &\nSons, Inc., New York, 1988.\nD. Werner \"Funktionalanalysis\", 3. Auflage, Springer-Verlag, Berlin, 2000\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Funktionalanalysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM305",
+      "title_full": "Partial Differential Equations 1",
+      "title_en": "Partial Differential Equations 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM305",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Partial differential equations 1\" (4SWS)\nÜbung \"Partial differential equations 1\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Partial differential equations 1\" können die\nStudierenden grundlegende Typen von partiellen Differentialgleichungen\nbenennen. Sie können Eigenschaften wie Existenz, Eindeutigkeit und Regularität\nerläutern. Sie sind in der Lage, elementare analytische Lösungsmethoden korrekt\nanzuwenden. Sie können Probleme mit Hilfe von partiellen Differentialgleichungen\nmathematisch korrekt formulieren.\n\nWesentliche Inhalte sind:\n- Lösungsbegriff, Eindeutigkeit von Lösungen\n- Laplace/Poisson-Gleichung (Fundamentallösung, Mittelwerteigenschaft,\nMaximumprinzip, Existenz mittels Fundamentallösung und Perron-Methode)\n- Wärmeleitungsgleichung (Fundamentallösung, Maximumprinzip, Eindeutigkeit)\n- Wellengleichung (Existenz in Dimension 1,2,3, Ausbreitungsgeschwindigkeit)\n- Methode der Charakteristiken\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Maß- und Integrationstheorie\" (10-MAT-BM007) und \"Funktionalanalysis\n1\" (10-MAT-BM008) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Partial differential equations 1\" (4 SWS) = 60 h Präsenzzeit und 120 h\nSelbststudium = 180 h\n• Übung \"Partial differential equations 1\" (2 SWS) = 30 h Präsenzzeit und 90 h\nSelbststudium = 120 h",
+      "literaturangabe": "L. C. Evans: Partial differential equations\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Analysis",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM306",
+      "title_full": "Special Topics in Applied Mathematics",
+      "title_en": "Special Topics in Applied Mathematics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM306",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jährlich"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (45 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1\n\nVorlesung \"Special Topics in Applied Mathematics\" (2SWS)\nProseminar \"Special Topics in Applied Mathematics\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Special Topics in Applied Mathematics\"\nverfügen die Studierenden über vertiefte Kenntnisse in einem Bereich der\nAngewandten Mathematik. Sie sind in der Lage, die erworbenen Kenntnisse über\nKonzepte und Begriffe mündlich und schriftlich darzustellen und zu erläutern,\ndiese an konkreten Problemen anzuwenden, einfache Modellprobleme selbständig\nzu bearbeiten, zu lösen und ihr Vorgehen zu begründen. Sie können\nmathematische Inhalte strukturiert und zielgruppengerecht  präsentieren.\n\nDas Modul wird jeweils zu verschiedenen Fachgebieten der Angewandten\nMathematik angeboten. Es baut in der Regel auf mindestens einem Modul des\nWahlpflichtbereichs auf. Die genauen Inhalte werden vor Semesterbeginn\nkommuniziert.\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Studien- und\nPrüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Algebra 1\" (10-MAT-BM005) und \"Maß- und\nIntegrationstheorie\" (10-MAT-BM007) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Special Topics in Applied Mathematics\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h\n• Proseminar \"Special Topics in Applied Mathematics\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung des Mathematischen Instituts",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM307",
+      "title_full": "Special Topics in Pure Mathematics",
+      "title_en": "Special Topics in Pure Mathematics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM307",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jährlich"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (45 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1\n\nVorlesung \"Special Topics in Pure Mathematics\" (2SWS)\nProseminar \"Special Topics in Pure Mathematics\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Special Topics in Pure Mathematics\"\nverfügen die Studierenden über vertiefte Kenntnisse in einem Bereich der reinen\nMathematik. Sie sind in der Lage, die erworbenen Kenntnisse über Konzepte und\nBegriffe mündlich und schriftlich darzustellen und zu erläutern, diese an konkreten\nProblemen anzuwenden, einfache Modellprobleme selbständig zu bearbeiten, zu\nlösen und ihr Vorgehen zu begründen. Sie können mathematische Inhalte\nstrukturiert und zielgruppenorientiert präsentieren.\n\nDas Modul wird jeweils zu verschiedenen Fachgebieten der reinen Mathematik\nangeboten. Es baut in der Regel auf mindestens einem Modul des\nWahlpflichtbereichs auf. Die genauen Inhalte werden vor Semesterbeginn\nmitgeteilt.\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Studien- und\nPrüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Algebra 1\" (10-MAT-BM005) und \"Maß- und\nIntegrationstheorie\" (10-MAT-BM007) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Special Topics in Pure Mathematics\" (2 SWS) = 30 h Präsenzzeit und\n45 h Selbststudium = 75 h\n• Proseminar \"Special Topics in Pure Mathematics\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung des Mathematischen Instituts",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM308",
+      "title_full": "Numerical Analysis of Differential Equations",
+      "title_en": "Numerical Analysis of Differential Equations",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM308",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Numerical analysis of differential equations\" (4SWS)\nÜbung \"Numerical analysis of differential equations\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach Abschluss des Moduls können die Studierenden grundlegende numerische\nAlgorithmen zur Approximation der Lösungen von gewöhnlichen und partiellen\nDifferentialgleichungen erklären. Sie sind in der Lage, Algorithmen zur\nApproximation der Lösungen von gewöhnlichen und partiellen\nDifferentialgleichungen selber zu entwickeln und zu implementieren. Sie können\ndiese Algorithmen auch in kleinen Gruppen evaluieren.\n\nWesentliche Inhalte sind:\n- Einführung in die Approximation gewöhnlicher Differentialgleichungen: Euler-\nVerfahren, Einschrittverfahren, Runge-Kutta-Verfahren\n- Finite-Differenzenverfahren für Partielle Differentialgleichungen:\nWärmeleitungsgleichung, Transportgleichung, Wellengleichung und Poisson-\nGleichung\n- Finite-Elemente-Methoden: Galerkin-Verfahren, Interpolationsabschätzun-gen,\nkonforme Finite-Elemente-Methoden, A-Posteriori-Analysis\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003), \"Lineare Algebra 2\" (10-MAT-\nBM004) und \"Grundlagen der Numerik\" (10-MAT-BM009) oder gleichwertige\nKenntnisse",
+      "lehrformen": "• Vorlesung \"Numerical analysis of differential equations\" (4 SWS) = 60 h\nPräsenzzeit und 105 h Selbststudium = 165 h\n• Übung \"Numerical analysis of differential equations\" (2 SWS) = 30 h Präsenzzeit\nund 105 h Selbststudium = 135 h",
+      "literaturangabe": "S. Bartels: Numerik 3x9, Springer, 2016.\nS. Bartels, Numerical approximation of partial differential equations, Springer, 2016.\nDietrich Braess. Finite Elemente, Springer, 2013.\nWeitere Literatur wird in der Veranstaltung bekanntgegeben.",
+      "verantwortlich": "Leitung der Abteilung Numerik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM309",
+      "title_full": "Mathematical Statistics",
+      "title_en": "Mathematical Statistics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM309",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein, 2 Aufgaben müssen\nerfolgreich präsentiert werden) zur Übung\n\nVorlesung \"Mathematical Statistics\" (3SWS)\nÜbung \"Mathematical Statistics\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Mathematical Statistics\" können die\nStudierenden die Grundbegriffe der Mathematischen Statistik benennen. Sie\nkönnen die Konzepte der Schätz- und Testtheorie mündlich und schriftlich\nerläutern. Sie sind in der Lage, selbstständig oder in kleinen Gruppen\nModellprobleme zu bearbeiten und verschiedene Lösungsvorschläge zu\nanalysieren.\n\nWesentliche Inhalte sind:\n- Grundbegriffe der Mathematischen Statistik\n- Schätztheorie\n- Testtheorie\n- lineare Modelle\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Maß- und Integrationstheorie\" (10-MAT-BM007) und\n\"Wahrscheinlichkeitstheorie 1\" (10-MAT-BM010) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Mathematical Statistics\" (3 SWS) = 45 h Präsenzzeit und 45 h\nSelbststudium = 90 h\n• Übung \"Mathematical Statistics\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung der Abteilung Stochastik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "12-PHY-BTP3M",
+      "title_full": "Theoretische Physik 3 - Statistische Physik",
+      "title_en": "Theoretische Physik 3 - Statistische Physik",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BTP3M",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 180 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung\n\nVorlesung \"Theoretische Physik 3 - Statistische Physik\" (4SWS)\nÜbung \"Mathematische Methoden in der Statistischen Physik\"\n(2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden erfassen die physikalischen Grundzüge der Statistischen Physik\nund die Anwendung der Wahrscheinlichkeitstheorie in der Physik. Nach aktiver\nTeilnahme am Modul sind die Studierenden in der Lage, die erlernten\nGrundbegriffe und Konzepte auf Modellprobleme der statistischen Physik\nanzuwenden und ihr Vorgehen zu erläutern. Sie können abstrakte\nwahrscheinlichkeitstheoretische Methoden auch im konkreten physikalischen\nKontext korrekt anwenden und fachgerecht präsentieren.\n\n- Begriffe und Hauptsätze der Thermodynamik, thermodynamische Potentiale,\nGleichgewichtsbedingungen, ideale und reale Gase, Phasenübergänge\n- Grundgedanken der kinetischen Gastheorie, statistische Mechanik des\nGleichgewichts, klassische und Quantensysteme, Näherungsmethoden\n- Einführung in die Quantenstatistik\n- mathematische Methoden und Modelle der Wahrscheinlichkeitstheorie,\nAnwendung auf relevante Beispiele der Statistischen Physik",
+      "lehrformen": "• Vorlesung \"Theoretische Physik 3 - Statistische Physik\" (4 SWS) = 60 h\nPräsenzzeit und 120 h Selbststudium = 180 h\n• Übung \"Mathematische Methoden in der Statistischen Physik\" (2 SWS) = 30 h\nPräsenzzeit und 90 h Selbststudium = 120 h",
+      "literaturangabe": "- F. Schwabl, \"Statistische Mechanik\", Springer, 2006\n- M. Kardar, \"Statistical Mechanics of Particles\", Cambridge University Press, 2007\n- A. Bovier, “Statistical Mechanics of Disordered Systems. A Mathematical\nPerspective”, Cambridge University Press, 2006",
+      "verantwortlich": "Direktor/in des Instituts für Theoretische Physik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM303",
+      "title_full": "Geometry on Manifolds",
+      "title_en": "Geometry on Manifolds",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM303",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 15 Min., mit Wichtung: 1\n\nPrüfungsvorleistung: Referat (40 Min.) mit schriftlicher Ausarbeitung (2 Wochen) zur Übung\n\nVorlesung \"Geometry on Manifolds\" (4SWS)\nÜbung \"Geometry on Manifolds\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Geometry on Manifolds\" kennen die\nStudierenden die wesentlichen konzeptionellen Grundlagen der Theorie der\nMannigfaltigkeiten und der Differentialgeometrie. Sie sind in der Lage, die\nerworbenen Kenntnisse über Konzepte und Begriffe mündlich und schriftlich\ndarzustellen und zu erläutern, diese an konkreten Problemen anzuwenden,\neinfache Modellprobleme selbstständig zu bearbeiten, zu lösen und ihr Vorgehen\nzu begründen. Die Studierenden sind in der Lage, englische Fachliteratur zu\nrezipieren und können mathematische Inhalte strukturiert und zielgruppengerecht\npräsentieren.\n\nWesentliche Inhalte sind:\n- Flächen im R^3, Erster und Zweiter Fundamentaltensor, Hauptkrümmungen,\nGaußkrümmung, Satz von Gauß-Bonnet\n- Theorema Egregium, Extrinsische versus Intrinsische Geometrie\n- Differenzierbare Mannigfaltigkeiten, Tangentialräume und -bündel\n- Vektorfelder und Flüsse\n- Differentialformen und Satz von Stokes\nGeometrische Strukturen auf Mannigfaltigkeiten: z.B.\n- Riemmansche Metrik, Zusammenhänge, Krümmungstensor\n- symplektische Struktur\n- komplexe Struktur\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Lineare Algebra 1\" (10-MAT-BM003), \"Lineare Algebra 2\" (10-MAT-\nBM004) und \"Maß- und Integrationstheorie\" (10-MAT-BM007) oder gleichwertige\nKenntnisse",
+      "lehrformen": "• Vorlesung \"Geometry on Manifolds\" (4 SWS) = 60 h Präsenzzeit und 90 h\nSelbststudium = 150 h\n• Übung \"Geometry on Manifolds\" (2 SWS) = 30 h Präsenzzeit und 120 h\nSelbststudium = 150 h",
+      "literaturangabe": "J.H. Eschenburg u. J. Jost, Differentialgeometrie und Minimalflächen, 3.",
+      "verantwortlich": "Leitung der Abteilung Geometrie",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    },
+    {
+      "code": "10-MAT-BM310",
+      "title_full": "Probability Theory 2",
+      "title_en": "Probability Theory 2",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BM310",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1\n\nVorlesung \"Probability Theory 2\" (2SWS)\nÜbung \"Probability Theory 2\" (1SWS)\n\nUNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Probability Theory 2\" können die\nStudierenden weiterführende Konzepte der Wahrscheinlichkeitstheorie mündlich\nund schriftlich erläutern. Sie sind in der Lage, selbständig oder in kleinen Gruppen,\nModellprobleme zu bearbeiten und verschiedene Lösungsvorschläge zu\nanalysieren.\n\nWesentliche Inhalte sind:\n- Markov Ketten (Chapman-Kolmogorov-Gleichung, Rekurrenz/Transienz,\ninvariantes Maß, Konvergenz gegen invariante Verteilung)\n- mehrdimensionale Normalverteilung\n- Brownsche Bewegung (Lévy-Konstruktion, Gesetz des iterierten Logarithmus,\nSelbstähnlichkeiten)\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.\n\nTeilnahmevoraus-\nsetzungen\n\nTeilnahme an den Modulen \"Analysis 1\" (10-MAT-BM001), \"Analysis 2\" (10-MAT-\nBM002), \"Maß- und Integrationstheorie\" (10-MAT-BM007) und\n\"Wahrscheinlichkeitstheorie 1\" (10-MAT-BM010) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Probability Theory 2\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Übung \"Probability Theory 2\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h",
+      "literaturangabe": "Hinweise zu Literaturangaben erfolgen in den Lehrveranstaltungen.",
+      "verantwortlich": "Leitung der Abteilung Stochastik",
+      "dauer": "1 Semester",
+      "verwendbarkeit": "- B.Sc. Mathematik"
+    }
+  ]
+}

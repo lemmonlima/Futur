@@ -1,0 +1,3443 @@
+{
+  "studiengang": "Applied Geosciences",
+  "universität": "Martin-Luther-Universität Halle-Wittenberg",
+  "typ": "Bachelor",
+  "dauer_semester": 6,
+  "ects_gesamt": 180,
+  "module": [
+    {
+      "code": "GEO.07382.01",
+      "title_full": "Abschlussmodul Bachelorarbeit (Angewandte Geowissenschaften)",
+      "short_title": "Bachelorarbeit",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Pflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "6."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "15 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "450 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prüfungsausschussvorsitz"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021"
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": "15/160"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "Mindestens 130 LP des Studienganges erfolgreich absolviert einschließlich der Naturwissenschaftlichen Nebenfächer (Mathematik, Physik, Chemie, Statistik) im Gesamtumfang von 25 LP."
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "BA-Arbeit",
+              "Titel": "Bachelorarbeit",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 300,
+              "Semester": "Winter- und Sommersemester"
+            },
+            {
+              "Typ": "Präsentation der BA-Arbeit",
+              "Titel": "Präsentation der BA-Arbeit",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 150,
+              "Semester": "Winter- und Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulteilleistungen",
+          "value": [
+            "Bachelorarbeit (65 % der Modulnote) - nicht möglich laut RStPOBM §20 Abs.13",
+            "Präsentation (35 % der Modulnote) - nicht möglich laut RStPOBM §20 Abs.13"
+          ]
+        },
+        {
+          "label": "Termine für Modulteilleistung Nr. 1",
+          "value": [
+            "1.Termin: 3 Monate nach Anmeldung der Arbeit beim Prüfungsausschuss",
+            "1.Wiederholungstermin: 3 Monate nach erneuter Themenvergabe"
+          ]
+        },
+        {
+          "label": "Termine für Modulteilleistung Nr. 2",
+          "value": [
+            "1.Termin: In der Regel max. 1 Monat nach Abgabe der Bachelorarbeit",
+            "1.Wiederholungstermin: In der Regel max. 1 Monat nach erneuter Abgabe der Bachelorarbeit"
+          ]
+        }
+      ],
+      "objectives": [
+        "Nachweis der Fähigkeit zur Anfertigung einer einfachen wissenschaftlichen Arbeit."
+      ],
+      "content": [
+        "Erstellung der Bachelor-Arbeit"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00287.07",
+      "title_full": "Angewandte Bio- und Lithofazieskunde",
+      "short_title": "Bio- und Lithofazieskunde",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Wahlpflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "6."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Dr. Dorothee Mertmann"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021"
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": "5/160"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Litho- und biostratigraphische Grundlagen",
+              "Titel": "Litho- und biostratigraphische Grundlagen",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Selbststudium",
+              "Titel": "Selbststudium",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 105,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Übung/Geländeübung",
+              "Titel": "Übung/Geländeübung",
+              "SWS": 1,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "Erfolgreiche Bearbeitung von Übungsaufgaben"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Seminarleistung (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage, Fossilien und Lithologien zu identifizieren und in ihrer Bedeutung für ein Ökosystem zu beurteilen.",
+        "Sie können fossile Ökosysteme als Monitore für die Klimaentwicklung und Paläogeographie kritisch bewerten.",
+        "Sie lernen, stratigraphische Konzepte anzuwenden, zu kombinieren und zu diskutieren.",
+        "Sie können Fakten und Annahmen einer Faziesanalyse differenzieren und den Ablauf der Argumentationskette prüfen."
+      ],
+      "content": [
+        "Ökosysteme und ihre prinzipiellen Stoff und Energieflüsse",
+        "Interpretation fossiler Lebensgemeinschaften (z.B. Diversitäten, Zonierungen) verschiedener Organismengruppen",
+        "Methoden der Stratigaphie",
+        "Aufnahme von faziell differenzierten Sedimentkomplexen im Gelände"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00286.06",
+      "title_full": "Angewandte Mikropaläontologie",
+      "short_title": "Mikropaläontologie",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Wahlpflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "5."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "nicht festlegbar"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "2 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Dr. Marion Sehnert"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021"
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": "5/160"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "Paläontologie und Historische Geologie"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung Mikropaläontologie",
+              "Titel": "Vorlesung Mikropaläontologie",
+              "SWS": 1,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Übung Mikropaläontologie",
+              "Titel": "Übung Mikropaläontologie",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Selbststudium Vorlesung",
+              "Titel": "Selbststudium Vorlesung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Mikropaläontologische Projektarbeit und Geländeübung",
+              "Titel": "Mikropaläontologische Projektarbeit und Geländeübung",
+              "SWS": 3,
+              "Studentische Arbeitszeit in Stunden": 45,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Selbststudium",
+              "Titel": "Selbststudium",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "Test"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Projektarbeitsbericht (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden erkennen die wichtigsten Mikrofossilgruppen und bewerten ihre Anwendungsmöglichkeiten in Forschung und Industrie.",
+        "Sie unterscheiden Aufbereitungs- und Auswertungstechniken in der Mikropaläontologie.",
+        "Sie entwickeln ein Verständnis der Techniken hochauflösender Mikrobiostratigraphie und ihres Einsatzes in anderen stratigraphischen Teildisziplinen.",
+        "Sie entwickeln Kenntnissse über einen typischen mikropaläontologischen Analysegang von der Probennahme und Profilaufnahme im Gelände über die Aufbereitung bis hin zur Auswertung und Interpretation und können diese kritisch bewerten."
+      ],
+      "content": [
+        "Vorstellung der wichtigsten Mikrofossilgruppen und ihrer Anwendungsmöglichkeiten in Forschung und Industrie, in Vorlesungen wie an konkretem Material (Mikroskopie)",
+        "Vorstellung von Fallbeispielen und Berufsbildern aus der mikropaläontologischen Anwendung (in Forschung und Industrie)",
+        "Vorstellung der engen Verflechtung der Mikropaläontologie auch mit anderen Teildisziplinen der geologischen Wissenschaften",
+        "Praktische mikropaläontologische Geländearbeit (Profilaufnahme- und Probennahmetechniken)",
+        "Aufbereitungsmethoden im Labor",
+        "Bestimmungs- und Auswertungsübung an einem konkreten Fallbeispiel (Projektarbeit)"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00229.07",
+      "title_full": "Angewandte Sedimentgeologie",
+      "short_title": "Angewandte Sedimentgeologie",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Pflichtmodul / Wahlpflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "2. (Angewandte Geowissenschaften), 4. (Geographie), 2. (Management natürlicher Ressourcen)"
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "apl. Prof. Dr. Dorothee Mertmann"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Geographie - 180 LP 1. Version 2023",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "5/160 (Angewandte Geowissenschaften)",
+            "5/120 (Geographie)",
+            "5/160 (Management natürlicher Ressourcen)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Angewandte Sedimentgeologie",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Selbststudium",
+              "Titel": "Selbststudium",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 45,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Übungen im Labor und Gelände",
+              "Titel": "Übungen im Labor und Gelände",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Selbststudium",
+              "Titel": "Selbststudium",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 45,
+              "Semester": "Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "Erfolgreiche Bearbeitung von Übungsaufgaben"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "mündliche Prüfung oder Klausur (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+            "2.Wiederholungstermin: Erster Termin der nächsten Modulleistung"
+          ]
+        }
+      ],
+      "objectives": [
+        "Sedimente und Sedimentgesteine in ihrer Zusammensetzung verstehen, charakterisieren und differenzieren",
+        "Faziesmuster in ihrer vertikalen und lateralen Verbreitung erkennen, definieren und interpretieren können",
+        "Faziesfolgen und Ablagerungsräume im regionalen Kontext bewerten können",
+        "granulometrische Versuche ausführen und interpretieren können"
+      ],
+      "content": [
+        "Klassifikationskonzepte von Sedimenten und Sedimentgesteinen",
+        "Grundlagen zur Entstehung von klastischen und chemischen Sedimenten mit ihrer prozess- und faziesabhängigen Entwicklung",
+        "Profilaufnahmen, Korrelationen und sequenzstratigraphische Konzepte",
+        "Methoden der Granulometrie"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.06489.02",
+      "title_full": "Berechnungsverfahren in der Angewandten Geologie",
+      "short_title": "Berechnungsverfahren in der Angewandten Geologie",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Wahlpflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "6."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. P. Bayer"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "5/160 (Angewandte Geowissenschaften)",
+            "5/160 (Management natürlicher Ressourcen)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Berechnungsverfahren der Angewandten Geologie",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Übung",
+              "Titel": "Berechnungsverfahren der Angewandten Geologie",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Bearbeitung Übungsaufgaben",
+              "Titel": "Bearbeitung Übungsaufgaben",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 40,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Klausurvorbereitung",
+              "Titel": "Klausurvorbereitung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 50,
+              "Semester": "Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "Erfolgreiche Bearbeitung von Übungsaufgaben"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Klausur (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Beginn des folgenden Semesters",
+            "2.Wiederholungstermin: Prüfungswoche folgendes Jahr"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden erlangen die Kompetenz: flexible, automatisierte Lösungsverfahren anzuwenden",
+        "Datensätze im Forschungsfeld Angewandte Geologie aufzubereiten, zu analysieren und zu visualisieren",
+        "Berechnungsverfahren der Angewandten Geologie in einer objektorientierten Programmiersprache umzusetzen",
+        "die Berechnungsergebnisse und Fehlerabschätzungen wissenschaftlich zu bewerten"
+      ],
+      "content": [
+        "Einführung in objektorientierte Programmiersprachen und grundlegende Programmierkonzepte sowie typische Anwendungsfelder",
+        "Auswertung, Analyse und grafische Darstellung von Geo-Daten",
+        "Beispiele numerischer Lösungsverfahren",
+        "Umsetzungen von Programmieraufgaben anhand von Beispielen und Forschungsfragen aus dem Bereich Angewandte Geologie"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00301.06",
+      "title_full": "Berufspraktikum",
+      "short_title": "Berufspraktikum",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Pflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "5."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "10 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "300 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prüfungsausschussvorsitzender"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021"
+        },
+        {
+          "label": "Benotung",
+          "value": "keine Benotung"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": "0%"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Betriebspraktikum (min. 8 Wochen)",
+              "Titel": "Betriebspraktikum (min. 8 Wochen)",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 300,
+              "Semester": "Wintersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulteilleistungen block 1",
+          "value": [
+            {
+              "Bezeichnung": "Nachweis der Ableistung des Praktikums",
+              "Anteil an Modulnote": "0%",
+              "Termine": [
+                "1.Termin: Ende des Praktikums",
+                "1.Wiederholungstermin: Ende des Praktikums",
+                "2.Wiederholungstermin: Ende des Praktikums"
+              ]
+            },
+            {
+              "Bezeichnung": "Praktikumsbericht",
+              "Anteil an Modulnote": "100%",
+              "Termine": [
+                "1.Termin: Ende des Praktikums",
+                "1.Wiederholungstermin: Ende des Praktikums",
+                "2.Wiederholungstermin: Ende des Praktikums"
+              ]
+            }
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden entwickeln die Fähigkeit zur Eingliederung in praktische Arbeitsabläufe einer geowissenschaftlichen Firma außerhalb der Martin-Luther-Universität Halle-Wittenberg.",
+        "Sie wenden erlerntes Wissen in der Praxis an und reflektieren den Bezug zwischen Theorie und Praxis."
+      ],
+      "content": [
+        "Mitarbeit in einem geowissenschaftlich orientierten Unternehmen",
+        "Ausübung geowissenschaftlicher Tätigkeiten, Geländearbeiten, Datenauswertung und Präsentation"
+      ],
+      "references": []
+    },
+    {
+      "code": "AGE.00132.10",
+      "title_full": "Bodenkunde",
+      "short_title": "Bodenkunde",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": [
+            "Pflichtmodul",
+            "Wahlpflichtmodul"
+          ]
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": [
+            "3. bis 4. (Agrarwissenschaft - 180 LP 1. Version 2018)",
+            "3. bis 4. (Agrarwissenschaft - 180 LP 1. Version 2024)",
+            "5. bis 6. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "3. bis 4. (Geographie - 180 LP 1. Version 2023)",
+            "3. oder 5. (Informatik - 180 LP 1. Version 2023)",
+            "3. bis 4. (Management natürlicher Ressourcen - 180 LP 1. Version 2021)",
+            "1. (Informatik - 120 LP 1. Version 2023)"
+          ]
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Studienjahr beginnend im Wintersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "2 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Agrar- und Ernährungswissenschaften"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. Robert Mikutta"
+        },
+        {
+          "label": "Abschluss",
+          "value": [
+            "Bachelor",
+            "Master"
+          ]
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Agrarwissenschaft - 180 LP 1. Version 2018",
+            "Agrarwissenschaft - 180 LP 1. Version 2024",
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Geographie - 180 LP 1. Version 2023",
+            "Informatik - 180 LP 1. Version 2023",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021",
+            "Informatik - 120 LP 1. Version 2023"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "5/170 (Agrarwissenschaft - 180 LP 1. Version 2018)",
+            "5/170 (Agrarwissenschaft - 180 LP 1. Version 2024)",
+            "5/160 (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "5/120 (Geographie - 180 LP 1. Version 2023)",
+            "5/155 (Informatik - 180 LP 1. Version 2023)",
+            "5/160 (Management natürlicher Ressourcen - 180 LP 1. Version 2021)",
+            "5/120 (Informatik - 120 LP 1. Version 2023)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Vorlesung",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Vorlesung",
+              "SWS": 1,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Übung",
+              "Titel": "Übung",
+              "SWS": 1,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "Sommersemester"
+            },
+            {
+              "Typ": "Selbststudium, Prüfungsvorbereitung",
+              "Titel": "Selbststudium, Prüfungsvorbereitung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 90,
+              "Semester": "Winter- und Sommersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Klausur oder mündliche Prüfung (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: während des laufenden Semesters",
+            "1.Wiederholungstermin: Beginn des folgenden Semesters",
+            "2.Wiederholungstermin: zur Modulprüfung dieses Moduls im darauf folgenden Studienjahr"
+          ]
+        },
+        {
+          "label": "Hinweise",
+          "value": "Für dieses Modul ist die Teilnahme an den Übungen Pflicht."
+        }
+      ],
+      "objectives": [
+        "Nach dem Besuch des Moduls wird erwartet, dass die Studierenden in der Lage sind: die Vielfalt und Funktionen der Böden und deren regelhafte Anordnung in Landschaften Mitteleuropas zu erkennen.",
+        "Methoden zur Erfassung ökologischer Standorteigenschaften anzuwenden und Böden hinsichtlich ihrer Eignung als Pflanzenstandorte zu bewerten.",
+        "Schätz- und Messmethoden im Gelände zur Erfassung wichtiger Bodeneigenschaften anzuwenden und die pedogenetischen sowie standortkundlichen Eigenschaften selbständig zu interpretieren."
+      ],
+      "content": [
+        "Es werden verschiedene Bodenlandschaften Mitteleuropas (Granitlandschaft der Mittelgebirge, Stufenlandschaften auf Ton- und Kalksteinen, Landschaften der glazialen und periglazialen Gebiete, Fluss- und Küstenlandschaften) dargestellt. Dabei werden verschiedene Definitionen, allgemeine bodenkundliche Grundlagen vermittelt sowie bodengenetische, bodensystematische und standortkundliche Anwendungen an Fallbeispielen erläutert.",
+        "Standortkundliche Grundlagen für die natürliche und pflanzenbauliche Produktion werden abgeleitet. Die wichtigsten ökologischen Standorteigenschaften (Gründigkeit, Durchwurzelbarkeit, Wasser-, Luft-, Wärme-, Nährstoffhaushalt, Standortstabilität) werden erläutert.",
+        "Es werden 4 Übungen durchgeführt: 1. Prinzip der Bodenansprache, Erlernen der Ansprache von Bodenart, Gefüge, bodenchemischem Zustand und Mineralbestand. 2. bis 4. Bodenbeschreibungen, Auswertung, systematische Einordnung und Bewertung ökologischer Standorteigenschaften dreier regionaler Böden."
+      ],
+      "references": []
+    },
+    {
+      "code": "CHE.00168.04",
+      "title_full": "Chemie im Nebenfach (AC-OC-N II)",
+      "short_title": "Chemie im Nebenfach",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": [
+            "Pflichtmodul",
+            "Wahlpflichtmodul"
+          ]
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": [
+            "1. (Agrarwissenschaft - 180 LP 1. Version 2018)",
+            "1. (Agrarwissenschaft - 180 LP 1. Version 2024)",
+            "1. (Physik - 180 LP 1. Version 2019)",
+            "1. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "1. (Erneuerbare Energien - 120 LP 1. Version 2015)"
+          ]
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "10 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "300 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät II - Chemie, Physik und Mathematik"
+        },
+        {
+          "label": "Institut",
+          "value": "Chemie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. Martin Weissenborn"
+        },
+        {
+          "label": "Abschluss",
+          "value": [
+            "Bachelor",
+            "Master"
+          ]
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Agrarwissenschaft - 180 LP 1. Version 2018",
+            "Agrarwissenschaft - 180 LP 1. Version 2024",
+            "Physik - 180 LP 1. Version 2019",
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Erneuerbare Energien - 120 LP 1. Version 2015"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "10/170 (Agrarwissenschaft - 180 LP 1. Version 2018)",
+            "10/170 (Agrarwissenschaft - 180 LP 1. Version 2024)",
+            "0/137 (Physik - 180 LP 1. Version 2019)",
+            "10/160 (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "10/100 (Erneuerbare Energien - 120 LP 1. Version 2015)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung AC/OC-NII",
+              "Titel": "Vorlesung AC/OC-NII",
+              "SWS": 3,
+              "Studentische Arbeitszeit in Stunden": 45,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Übungen AC/OC-NII",
+              "Titel": "Übungen AC/OC-NII",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Vorbereitung zu den Übungen",
+              "Titel": "Vorbereitung zu den Übungen",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 45,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Selbststudium",
+              "Titel": "Selbststudium",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 180,
+              "Semester": "Wintersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "erfolgreiches Absolvieren der Übungen"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Klausur (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: bis Ende April",
+            "1.Wiederholungstermin: frühestens 6 Wochen nach dem ersten Termin",
+            "2.Wiederholungstermin: bis spätestens zur Modulprüfung dieses Moduls im darauf folgenden Studienjahr"
+          ]
+        },
+        {
+          "label": "Hinweise",
+          "value": "Die Vorlesung Organische Chemie wird durch den Bereich Organische Chemie abgesichert."
+        }
+      ],
+      "objectives": [
+        "Erlernen aktueller und grundlegender Konzepte der Anorganischen und Organischen Chemie",
+        "Anwendung erlernter Konzepte auf ausgewählte Beispiele",
+        "Stoffchemie ausgewählter Haupt- und Nebengruppenelemente",
+        "Einführung in grundlegende Analysemethoden",
+        "Grundkenntnisse der Allgemeinen und Anorganischen sowie Organischen und Bioorganischen Chemie"
+      ],
+      "content": [
+        "Aufbau der Materie (Atome, chemische Elemente, Moleküle, chemische Bindungen, heterogene Stoffgemische)",
+        "Chemische Reaktionen (chemische Gleichungen, thermodynamische Grundlagen, Grundlagen der Kinetik, Säure-Base-Reaktionen, Puffer, Redoxreaktionen, Salze und komplexe Metalle)",
+        "Chemisch-analytische Verfahren (elektromagnetische Strahlung, NMR-, Infrarot-, UV/VIS- und Massenspektroskopie)",
+        "Aliphatische und aromatische Kohlenwasserstoffe",
+        "Heterocyclen",
+        "Alkohole, Phenole, Ether, Thiole, Thioether, Amine",
+        "Aldehyde, Ketone, Chinone, Carbonsäuren und Derivate",
+        "Stereochemie",
+        "Aminosäuren und Peptide",
+        "Kohlenhydrate",
+        "Lipide",
+        "Nucleinsäuren",
+        "Polymere",
+        "Nachweis funktioneller Gruppen"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.06706.05",
+      "title_full": "Digitale Bildanalyse in den Geowissenschaften",
+      "short_title": "Digitale Bildanalyse",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Wahlpflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "5. oder 6."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "nicht festlegbar"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Dr. Rüdiger Kilian"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021"
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": "5/160"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "Strukturgeologie"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Vorlesung",
+              "SWS": 1,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "nicht festlegbar"
+            },
+            {
+              "Typ": "Computerübung",
+              "Titel": "Computerübung",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "nicht festlegbar"
+            },
+            {
+              "Typ": "Vor- und Nachbereitung der Vorlesung",
+              "Titel": "Vor- und Nachbereitung der Vorlesung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 15,
+              "Semester": "nicht festlegbar"
+            },
+            {
+              "Typ": "Vor- und Nachbereitung der Übung",
+              "Titel": "Vor- und Nachbereitung der Übung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "nicht festlegbar"
+            },
+            {
+              "Typ": "Bearbeitung der Modulleistung",
+              "Titel": "Bearbeitung der Modulleistung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 60,
+              "Semester": "nicht festlegbar"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Projektarbeitsbericht (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verstehen die Bedeutung grundsätzlicher Konzepte der digitalen Bildanalyse im Hinblick auf die Analyse von Bilddaten, insbesondere von Mikrostrukturen, und die Quantifikation von Eigenschaften in Geomaterialien und wenden diese an.",
+        "Sie erlernen den Umgang mit ImageJ/Fiji und erstellen einfache Makros.",
+        "Sie sind in der Lage, Vorlagen und Bilder aus unterschiedlichen bildgebenden Verfahren (u. a. Dünnschliffbilder, BSE/REM, μRFA) zu segmentieren, zu analysieren und zu interpretieren."
+      ],
+      "content": [
+        "Computerbasierte und qualitative und quantitative Analyse von Bildinhalten",
+        "Digitale Bilder, Formate und Eigenschaften",
+        "Bildvorbereitung (preprocessing), Filteralgorithmen",
+        "Bildmodelle, Segmentierung basierend auf Schwellenwerte, Gradienten und Clusterverfahren",
+        "Analyse: Volumenbestimmungen, Poren-/Korngrößenanalyse, Fehlerabschätzung, Formanalyse, Bestimmung der Anisotropie von Gefügen, räumlicher Verteilung und Nachbarschaftsanalyse, statistische Gefügequantifizierung (FFT, ACF)"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.07201.03",
+      "title_full": "Digitale Geographie I: Statistik",
+      "short_title": "Digitale Geographie I: Statistik",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": "Pflichtmodul"
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": "3."
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. Boris Michel"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Geographie - 180 LP 1. Version 2023",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "5/160",
+            "5/120",
+            "5/160"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "Titel": "Vorlesung",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Tutorium",
+              "Titel": "Tutorium",
+              "SWS": 2,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Vor- und Nachbereitung Vorlesung",
+              "Titel": "Vor- und Nachbereitung Vorlesung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 20,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Erfüllung der Studienleistung",
+              "Titel": "Erfüllung der Studienleistung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 30,
+              "Semester": "Wintersemester"
+            },
+            {
+              "Typ": "Vorbereitung Modulleistung",
+              "Titel": "Vorbereitung Modulleistung",
+              "SWS": 0,
+              "Studentische Arbeitszeit in Stunden": 40,
+              "Semester": "Wintersemester"
+            }
+          ]
+        },
+        {
+          "label": "Studienleistungen",
+          "value": "Erfüllung der Arbeitsaufträge"
+        },
+        {
+          "label": "Modulvorleistungen",
+          "value": "keine"
+        },
+        {
+          "label": "Modulleistung",
+          "value": [
+            "Klausur (100 % der Modulnote)"
+          ]
+        },
+        {
+          "label": "Termine für die Modulleistung",
+          "value": [
+            "1.Termin: erste Wochen der vorlesungsfreien Zeit",
+            "1.Wiederholungstermin: bis spätestens drei Monate nach erstem Termin",
+            "2.Wiederholungstermin: 1. Termin des nächsten Modulangebotes"
+          ]
+        }
+      ],
+      "objectives": [
+        "fundierte Grundkenntnisse mono- und multivariater Verfahren aus den Bereichen der deskriptiven und schließenden Statistik erlangen",
+        "Anwendungsmöglichkeiten verschiedener statistischer Methoden und Verfahren kennen und die damit verbundenen methodischen Problemen verstehen",
+        "statistische Aussagen einer kritischen Bewertung unterziehen bzw. ihre Signifikanz beurteilen können",
+        "einfache Erhebungen entwerfen und die erhobenen Daten aufbereiten, auswerten und interpretieren können",
+        "Kenntnisse im Umgang mit den relevanten Softwareprogrammen und Anwendungen erlangen"
+      ],
+      "content": [
+        "Einführung zu quantitativen Methoden in der raumbezogenen Datenanalyse",
+        "Vermittlung und Diskussion von Gütekriterien empirischer Forschung",
+        "Grundlegende statistische Datenerfassung und Aufbereitung",
+        "Einführung in die deskriptive mono- und multivariate Statistik",
+        "Charakterisierung von empirischen und theoretischen Verteilungen",
+        "Einführung in die Korrelations- und Regressionsanalyse",
+        "Einführung in die schließende Statistik",
+        "Einführung in Verfahren der Stichprobenziehung",
+        "Grundlagen der Geostatistik",
+        "Verwendung relevanter statistischer Softwareprogramme, wie z.B. Excel, SPSS und R"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.07203.02",
+      "title_full": "Digitale Geographie II: Geodatenanalyse",
+      "short_title": "Digitale Geographie II",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": [
+            "Pflichtmodul",
+            "Wahlpflichtmodul"
+          ]
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": [
+            "2. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "2. (Geographie - 180 LP 1. Version 2023)",
+            "3. oder 5. (Informatik - 180 LP 1. Version 2023)",
+            "2. (Management natürlicher Ressourcen - 180 LP 1. Version 2021)",
+            "2. (Geographie - 120 LP 1. Version 2023)"
+          ]
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät III"
+        },
+        {
+          "label": "Institut",
+          "value": "Geowissenschaften und Geographie"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. Boris Michel"
+        },
+        {
+          "label": "Abschluss",
+          "value": "Bachelor"
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Geographie - 180 LP 1. Version 2023",
+            "Informatik - 180 LP 1. Version 2023",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021",
+            "Geographie - 120 LP 1. Version 2023"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "5/160 (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "5/120 (Geographie - 180 LP 1. Version 2023)",
+            "5/155 (Informatik - 180 LP 1. Version 2023)",
+            "5/160 (Management natürlicher Ressourcen - 180 LP 1. Version 2021)",
+            "5/100 (Geographie - 120 LP 1. Version 2023)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        }
+      ],
+      "objectives": [
+        "zentrale Methoden und Anwendungsbereiche geographischer Informationssysteme (GIS), Kartographie und Geovisualisierung beschreiben können",
+        "Grundlagen einer kritisch-reflexiven Perspektive auf Geodaten kennen und kleinere Beispiele selbstständig analysieren und bewerten können",
+        "Grundkenntnisse zum standardkonformen Aufbau von Geodateninfrastrukturen und Open Data Portalen (ISO, OGC) strukturiert wiedergeben können",
+        "methodische Grundlagen zur Erfassung, Verarbeitung, Analyse und Präsentation von raumbezogenen Daten (nach dem EVAP-Prinzip) in Theorie und Praxis selbstständig anwenden können",
+        "grundlegende Funktionen relevanter Softwareprogramme und deren Anwendung beherrschen"
+      ],
+      "content": [
+        "Grundlagen der Kartographie (z.B. Erdfigur, Projektionen, Koordinatensysteme, Geodätisches Datum, Höhenbezugssysteme, Globale Navigationssatellitensysteme (GNSS), thematische Kartographie)",
+        "Grundlagen der Geoinformationsverarbeitung (Inhalte, Definitionen, Anwendungsbereiche, Funktionen, Methoden)",
+        "Grundlagen der Geo- und Datenvisualisierung",
+        "Methoden zur Datenerfassung, Georeferenzierung und Digitalisierung von Raster- und Vektordaten innerhalb zugehöriger Datenmodelle",
+        "Standardkonforme Speicherung von raumbezogenen Informationen in GDI",
+        "Präsentation in analogen und digitalen kartographischen Produkten sowie Datenvisualisierung mittels standardkonformer Geodienste innerhalb von Open Data Portalen",
+        "Einführung in die relevanten Softwareprogramme und Anwendungen"
+      ],
+      "references": [],
+      "components": [
+        {
+          "Typ": "Vorlesung",
+          "SWS": 2,
+          "Studentische Arbeitszeit in Stunden": 30,
+          "Semester": "Sommersemester"
+        },
+        {
+          "Typ": "Computerübung",
+          "SWS": 2,
+          "Studentische Arbeitszeit in Stunden": 30,
+          "Semester": "Sommersemester"
+        },
+        {
+          "Typ": "Vor- und Nachbereitung Vorlesung",
+          "SWS": 0,
+          "Studentische Arbeitszeit in Stunden": 15,
+          "Semester": "Sommersemester"
+        },
+        {
+          "Typ": "Erfüllung der Studienleistung",
+          "SWS": 0,
+          "Studentische Arbeitszeit in Stunden": 30,
+          "Semester": "Sommersemester"
+        },
+        {
+          "Typ": "Vorbereitung Modulleistung",
+          "SWS": 0,
+          "Studentische Arbeitszeit in Stunden": 45,
+          "Semester": "Sommersemester"
+        }
+      ],
+      "studienleistungen": [
+        "Erfüllung der Arbeitsaufträge"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: erste Wochen der vorlesungsfreien Zeit",
+        "1.Wiederholungstermin: bis spätestens drei Monate nach erstem Termin",
+        "2.Wiederholungstermin: spätestens zwei Wochen vor 1. Termin des nächsten Modulangebotes"
+      ]
+    },
+    {
+      "code": "PHY.00247.02",
+      "title_full": "Experimentalphysik Export A / exphys_E_A",
+      "short_title": "Experimentalphysik Export A",
+      "table_fields": [
+        {
+          "label": "Modulart",
+          "value": [
+            "Pflichtmodul",
+            "Wahlpflichtmodul"
+          ]
+        },
+        {
+          "label": "empf. Studien-semester",
+          "value": [
+            "1. oder 3. (Lehramt Sekundarschulen Chemie 1. Version 2007)",
+            "1. oder 3. (Lehramt Gymnasien Chemie 1. Version 2007)",
+            "1. oder 3. (Lehramt Förderschulen Chemie 1. Version 2007)",
+            "4. (Ernährungswissenschaften - 180 LP 1. Version 2023)",
+            "1. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "3. (Management natürlicher Ressourcen - 180 LP 1. Version 2021)"
+          ]
+        },
+        {
+          "label": "Angebotsturnus",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Leistungspunkte",
+          "value": "5 LP"
+        },
+        {
+          "label": "Studentischer Arbeitsaufwand",
+          "value": "150 Stunden"
+        },
+        {
+          "label": "Sprache",
+          "value": "Deutsch"
+        },
+        {
+          "label": "Dauer",
+          "value": "1 Semester"
+        },
+        {
+          "label": "Fakultät",
+          "value": "Naturwissenschaftliche Fakultät II - Chemie, Physik und Mathematik"
+        },
+        {
+          "label": "Institut",
+          "value": "Physik"
+        },
+        {
+          "label": "Verantwortliche/r",
+          "value": "Prof. Dr. Jörg Schilling"
+        },
+        {
+          "label": "Abschluss",
+          "value": [
+            "Lehramt Sekundarschulen",
+            "Lehramt Gymnasien",
+            "Lehramt Förderschulen",
+            "Bachelor"
+          ]
+        },
+        {
+          "label": "Studienprogramm",
+          "value": [
+            "Chemie (Sekundarschule) 1. Version 2007",
+            "Chemie (Gymnasium) 1. Version 2007",
+            "Chemie (Förderschule) 1. Version 2007",
+            "Ernährungswissenschaften - 180 LP 1. Version 2023",
+            "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021",
+            "Management natürlicher Ressourcen - 180 LP 1. Version 2021"
+          ]
+        },
+        {
+          "label": "Benotung",
+          "value": "Benotet"
+        },
+        {
+          "label": "Anteil der Modulnote an Abschlussnote",
+          "value": [
+            "ohne Anteil (Lehramt Sekundarschulen, Gymnasien, Förderschulen)",
+            "5/160 (Ernährungswissenschaften - 180 LP 1. Version 2023)",
+            "5/160 (Angewandte Geowissenschaften - 180 LP 1. Version 2021)",
+            "5/160 (Management natürlicher Ressourcen - 180 LP 1. Version 2021)"
+          ]
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Obligatorisch",
+          "value": "keine"
+        },
+        {
+          "label": "Teilnahmevoraussetzungen - Wünschenswert",
+          "value": "keine"
+        }
+      ],
+      "objectives": [
+        "Kenntnis und Verständnis der grundlegenden Konzepte der Experimentalphysik in den Bereichen Mechanik, Wärmelehre, Elektrizität und Magnetismus, Optik, Struktur der Materie",
+        "Anwendung des erlernten Wissens zur Lösung entsprechender Rechenaufgaben"
+      ],
+      "content": [
+        "Einführung: physikalische Größen, Einheiten, Gleichungen",
+        "Grundbegriffe der Mechanik: Kinematik und Dynamik freier Punktmassen, Statik und Dynamik des starren Körpers, Mechanik der Flüssigkeiten, Gase und deformierbaren Körper",
+        "Grundlagen der Thermodynamik: Temperatur, Wärme, kinetische Gastheorie - ideale Gase, I.Hauptsatz, Wärmetransport, Phasenübergänge",
+        "Grundlagen der Elektrizität und des Magnetismus: Elektrostatik und Coulomb Kraft, elektrischer Strom (Widerstände und Kondensatoren), Magnetfeld und Lorentz Kraft, zeitlich veränderliche Felder, elektromagnetische Induktion und Anwendungen",
+        "Schwingungen und Wellen: Schwingungen (freie, gedämpfte, erzwungene Schwingung), Wellen (Merkmale von Wellengleichung, verschiedene Arten von Wellen wie mechanische Wellen, Schallwellen, elektromagnetische Wellen)",
+        "Licht und optische Abbildungen: Grundlagen der geometrischen Optik, Abbildungen, Welleneigenschaften von Licht, elektromagnetisches Spektrum",
+        "Grundlagen der Struktur der Materie: Kerne, Atome, Festkörper"
+      ],
+      "references": [],
+      "components": [
+        {
+          "Typ": "Vorlesung",
+          "SWS": 3,
+          "Studentische Arbeitszeit in Stunden": 45,
+          "Semester": "Winter- und Sommersemester"
+        },
+        {
+          "Typ": "Übung",
+          "SWS": 1,
+          "Studentische Arbeitszeit in Stunden": 15,
+          "Semester": "Winter- und Sommersemester"
+        },
+        {
+          "Typ": "Selbststudium zu Vorlesung und Übung",
+          "SWS": 0,
+          "Studentische Arbeitszeit in Stunden": 90,
+          "Semester": "Winter- und Sommersemester"
+        }
+      ],
+      "studienleistungen": [
+        "keine"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "mündliche Prüfung oder Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: bis spätestens vier Wochen nach Ende der Lehrveranstaltungen des Moduls",
+        "1.Wiederholungstermin: bis spätestens Beginn der Vorlesungszeit des darauf folgenden Semesters",
+        "2.Wiederholungstermin: bis spätestens zur Modulprüfung dieses Moduls im darauf folgenden Studienjahr"
+      ]
+    },
+    {
+      "code": "GEO.00288.08",
+      "title_full": "Geochemie und Tonmineralogie",
+      "short_title": "Geochemie und Tonmineralogie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "6." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Christiane Stephan-Scherb" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Polarisationsmikroskopie" }
+      ],
+      "components": [
+        { "Typ": "Seminar mit Vorlesungsanteilen Tonmineralogie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Laborübung Tonmineralogie (teilweise im Gelände)", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Seminar Geochemie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung der Übungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Protokolle zu Laborübungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Protokolle zu den Laborübungen",
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des jeweiligen Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+      ],
+      "objectives": [
+        "Die Studierenden entwickeln ein Verständnis der Grundlagen der Geochemie und Tonmineralogie.",
+        "Sie beschreiben und beurteilen die Zusammenhänge von Elementverteilung und Elementspektrum in Mineralen, speziell bei Tonmineralen.",
+        "Sie wenden Untersuchungsmethoden für Tonminerale an."
+      ],
+      "content": [
+        "Grundlagen der Geochemie und Isotopengeochemie",
+        "Grundlagen der Umweltgeochemie",
+        "Grundlagen der Tonmineralogie, Charakterisierung von Tonmineralen",
+        "Untersuchungsmethoden von Tonmineralen"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00225.07",
+      "title_full": "Geol. Karten / Visualisierung",
+      "short_title": "Geol. Karten / Visualisierung",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "2." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. Rüdiger Kilian" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "components": [
+        { "Typ": "Vorlesung Karten und Profile", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Übung Karten und Profile", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Projektarbeitsbericht (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: ca. zwei Wochen nach Ende der Lehrveranstaltung",
+        "1.Wiederholungstermin: bis spätestens fünf Wochen nach Ende der Lehrveranstaltungen des Moduls",
+        "2.Wiederholungstermin: bis spätestens neun Wochen nach Ende der Lehrveranstaltungen des Moduls"
+      ],
+      "objectives": [
+        "Fähigkeit geologische Karten zu lesen, d.h. dreidimensionale geologische Situationen aus Karten zu interpretieren",
+        "Fähigkeit die geologische Entwicklung aus geologischen Karten zu interpretieren",
+        "Fähigkeit anhand synthetischer und realer geologischer Karten Profilschnitte zu konstruieren"
+      ],
+      "content": [
+        "Interpretation von 3D-Strukturen aus geologischen Karten, d.h. Verschnitt 3D-Geologie mit topographischen Karten",
+        "Konstruktion senkrechter und projizierter Profilschnitte aus geologischen Karten unter Berücksichtigung von Schichten, Störungen, Diskordanzen oder Faltungen",
+        "Konstruktion von Faltengeometrie aus geologischen Karten",
+        "Konstruktion des scheinbaren/wahren Versatzes an Störungen aus geologischen Karten",
+        "Techniken zur konstruierten Vervollständigung geologischer Karten bei unvollständiger Datenlage",
+        "Interpretation natürlicher, nicht-idealisierter geologischer Karten"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.07175.01",
+      "title_full": "Geologie von Europa",
+      "short_title": "Geologie von Europa",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "6." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Michael Stipp" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Grundlagen der Geologie, Plattentektonik" }
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" },
+        { "Typ": "Seminar", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 60, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Referat"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Seminarleistung (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche am Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Zu Beginn des Folgesemesters",
+        "2.Wiederholungstermin: Nach erfolgter Wiederholung der nicht bestandenen Modulleistung"
+      ],
+      "objectives": [
+        "Die Studierenden erwerben die Kompetenz, Grundzüge der Regionalen Geologie Europas zu erklären und systematisch zu vergleichen.",
+        "Sie sind in der Lage, geologische und geodynamische Prozesse der Erdgeschichte zu analysieren, zu bewerten und differenziert zu betrachten.",
+        "Sie können Georisiken ableiten und ihre Auswirkungen einschätzen."
+      ],
+      "content": [
+        "Präkambrische Entwicklung von Proto-Europa",
+        "Cadomische und kaledonische Entwicklung Europas",
+        "Varisziden, Pangäabildung und -zerfall",
+        "Alpine Gebirgsbildung und känozoische Ereignisse",
+        "Einbindung in die weltweite paläogeographische Entwicklung",
+        "Geodynamik des Erdkörpers"
+      ],
+      "references": []
+    },
+    {
+      "code": "GEO.00290.10",
+      "title_full": "Geologie, Ökonomie und Ökologie mineralischer Rohstofflagerstätten",
+      "short_title": "Rohstofflagerstätten",
+      "table_fields": [
+        { "label": "Modulart", "value": [ "Wahlpflichtmodul", "Pflichtmodul" ] },
+        { "label": "empf. Studien-semester", "value": [ "5. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)", "4. (Management natürlicher Ressourcen - 180 LP 1. Version 2021)", "7. (Geographie (Gymnasium) - 1. Version 2007)" ] },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. G. Borg" },
+        { "label": "Abschluss", "value": [ "Bachelor", "Lehramt Gymnasien" ] },
+        { "label": "Studienprogramm", "value": [ "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021", "Management natürlicher Ressourcen - 180 LP 1. Version 2021", "Geographie (Gymnasium) - 1. Version 2007" ] },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": [ "5/160", "Benotung ohne Anteil (Geographie Gymnasium)" ] },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Zusammenhänge zwischen metallogenetischen, ökonomischen und ökologischen Aspekten der Prospektion und Gewinnung mineralischer Rohstoffe erkennen und bewerten können",
+        "Ein prozessorientiertes Verständnis der Bildung, Veränderung und Erhaltung ausgewählter mineralischer Rohstofflagerstätten entwickeln",
+        "Die Bedeutung oberflächennaher Massenrohstoffe und deren Nutzungskonflikte verstehen"
+      ],
+      "content": [
+        "Wirtschaftliche und ökologische Hintergründe und Rahmenbedingungen mineralischer Rohstoffe",
+        "Grundlegende metallogenetische Prozesse und deren Produkte",
+        "Exemplarische fundamentale Lagerstättentypen und deren Bildungsprozesse",
+        "Rohstoffgeologie der Steine und Erden (Prozesse, Produkte, Vorkommen)"
+      ],
+      "components": [
+        { "Typ": "Lagerstättenkunde I: Übung mit Vorlesungsanteilen", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Steine und Erden: Übung mit Vorlesungsanteilen", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Geländeübung 2 Tage alle Studiengänge", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung der Übungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 60, "Semester": "Wintersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulteilleistungen": [
+        {
+          "Bezeichnung": "Klausur",
+          "Anteil an Modulnote": "75%",
+          "Termine": [
+            "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+          ]
+        },
+        {
+          "Bezeichnung": "Bericht zum Geländepraktikum",
+          "Anteil an Modulnote": "25%",
+          "Termine": [
+            "1.Termin: Abgabe Bericht zum Geländepraktikum 4 Wochen nach Ende des Geländepraktikums",
+            "1.Wiederholungstermin: Abgabe Korrektur Bericht 10 Wochen nach Ende des Geländepraktikums",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GEO.00232.07",
+      "title_full": "Geophysikalische Methoden",
+      "short_title": "Geophysikalische Methoden",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "4." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. P. Bayer" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Die Studierenden erwerben Kenntnisse zur Theorie geophysikalischer Methoden zur Erkundung des nutzbaren Untergrunds.",
+        "Sie sind in der Lage, geophysikalische Messtechnik zu bedienen sowie die Daten im Sinne petrophysikalischer Zielgrößen auszuwerten und zu interpretieren.",
+        "Sie lernen Einsatzbereiche geophysikalischer Methoden einzuschätzen, vergleichend zu bewerten und entsprechende Messkampagnen zu erklären.",
+        "Sie erwerben die Fähigkeit zur interdisziplinären Verknüpfung geowissenschaftlicher, physikalischer und mathematischer Kompetenzen anhand geophysikalischer Fallbeispiele."
+      ],
+      "content": [
+        "Methoden der angewandten Geophysik: Reflexionsseismik, Refraktionsseismik, Georadar, Elektromagnetik, Geoelektrik, Magnetik, Gravimetrie, Bohrlochgeophysik",
+        "Prinzipien geophysikalischer Methoden, mathematische und physikalische Grundlagen, Messgeräte, Feldarbeiten, Bearbeitung und Interpretation der Messdaten, ökonomische Aspekte und Qualitätssicherung",
+        "Fallbeispiele geophysikalischer Konzepte zur Erkundung des nutzbaren Untergrunds",
+        "Grundzüge der globalen Geophysik: Seismologie, Schwere- und Magnetfeld der Erde"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Übung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Auswertungen der Übungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Mündliche Prüfung oder Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.05403.04",
+      "title_full": "Geostatistik und GIS",
+      "short_title": "Geostatistik und GIS",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": [ "5. (Angewandte Geowissenschaften - 180 LP 1. Version 2021)", "5. (Management natürlicher Ressourcen - 180 LP 1. Version 2021)", "5. (Agrarwissenschaft - 180 LP 1. Version 2024)", "3. oder 5. (Informatik - 180 LP 1. Version 2023)", "1. (Master Management natürlicher Ressourcen - 120 LP 1. Version 2015)" ] },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "apl. Prof. Dr. W. Gossel" },
+        { "label": "Abschluss", "value": [ "Bachelor", "Master" ] },
+        { "label": "Studienprogramm", "value": [ "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021", "Management natürlicher Ressourcen - 180 LP 1. Version 2021", "Agrarwissenschaft - 180 LP 1. Version 2024", "Informatik - 180 LP 1. Version 2023", "Management natürlicher Ressourcen - 120 LP 1. Version 2015" ] },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": [ "5/160", "5/170", "5/155", "5/120" ] },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Statistische Verfahren (B06), Geodatenanalyse (B09), Geomatik (B13), Umweltgeologie" }
+      ],
+      "objectives": [
+        "Die Studierenden verstehen vertieft nicht-geostatistische und geostatistische Interpolationsverfahren und erläutern diese.",
+        "Sie erlernen GIS-spezifische Algorithmen in der räumlichen Statistik.",
+        "Die Studierenden sind in der Lage, GIS-Methoden mit OpenSource GIS anzuwenden.",
+        "Sie entwickeln eigenständig Lösungen für anwendungsorientierte raumgebundene Fragestellungen."
+      ],
+      "content": [
+        "Lösung von GIS-Problemen durch Programmierung in Skript- und Compilersprachen",
+        "Verarbeitung GIS-typischer Datenformate",
+        "GIS-spezifische Algorithmen und Interpolationsverfahren"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Übung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 75, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Projektarbeitsbericht (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Ende des Wintersemesters",
+        "1.Wiederholungstermin: acht Wochen nach Abgabe des Berichts",
+        "2.Wiederholungstermin: 16 Wochen nach Abgabe des Berichts"
+      ]
+    },
+    {
+      "code": "GEO.00226.08",
+      "title_full": "Geowiss. Geländemethoden 1",
+      "short_title": "Geländemethoden 1",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "14 Tage" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. (apl.) Dr. Dorothee Mertmann" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "Module: Grundlagen der Geologie, Geol. Karten / Visualisierung" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Kenntnisse zu grundlegenden Methoden der geologischen Geländearbeit erwerben",
+        "Gesteine im Gelände beschreiben und identifizieren können",
+        "Tektonik des Kartiergebietes vermessen und geologisch interpretieren können",
+        "Geologische Karten und geologische Profile anfertigen und daraus dreidimensionale Bilder gestalten lernen",
+        "Einen wissenschaftlichen Bericht anfertigen und die Kartierergebnisse differenziert darstellen und bewerten können"
+      ],
+      "content": [
+        "Orientieren im Gelände",
+        "Kartiertechniken",
+        "Aufschlussaufnahme, tektonische Messungen",
+        "Erstellen einer geologischen Karte mit Profil",
+        "Anfertigung eines geologischen Kartierberichts mit Anlagen"
+      ],
+      "components": [
+        { "Typ": "Geländeübung 14 Tage", "SWS": 7, "Studentische Arbeitszeit in Stunden": 105, "Semester": "Wintersemester" },
+        { "Typ": "Nachbereitung/Bericht", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Referat: Darstellung der Kartierergebnisse anhand der geologischen Karte und Profilen"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Kartierbericht (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Vier Wochen nach Abschluss der Kartierung",
+        "1.Wiederholungstermin: Vier Wochen nach Rückgabe des Kartierberichts",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.00300.07",
+      "title_full": "Geowiss. Geländemethoden 2 (FSQ-Modul)",
+      "short_title": "Geowiss. Geländemethoden 2",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "4." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "14 Tage Kompaktkurs" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. M. Stipp" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "Modul: Geowiss. Geländemethoden 1" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "selbständig eine anspruchsvolle geologische Raumsituation evaluieren, beschreiben und interpretieren können",
+        "die Ergebnisse der geologischen Geländeaufnahme in geologischen und tektonischen Karten sowie in Profilschnitten dreidimensional unter Einbeziehung zeitlicher Entwicklungen visualisieren und kritisch bewerten können",
+        "die Ergebnisse der Kartierung in einem Bericht darstellen, diskutieren und in den weiteren regionalgeologischen Rahmen des Kartiergebietes einordnen können"
+      ],
+      "content": [
+        "Geologische Detailkartierung eines ausgewählten Gebietes mit Hilfe sedimentologischer und strukturgeologischer Geländemethoden",
+        "Erarbeitung erdgeschichtlich-geodynamischer Zusammenhänge der kartierten Einheiten",
+        "Erstellen einer anspruchsvollen geologischen Karte mit Profilen und strukturgeologischen Auswertungen",
+        "Erstellen eines geologischen Berichts zum Kartiergebiet"
+      ],
+      "components": [
+        { "Typ": "Geländeübung 14 Tage", "SWS": 7, "Studentische Arbeitszeit in Stunden": 105, "Semester": "Sommersemester" },
+        { "Typ": "Nachbereitung/Bericht", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Referat: Darstellung Kartierergebnisse anhand der geologischen Karte und Profile"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Kartierbericht (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Vier Wochen nach Abschluss der Kartierung",
+        "1.Wiederholungstermin: Vier Wochen nach Rückgabe des Kartierberichts",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.07195.01",
+      "title_full": "Geoökologie I: Grundlagen der Physischen Geographie und Geoökologie (Überblick)",
+      "short_title": "Geoökologie I",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "6." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Christopher Conrad" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Kenntnisse über Steuergrößen, Prozesse und Strukturen des Erdsystems",
+        "Befähigung zur geosystemischen und geoökologischen Analyse und Bewertung von Prozessen des Erdsystems mit unterschiedlichem Skalenbezug",
+        "Beherrschung der physisch-geographischen und geoökologischen Terminologie in angemessener Breite und Differenzierung",
+        "Anwendungsbereite theoretische Kenntnisse"
+      ],
+      "content": [
+        "Geokomponenten Klima, Wasser, Boden, Flora, Fauna",
+        "Globale Prozesse und Strukturen",
+        "physisch-geographische Raumanalyse und geoökologische Landschaftsbewertung",
+        "Regionale und standortörtliche Prozesse",
+        "Wechselbeziehungen zwischen den Geokomponenten",
+        "Ökosystemmodell, Ökologiebegriff, Landschaftsbegriff, Landschaftshaushalt",
+        "Stoffkreisläufe und Energieflüsse",
+        "anthropogene Veränderungen der Landschaftsstruktur und des Landschaftshaushalts"
+      ],
+      "components": [
+        { "Typ": "Bodengeographie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Klimageographie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Hydrogeographie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Biogeographie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Geoökologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Bearbeitung der Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Sommersemester" },
+        { "Typ": "Vorbereitung Modulleistung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 35, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Bearbeitung der Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur oder mündliche Prüfung (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: am Ende des Moduls",
+        "1.Wiederholungstermin: in der vorlesungsfreien Zeit nach dem Sommersemester",
+        "2.Wiederholungstermin: 1. Termin des nächsten Modulangebotes"
+      ]
+    },
+    {
+      "code": "GEO.00236.07",
+      "title_full": "Gesteins- und Rohstoffanalyse",
+      "short_title": "Gesteins- und Rohstoffanalyse",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Christiane Stephan-Scherb" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Systematik und Prozesse der Mineralogie, Systematik und Prozesse der Petrologie, Mathematik D, Experimentalphysik A, Chemie im Nebenfach" }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage, Lösungsansätze zur qualitativen und quantitativen chemischen Bestimmung von Mineralen, Gesteinen und technischen Produkten aufzuzählen und zu definieren.",
+        "Sie schätzen die theoretische und praktische Vorgehensweise bei der chemischen Charakterisierung von Mineralen und Gesteinen ein und differenzieren die verschiedenen methodischen Ansätze.",
+        "Sie können chemisch-analytische Verfahren anwenden und experimentell selbständig Minerale und Gesteine analysieren."
+      ],
+      "content": [
+        "Grundlagen der chemischen Labor- und Aufschlussmethoden sowie Mikromethoden",
+        "Mineral- und Gesteinsbestimmung mit chemischen Methoden",
+        "Einführung in die qualitative und quantitative Röntgenfluoreszensmessung, ICP-Messung, AAS, UV, Titration etc."
+      ],
+      "components": [
+        { "Typ": "Vorlesung Gesteinsanalyse", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Laborübung Gesteinsanalyse", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Laborübung Rohstoffanalyse", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Übungsaufgaben und Laborprotokolle", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben und Laborprotokolle"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche am Ende des Kurses",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.06486.02",
+      "title_full": "Grundlagen der Angewandten Geologie I",
+      "short_title": "Grundlagen Angewandte Geologie I",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. P. Bayer, apl. Prof. Dr. W. Gossel" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage, zentrale Probleme des Grundwasserhaushalts und der Hydrogeochemie zu identifizieren und zu beschreiben.",
+        "Sie erwerben Basiswissen über Wasserhaushalt und die wichtigsten hydraulischen, hydrodynamischen und hydrochemischen Gesetze.",
+        "Sie entwickeln ein Prozessverständnis in der Hydrogeologie und Hydrogeochemie.",
+        "Sie können Wasserhaushaltsgrößen und hydrogeochemischen Analysen bewerten und vergleichend diskutieren."
+      ],
+      "content": [
+        "Wasserkreisläufe verschiedener Skalen",
+        "Übersicht über den Wasserhaushalt sowie hydraulische und hydrodynamische Parameter",
+        "Übersicht über Hauptinhaltsstoffe des Grundwassers sowie besonders wichtige Spurenstoffe",
+        "Wasserhaushalts- und Wasserqualitäts-Bilanzen"
+      ],
+      "components": [
+        { "Typ": "Hydrogeologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Hydrogeologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Hydrochemie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Hydrochemie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Wintersemester" },
+        { "Typ": "Bearbeitung von Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Klausurvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 40, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Beginn des folgenden Semesters",
+        "2.Wiederholungstermin: Prüfungswoche im folgenden Jahr"
+      ]
+    },
+    {
+      "code": "GEO.06492.02",
+      "title_full": "Grundlagen der Angewandten Geologie II",
+      "short_title": "Grundlagen Angewandte Geologie II",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. P. Bayer" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage, bodenmechanische Begrifflichkeiten und Methoden zu benennen, zu klassifizieren und zu erklären.",
+        "Sie gewinnen einen Überblick über die wichtigsten Baugrundrisiken und können diese benennen.",
+        "Sie können Grundlagen ingenieurgeologischer Erkundung und Bodenmechanik darstellen und einschätzen.",
+        "Sie sind in der Lage, Standard-Methoden der bodenmechanischen Untersuchung anzuwenden."
+      ],
+      "content": [
+        "Grundlagen der Ingenieurgeologie, Erkundung und bodenmechanische Beschreibung",
+        "Normen zur Locker- und Festgesteinsklassifizierung",
+        "Praktische Übungen im bodenmechanischen Labor und im Gelände",
+        "Einführung zu erdstatischen Betrachtungen",
+        "Nachhaltigkeitsfragen der Ingenieurgeologie"
+      ],
+      "components": [
+        { "Typ": "Ingenieurgeologische Erkundungsverfahren", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Ingenieurgeologische Erkundungsverfahren", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Bodenmechanik", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Bodenmechanik", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Wintersemester" },
+        { "Typ": "Bearbeitung von Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Klausurvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 40, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche am Semesterende",
+        "1.Wiederholungstermin: Beginn des folgenden Semesters",
+        "2.Wiederholungstermin: Prüfungswoche im folgenden Jahr"
+      ]
+    },
+    {
+      "code": "GEO.00222.09",
+      "title_full": "Grundlagen der Geologie",
+      "short_title": "Grundlagen Geologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "1." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. (apl.) Dr. Dorothee Mertmann" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Grundzüge geowissenschaftlicher exogener und endogener Prozessabläufe identifizieren und darstellen können",
+        "einfache Gesteine der Magmatite, Sedimentite und Metamorphite nach ihrem Gefüge und Mineralbestand beschreiben und identifizieren können",
+        "Bedeutung geologischer Zeitspannen kennen"
+      ],
+      "content": [
+        "Einführung in die Geologie (Bauplan der Erde, Stoffbestand der Erde, Kreislauf der Gesteine, Zeitskala und Dokumentation, Zeitmessung und Stratigraphie)",
+        "Einführung in exogene Prozesse auf der Erde (Verwitterung, Klimazonen, Landschaftsentwicklung, Kreislauf des Wassers, Sedimementationsprozesse, Diagenese, Klassifikation der Sedimentgesteine)",
+        "Einführung in endogene Prozesse in der Erde (Magmatismus, Metamorphose)",
+        "Einführung in die Geodynamik (Tektonik, Plattentektonik)"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Übung im Labor und im Gelände", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Bearbeitung von Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Klausurvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben",
+        "Protokoll zur Geländeübung"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Mitte des Folgesemesters"
+      ]
+    },
+    {
+      "code": "GEO.00234.05",
+      "title_full": "Grundlagen der Kristallographie/Kristallchemie",
+      "short_title": "Grundlagen Kristallographie/Kristallchemie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "2." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. H. Pöllmann" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Systematik und Prozesse der Mineralogie, Mathematik D, Experimentalphysik A, Chemie im Nebenfach" }
+      ],
+      "objectives": [
+        "Die Studierenden können den kristallinen Aufbau der Materie, ihre Strukturen und Gesetzmäßigkeiten beschreiben und darstellen.",
+        "Sie können Symmetrie, Punkt- und Raumgruppen ableiten, systematisch vergleichen und interpretieren.",
+        "Sie erkennen Eigenschaften natürlicher und synthetischer Stoffe und verstehen ihre Bedeutung.",
+        "Sie erwerben Kenntnisse notwendiger Messmethoden zur Charakterisierung natürlicher und synthetischer Stoffe."
+      ],
+      "content": [
+        "Grundzüge des kristallinen Aufbaus der Materie",
+        "Vermittlung von Grundkenntnissen zu Symmetrie, Punkt- und Raumgruppen",
+        "Vermittlung von Grundlagen zu kristallchemischen Gesetzmäßigkeiten und Strukturen",
+        "Einführung in moderne Messmethoden zu mineralogischen Analysen natürlicher und synthetischer Stoffe"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Grundlagen der Kristallographie/Kristallchemie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" },
+        { "Typ": "Übungen zur Kristallographie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium, Ausarbeitungen zu Übungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "PHY.02357.02",
+      "title_full": "Grundpraktikum Physik Export",
+      "short_title": "Grundpraktikum Physik Export",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "2." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät II" },
+        { "label": "Institut", "value": "Physik" },
+        { "label": "Verantwortliche/r", "value": "Dr. Mathias Stölzer" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "Experimentalphysik Export A / exphys_E_A oder Experimentalphysik Export I / exphys_E_I oder Experimentalphysik Export B / exphys_E_B oder Experimentalphysik Export M / exphys_E_M" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Erwerb von grundlegenden Kenntnissen und Fähigkeiten im experimentellen physikalischen Arbeiten."
+      ],
+      "content": [
+        "Selbständiges experimentelles Arbeiten unter Anleitung (12 Experimente zur Mechanik, Wärmelehre, Elektrik, Optik, Atom- und Kernphysik)",
+        "Kennenlernen einfacher physikalischer Messgeräte",
+        "Wissenschaftliches Protokollieren",
+        "Computergestützte Darstellung und Auswertung von Messergebnissen",
+        "Fehlerrechnung und einfache Statistik, lineare Regression"
+      ],
+      "components": [
+        { "Typ": "Laborpraktikum", "SWS": 4, "Studentische Arbeitszeit in Stunden": 60, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 90, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Testate zu den Praktikumsversuchen"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Abschlusskolloquium (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: bis spätestens vier Wochen nach Ende der Lehrveranstaltungen des Moduls",
+        "1.Wiederholungstermin: bis spätestens Beginn der Vorlesungszeit des darauf folgenden Semesters",
+        "2.Wiederholungstermin: bis spätestens zur Modulprüfung dieses Moduls im darauf folgenden Studienjahr"
+      ]
+    },
+    {
+      "code": "GEO.07105.02",
+      "title_full": "Labor- und Feldmethoden der Angewandten Geologie",
+      "short_title": "Labor- und Feldmethoden der Angewandten Geologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "5." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. P. Bayer" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Die Studierenden ermitteln hydrogeologische Parameter in Labor und Gelände.",
+        "Sie setzen selbstständig hydraulische und hydrodynamische Verfahren im Labor und Gelände ein.",
+        "Sie wenden analytische Verfahren zur Lösung von Grundwasserströmungsgleichungen an und werten die Datensätze aus."
+      ],
+      "content": [
+        "Statistische, graphische und analytische Verfahren zur Beschreibung der Grundwasserströmung",
+        "Ermittlung und Anwendung von Aquiferparametern",
+        "Feld- und Labormethoden zur Bestimmung hydrogeologischer Kennwerte"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Labor- und Feldmethoden der Angewandten Geologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Übung Labormethoden", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Geländeübung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 34, "Semester": "Wintersemester" },
+        { "Typ": "Protokolle Laborübungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 26, "Semester": "Wintersemester" },
+        { "Typ": "Protokolle Geländeübungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Projektarbeitsbericht (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Vier Wochen nach Ende der Geländeübung",
+        "1.Wiederholungstermin: Spätestens drei Monate nach Ende der Geländeübung",
+        "2.Wiederholungstermin: Vier Wochen nach Ende der Geländeübung im Folgejahr"
+      ]
+    },
+    {
+      "code": "MAT.00386.05",
+      "title_full": "Mathematik D",
+      "short_title": "Mathematik D",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "1." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät II" },
+        { "label": "Institut", "value": "Mathematik" },
+        { "label": "Verantwortliche/r", "value": "Dr. Christian Roth" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Einführung in die mathematischen Grundlagen, die während des Studiums benötigt werden.",
+        "Die Studenten sollen mit Grundbegriffen und Grundtechniken der Linearen Algebra und der Analysis umgehen lernen, die insbesondere für die jeweiligen Anwendungen in ihrer Studienrichtung von Bedeutung sind."
+      ],
+      "content": [
+        "Aufstellen mathematischer Modelle",
+        "Lineare Algebra, also Vektorrechnung, Matrizenrechnung, Determinanten und lineare Gleichungssysteme",
+        "Anwendungen der Linearen Algebra, z.B. in den angewandten Geowissenschaften, Naturwissenschaften, Geometrie u.a.",
+        "Polynome und rationale Funktionen",
+        "Einführende Behandlung von Funktionen mehrerer unabhängiger Variablen und Anwendungen, lineare Regression",
+        "Spezielles Thema",
+        "Anwendungen"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Übung", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 105, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Lösen von Übungsaufgaben und deren Präsentation"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: nach Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: zu Beginn der Vorlesungszeit des folgenden Semesters",
+        "2.Wiederholungstermin: reguläre Klausur des nächsten Jahres"
+      ]
+    },
+    {
+      "code": "GEO.00238.07",
+      "title_full": "Metamorphe Petrologie",
+      "short_title": "Metamorphe Petrologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "5." },
+        { "label": "Angebotsturnus", "value": "jedes Studienjahr beginnend im Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. Th. Degen" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "Systematik und Prozesse der Mineralogie, Systematik und Prozesse der Petrologie" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Polarisationsmikroskopie" }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage, metamorphe Gesteine zu identifizieren und zu beschreiben.",
+        "Sie sind in der Lage, metamorphe Umwandlungsprozesse von Sedimentiten und Magmatiten zu verstehen und zu erläutern.",
+        "Sie nutzen metamorphe Phasendiagramme zur Bestimmung pro- und retrograder metamorpher Prozesse im geodynamischen Umfeld und interpretieren sie."
+      ],
+      "content": [
+        "Metamorphe Paragenesen, Phasenumwandlungen und deren Diagrammdarstellungen",
+        "Bestimmung metamorpher Paragenesen an Handstücken und in Dünnschliffen",
+        "Rekonstruktion metamorpher Bedingungen und Evolutionspfade"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Metamorphe Petrologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Übung Metamorphe Petrologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Seminar Metamorphe Petrologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 90, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Referat Metamorphe Petrologie"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Mündliche Prüfung oder Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+      ]
+    },
+    {
+      "code": "GEO.00230.08",
+      "title_full": "Paläontologie und Historische Geologie",
+      "short_title": "Paläontologie und Historische Geologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "4." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. M. Sehnert" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Grundlagen der Geologie" }
+      ],
+      "objectives": [
+        "Die geologische Geschichte der Erde und des Lebens darstellen und in ihren Grundzügen erklären können.",
+        "Prozesse der Fossilisation einschätzen und Vertreter der wichtigsten Fossilgruppen beschreiben und identifizieren können sowie die Aussagekraft von Fossilien im Hinblick auf Stratigraphie und Paläoökologie bewerten können.",
+        "Stratigraphische Methoden benennen, in ihren Anwendungsmöglichkeiten differenzieren und diskutieren können.",
+        "Wechselwirkungen zwischen festem Erdkörper, Atmosphäre, Hydrosphäre und Biosphäre im System Erde erkennen, evaluieren und kritisch bewerten können, auch im Hinblick auf das Heute."
+      ],
+      "content": [
+        "Fossilien (grundlegende Organismengruppen), Fossilisation, Lebensräume, Biodiversität",
+        "Fossilien als Datenträger (Beispiele für Anwendungen)",
+        "Methoden der Stratigraphie",
+        "Entwicklung der Erde, Plattenbewegungen, Orogenesen, Entstehung und Entwicklung des Lebens vom Präkambrium bis heute"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Historische Geologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vorlesung Einführung in die Paläontologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Übung im Labor und im Gelände", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung der Übung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben",
+        "Protokoll zur Geländeübung"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Mündliche Prüfung oder Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.00237.07",
+      "title_full": "Petrologie komplexer Systeme",
+      "short_title": "Petrologie komplexer Systeme",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3. bis 4." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. Ralf Halama" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Systematik und Prozesse der Mineralogie, Systematik und Prozesse der Petrologie" }
+      ],
+      "objectives": [
+        "Metamorphe Gesteine beschreiben und identifizieren.",
+        "Metamorphe Umwandlungsprozesse von Magmatiten und Sedimentiten erläutern.",
+        "Metamorphe Phasendiagramme zur Bestimmung und Interpretation metamorpher Prozesse in verschiedenen geologischen Milieus nutzen.",
+        "Zusammenhänge zwischen Geodynamik und Metamorphose anhand petrologischer Prozesse verstehen."
+      ],
+      "content": [
+        "Metamorphose und Klassifikation metamorpher Gesteine",
+        "Metamorphe Mineralparagenesen und Phasenumwandlungen im Zusammenhang mit dem Gesteinschemismus und deren Darstellung in relevanten Diagrammen",
+        "Grundlagen metamorpher Reaktionen und Prozesse",
+        "Rekonstruktion metamorpher Bedingungen und Evolutionspfade in Raum und Zeit"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Petrologie komplexer Systeme", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Übung Petrologie komplexer Systeme", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium zu Vorlesung und Übung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Wintersemester" },
+        { "Typ": "Seminar Petrologie komplexer Systeme", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium zum Seminar", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Referat"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.00289.07",
+      "title_full": "Phys.-chem. Labormethoden - Phasenbestimmung",
+      "short_title": "Phys.-chem. Labormethoden",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "5." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Christiane Stephan-Scherb" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "Systematik und Prozesse der Mineralogie oder Polarisationsmikroskopie" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Theoretische und praktische Lösungsansätze zur qualitativen und quantitativen Bestimmung von Festkörpern anwenden.",
+        "Verschiedene physikalisch-chemische Labormethoden identifizieren.",
+        "Vorgehensweisen bei der Bestimmung von Mineralen und Gesteinen sowie Phasenanalyse differenzieren, abwägen und bewerten.",
+        "Erlernte Labormethoden praktisch anwenden, Datensätze ermitteln und interpretieren."
+      ],
+      "content": [
+        "Vertiefte Darstellung röntgenographischer Methoden und ihrer Anwendung",
+        "Phasenanalyse von Gesteinen und technischen Produkten",
+        "Grundlagen spektroskopischer-, thermoanalytischer- und Einkristallmethoden",
+        "Praktische Unterweisung mit Übungen"
+      ],
+      "components": [
+        { "Typ": "Einführung in die Röntgenographie, Spektroskopie und Thermoanalyse", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Laborübung (Röntgenographie)", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Laborübung (Physikalisch-Chemische Methoden)", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Aufgaben zu den Laborübungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "CHE.00123.02",
+      "title_full": "Physikalische Chemie für das Nebenfach II (PC-N II)",
+      "short_title": "Physikalische Chemie II",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "2." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät II - Chemie, Physik und Mathematik" },
+        { "label": "Institut", "value": "Chemie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Kirsten Bacia" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Grundlagen der Thermodynamik und deren Anwendung auf Phasengleichgewichte und Reaktionsgleichgewichte sowie Einführung in die Grundlagen der Kinetik.",
+        "Anwendung theoretischer Kenntnisse auf physikalisch-chemische Problemstellungen und Lösung entsprechender Rechenaufgaben.",
+        "Bedienung von Messgeräten erlernen.",
+        "Gewinnung, Darstellung und Auswertung physikalisch-chemischer Messdaten."
+      ],
+      "content": [
+        "Ideale und reale Gase, Grundlagen der Thermodynamik, Phasengleichgewichte, Reaktionsgleichgewichte, Chemische Kinetik",
+        "Durchführung praktischer Versuche zur Thermodynamik und zur chemischen Kinetik"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 3, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Seminar", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 10, "Semester": "Sommersemester" },
+        { "Typ": "Praktikum", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "erfolgreicher Abschluss des Praktikums"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: bis spätestens sechs Wochen nach Ende der Lehrveranstaltungen des Moduls",
+        "1.Wiederholungstermin: bis spätestens Beginn der Vorlesungszeit des darauf folgenden Semesters",
+        "2.Wiederholungstermin: bis spätestens zur Modulprüfung dieses Moduls im darauf folgenden Studienjahr"
+      ]
+    },
+    {
+      "code": "GEO.07174.01",
+      "title_full": "Plattentektonik",
+      "short_title": "Plattentektonik",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "4." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Michael Stipp" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Grundlagen der Geologie" }
+      ],
+      "objectives": [
+        "Konzepte der Plattentektonik differenziert beschreiben, bewerten und erklären.",
+        "Eulerpolrotation und Bewegung der Lithosphärenplatten auf der Erdkugel verstehen.",
+        "Unterschiede von Plattengrenzen erkennen und geodynamische Prozesse ableiten.",
+        "Zusammenhänge mit anderen geowissenschaftlichen Fachdisziplinen herstellen und Bedeutung der Plattentektonik einschätzen."
+      ],
+      "content": [
+        "Ozeanbodenbildung, Subduktionszonen, Transformstörungen, Kollisionsorogene",
+        "Kontrollierende Prozesse und Kräfte der Plattentektonik",
+        "Grundzüge der Manteldynamik",
+        "Wissenschaftshistorie des Modells der Plattentektonik"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Sommersemester" },
+        { "Typ": "Geländeübung", "SWS": 3, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Sommersemester" },
+        { "Typ": "Nachbereitung Geländeübung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 55, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "keine"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulteilleistungen": [
+        {
+          "name": "Klausur",
+          "anteil": "60 %",
+          "termine": [
+            "1.Termin: Prüfungswoche am Ende der Vorlesungszeit",
+            "1.Wiederholungstermin: zu Beginn des Folgesemesters",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+          ]
+        },
+        {
+          "name": "Bericht zur Geländeübung",
+          "anteil": "40 %",
+          "termine": [
+            "1.Termin: Vier Wochen nach Ende der Geländeübung",
+            "1.Wiederholungstermin: Korrektur zehn Wochen nach Ende der Übung",
+            "2.Wiederholungstermin: Letztmalig nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+          ]
+        }
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche am Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: zu Beginn des Folgesemesters",
+        "2.Wiederholungstermin: Nach erfolgter Wiederholung der nicht bestandenen Modulteilleistung"
+      ]
+    },
+    {
+      "code": "GEO.00235.07",
+      "title_full": "Polarisationsmikroskopie",
+      "short_title": "Polarisationsmikroskopie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3. bis 4." },
+        { "label": "Angebotsturnus", "value": "jedes Studienjahr beginnend im Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "2 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. H. Pöllmann" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Systematik und Prozesse der Mineralogie, Systematik und Prozesse der Petrologie, Grundlagen der Kristallographie/Kristallchemie, Experimentalphysik Export A, Mathematik D, Chemie im Nebenfach" }
+      ],
+      "objectives": [
+        "Theoretische und praktische Grundlagen der Polarisationsmikroskopie erlernen.",
+        "Aufbau und Funktionsweise eines Polarisationsmikroskops beschreiben und sicher bedienen.",
+        "Gesteinsbildende Minerale und Gesteine mit dem Polarisationsmikroskop bestimmen, klassifizieren und in Bezug zur Genese interpretieren."
+      ],
+      "content": [
+        "Grundzüge der Polarisationsmikroskopie",
+        "Handhabung eines Polarisationsmikroskops",
+        "Optische Bestimmung von Mineralen und Gesteinen"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Polarisationsmikroskopie 1", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Übung Polarisationsmikroskopie 1", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 45, "Semester": "Wintersemester" },
+        { "Typ": "Vorlesung Polarisationsmikroskopie 2", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Übung Polarisationsmikroskopie 2", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "keine"
+      ],
+      "modulvorleistungen": [
+        "Test"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des jeweiligen Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.07392.01",
+      "title_full": "Raum- und Regionalplanung",
+      "short_title": "Raum- und Regionalplanung",
+      "table_fields": [
+        { "label": "Modulart", "value": "Wahlpflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "6." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. Christine Fürst" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Kenntnisse des deutschen und europäischen Raumplanungssystems aneignen",
+        "regional- und raumplanerische Methoden sowie Methoden des Impact Assessment kennen"
+      ],
+      "content": [
+        "Akteure, Hierarchien, Prozesse und Politiken in der Raum- und Regionalplanung",
+        "Grundlagen partizipativer Planungsprozesse",
+        "Akteursbeziehungen und formelle / informelle Beteiligungsverfahren"
+      ],
+      "components": [
+        { "Typ": "Vorlesung", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung Vorlesung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 50, "Semester": "Sommersemester" },
+        { "Typ": "Vorbereitung der Klausur", "SWS": 0, "Studentische Arbeitszeit in Stunden": 70, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "keine"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur oder mündliche Prüfung (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: erste Wochen der vorlesungsfreien Zeit",
+        "1.Wiederholungstermin: bis spätestens drei Monate nach erstem Termin",
+        "2.Wiederholungstermin: 1. Termin des nächsten Modulangebotes"
+      ]
+    },
+    {
+      "code": "GEO.06488.02",
+      "title_full": "Spezielle Methoden der Angewandten Geologie",
+      "short_title": "Spezielle Methoden der Angewandten Geologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "4." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Apl. Prof. Dr. W. Gossel, Prof. Dr. P. Bayer" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Kompetenz, quantitativ hydrogeologische und hydrochemische Parameter zu ermitteln",
+        "Zeitreihen, multivariate statistische und räumlich verteilte Untersuchungsmethoden in Hydrochemie, Hydrogeologie und Umweltgeologie einsetzen",
+        "Vertieftes Verständnis von Prozesszusammenhängen in der Angewandten Geologie",
+        "Kompetenz, umweltgeologische, hydrochemische und hydrogeologische Analysen zu bewerten"
+      ],
+      "content": [
+        "Statistische, raumorientierte, graphische und grundlegende analytische Methoden der Angewandten Geologie",
+        "Theoretische Grundlagen von Gelände- und Labormethoden der Angewandten Geologie im Wasserhaushalt, der Hydrochemie und Umweltgeologie",
+        "Nachhaltigkeit in Grundwasser- und Bodenhaushalt sowie der Grundwasserqualität"
+      ],
+      "components": [
+        { "Typ": "Spezielle Methoden der Angewandten Geologie: Hydrogeologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Vorlesung Spezielle Methoden der Angewandten Geologie: Umweltgeologie und Hydrochemie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Übung Umweltgeologie und Hydrochemie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Bearbeitung von Übungsaufgaben", "SWS": 0, "Studentische Arbeitszeit in Stunden": 20, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbearbeitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Klausurvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 40, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche am Semesterende",
+        "1.Wiederholungstermin: Beginn des folgenden Semesters",
+        "2.Wiederholungstermin: Prüfungswoche im folgenden Jahr"
+      ]
+    },
+    {
+      "code": "GEO.00227.09",
+      "title_full": "Strukturgeologie",
+      "short_title": "Strukturgeologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "3." },
+        { "label": "Angebotsturnus", "value": "jedes Studienjahr beginnend im Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. Rüdiger Kilian" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "Grundlagen der Geologie" }
+      ],
+      "objectives": [
+        "Techniken zur Erfassung von Raumdaten beherrschen",
+        "Konzepte von Spannung und Verformung verstehen",
+        "Techniken der Strainanalyse beherrschen",
+        "Kinematik von Störungszonen erkennen",
+        "Bildung von Falten und Boudinage verstehen",
+        "Verständnis dreidimensionaler tektonischer Strukturen entwickeln",
+        "deformierte Gesteine erkennen, beschreiben und interpretieren",
+        "Deformationsmechanismen verstehen",
+        "rheologische Grundprinzipien verstehen"
+      ],
+      "content": [
+        "Techniken zur Erfassung von Raumdaten und Analyse von Gefügedaten",
+        "deformierte Gesteine erkennen, beschreiben und interpretieren",
+        "Mohrscher Spannungskreis, Spannungszustände, Spannungstensor",
+        "Deformation, strain und strain tensor",
+        "progressive Verformung und Kinematik",
+        "Prinzipien (lokalisierter) spröder und (delokalisierter) duktiler Deformation",
+        "Verformungsmechanismen",
+        "rheologische Konzepte"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Strukturgeologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Laborübung Strukturgeologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Geländeübung Strukturgeologie", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Sommersemester" },
+        { "Typ": "Vor- und Nachbereitung der Vorlesung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Vor- und Nachbereitung der Übungen", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben",
+        "Protokoll zur Geländeübung"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.05401.03",
+      "title_full": "Systematik und Prozesse der Mineralogie",
+      "short_title": "Systematik und Prozesse der Mineralogie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "1." },
+        { "label": "Angebotsturnus", "value": "jedes Wintersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Prof. Dr. H. Pöllmann" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Zusammenhänge mineralogischer Gesetzmäßigkeiten und petrologischer gesteinsbildender Prozesse verstehen und erläutern",
+        "Chemischen und mineralogischen Aufbau von Mineralen beschreiben sowie makroskopische Bestimmung der Minerale durchführen",
+        "Zusammenhang zu Gesteinen herstellen und Bildungsbedingungen der Minerale und Gesteine ableiten"
+      ],
+      "content": [
+        "Überblick der mineralogischen Systematik sowie des mineralogischen und chemischen Aufbaus gesteinsbildender Minerale"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Mineralogie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Wintersemester" },
+        { "Typ": "Übung Mineralkunde", "SWS": 1, "Studentische Arbeitszeit in Stunden": 15, "Semester": "Wintersemester" },
+        { "Typ": "Selbststudium", "SWS": 0, "Studentische Arbeitszeit in Stunden": 105, "Semester": "Wintersemester" }
+      ],
+      "studienleistungen": [
+        "keine"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    },
+    {
+      "code": "GEO.05402.05",
+      "title_full": "Systematik und Prozesse der Petrologie",
+      "short_title": "Systematik und Prozesse der Petrologie",
+      "table_fields": [
+        { "label": "Modulart", "value": "Pflichtmodul" },
+        { "label": "empf. Studien-semester", "value": "2." },
+        { "label": "Angebotsturnus", "value": "jedes Sommersemester" },
+        { "label": "Leistungspunkte", "value": "5 LP" },
+        { "label": "Studentischer Arbeitsaufwand", "value": "150 Stunden" },
+        { "label": "Sprache", "value": "Deutsch" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Fakultät", "value": "Naturwissenschaftliche Fakultät III" },
+        { "label": "Institut", "value": "Geowissenschaften und Geographie" },
+        { "label": "Verantwortliche/r", "value": "Dr. Ralf Halama" },
+        { "label": "Abschluss", "value": "Bachelor" },
+        { "label": "Studienprogramm", "value": "Angewandte Geowissenschaften (Applied Geosciences) - 180 LP 1. Version 2021" },
+        { "label": "Benotung", "value": "Benotet" },
+        { "label": "Anteil der Modulnote an Abschlussnote", "value": "5/160" },
+        { "label": "Teilnahmevoraussetzungen - Obligatorisch", "value": "keine" },
+        { "label": "Teilnahmevoraussetzungen - Wünschenswert", "value": "keine" }
+      ],
+      "objectives": [
+        "Grundlegende magmatische Prozesse verstehen und mineralogisch und petrologisch erläutern und beurteilen",
+        "Magmatische Entstehung primitiver Schmelzen und deren Entwicklung bis zur Bildung diverser Magmatite verstehen",
+        "Verständnis der Zusammenhänge zwischen Geodynamik und Magmatismus, verdeutlicht anhand petrologischer Prozesse",
+        "Petrologische Phasendiagramme und grundlegende geochemische und isotopengeochemische Diagramme auswerten und interpretieren"
+      ],
+      "content": [
+        "Geochemie magmatischer Gesteine als Indikatoren der Petrogenese",
+        "Entstehung und Fraktionierung von Magmen bis zur Bildung intermediärer und felsischer Gesteine",
+        "Magmatisch-tektonische Assoziationen (Ozeanischer Magmatismus, Subduktionszonenmagmatismus, etc.)"
+      ],
+      "components": [
+        { "Typ": "Vorlesung Systematik und Prozesse der Petrologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Übung Systematik und Prozesse der Petrologie", "SWS": 2, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" },
+        { "Typ": "Selbststudium zu Vorlesung und Übung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 60, "Semester": "Sommersemester" },
+        { "Typ": "Prüfungsvorbereitung", "SWS": 0, "Studentische Arbeitszeit in Stunden": 30, "Semester": "Sommersemester" }
+      ],
+      "studienleistungen": [
+        "Erfolgreiche Bearbeitung von Übungsaufgaben"
+      ],
+      "modulvorleistungen": [
+        "keine"
+      ],
+      "modulleistung": [
+        "Klausur (100 % der Modulnote)"
+      ],
+      "termine_modulleistung": [
+        "1.Termin: Prüfungswoche Ende der Vorlesungszeit",
+        "1.Wiederholungstermin: Erste Woche des Folgesemesters",
+        "2.Wiederholungstermin: Letztmalig nach erfolgter Modulwiederholung"
+      ]
+    }
+
+
+
+    
+  ]
+}

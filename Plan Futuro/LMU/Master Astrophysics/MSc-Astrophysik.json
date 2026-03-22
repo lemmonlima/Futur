@@ -1,0 +1,2427 @@
+{
+    "program_info": {
+      "title": "Master's Programme: Astrophysics",
+      "degree": "Master of Science, M.Sc.",
+      "university": "Ludwig-Maximilians-Universität München"
+    },
+    "modules": [
+      {
+        "code": "P 1",
+        "title_full": "Introduction to Advanced Astrophysics",
+        "short_title": "Intro Advanced Astrophysics",
+        "table_fields": [
+          { "label": "Module type", "value": "Mandatory module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["P 1", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "P 1.1 Introduction to Advanced Astrophysics (Lecture)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "P 1.2 Introduction to Advanced Astrophysics (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "None" },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this module is to provide students with a deep understanding of the fundamental knowledge, concepts and methods of astrophysics and concrete applications to typical situations. Students are enabled to solve astrophysical problems on the basis of understanding the complex inter-relation between the different astrophysical branches.",
+          "Lecture: Introduction to Advanced Astrophysics (P1.1): By providing the students with the fundamental knowledge and insights into astrophysical processes and procedures as well as their concrete applications, students should gain a detailed overview of the different areas of astrophysics. In particular, students should learn to recognise interrelationships across topics.",
+          "Exercise course: Introduction to Advanced Astrophysics (P1.2): Simple problem solutions are to be developed, specified and implemented independently. Students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "content": [
+          "The module comprises a first basic lecture on fundamental and advanced astrophysics and an overview of corresponding concepts, experimental and theoretical methods, with an associated exercise course.",
+          "Lecture: Introduction to Advanced Astrophysics (P1.1): The lecture introduces the most important concepts and methods of fundamental and advanced astrophysics, and an understanding of the interplay of the various astrophysical processes controlling the evolution of our Universe. Major topics of the lecture are:",
+          "Basic concepts related to radiation, radiative transfer, observational methods and devices, solar and exo-planets, stellar atmospheres, structure and evolution, stellar remnants, the interstellar medium and star formation.",
+          "Basic concepts of chemical evolution, stellar and galaxy dynamics, dark matter, active galactic nuclei and massive black holes, large-scale structures, the spatial distribution of galaxies and galaxy clusters, cosmology, the early universe, and the formation and evolution of galaxies.",
+          "The basic astrophysical processes are motivated and underpinned with scientific concepts.",
+          "Exercise course: Introduction to Advanced Astrophysics (P1.2): The content discussed in the lecture will be practised using typical applications."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "P 2",
+        "title_full": "Astrophysical Basic Lab",
+        "short_title": "Astrophysical Basic Lab",
+        "table_fields": [
+          { "label": "Module type", "value": "Mandatory module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["P 2", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Dr. Stella Seitz" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lab course",
+                "Titel": "P 2.1 Astrophysical Basic Lab (Lab Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "P 2.2 Astrophysical Basic Lab (Exercise Course)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "None" },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Scientific protocol and presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this module is to provide students with a deep understanding of the fundamental methods of astrophysics and their applications. Students will acquire skills in the verification and application of astrophysical relations on the basis of fundamental experiments and observations.",
+          "The handling of observational data, scientific documentation and critical evaluation of experimental results will be practised. This is the first step in introducing students to scientific working."
+        ],
+        "content": [
+          "The module comprises an astrophysical lab course with exercises, aiming at practicing basic astrophysical methods. Various experiments from a pool of experiments shall be performed:",
+          "Interpretation and analysis of spectra from stellar and exo-planetary atmospheres, and from gaseous nebulae, galaxies and quasars, analysis of Lyman-alpha forest systems, search for extrasolar planets, strong and weak lensing, photometric observations of galaxies, stars, star clusters and planets.",
+          "The specific experiments are updated and/or exchanged from time to time, following the astrophysical progress and change of focus."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "P 3",
+        "title_full": "Basic Research Methods and Tools of Advanced Astrophysics",
+        "short_title": "Basic Research Methods and Tools",
+        "table_fields": [
+          { "label": "Module type", "value": "Mandatory module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["P 3", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "P 3.1 Basic Research Methods and Tools of Advanced Astrophysics (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "P 3.2 Basic Research Methods and Tools of Advanced Astrophysics (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "None" },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this module is to provide students with a deep understanding of the fundamental knowledge and procedures of specific fields that are essential for astrophysical work. Students are enabled to solve corresponding problems on the basis of understanding the inherent, complex interrelations.",
+          "Lecture from the field of statistics, hydrodynamics, plasma physics, radiative transfer, observational methods, or applied quantum mechanics (P3.1): By providing basic knowledge and insights into the procedures of statistical methods, or hydrodynamics, or plasma physics, or radiative transfer, or observational methods, or applied quantum mechanics, as well as their specific applications, students should develop a thorough understanding of these topics that are essential tools for current astrophysical research. Moreover, they are also enabled to transfer the lecture content to current problems.",
+          "Corresponding exercise course, supplementing the lecture from the field of statistics, hydrodynamics, plasma physics, radiative transfer, observationsl methods, or applied quantum mechanics (P3.2): Simple problem solutions shall be independently developed, specified and implemented. Students should learn to apply the content discussed in the lecture to practical tasks, also (if applicable), by means of numerical methods."
+        ],
+        "content": [
+          "The module provides an overview of concepts and experimental and/or theoretical basic research methods and tools of advanced astrophysics, by means of a lecture from the fields of statistics, hydrodynamics, plasma physics, radiative transfer, observational methods, or applied quantum mechanics (with focus on atomic and molecular physics), as well as a corresponding exercise course.",
+          "Lecture from the field of statistics, hydrodynamics, plasma physics, radiative transfer, observational methods, or applied quantum mechanics (P3.1): The lecture provides an overview of the concepts of statistical methods and their application to (observational) data analysis, or of concepts and methods of hydrodynamics (including numerical aspects), or of plasma physics, or of concepts and methods of radiative transfer in different astrophysical environments and wavelength domains, or of concepts and methods of observational methods and the design and operation of instruments and telescopes, or of concepts and methods of applied quantum mechanics, with focus on atomic and molecular physics.",
+          "Corresponding exercise course, supplementing the lecture from the field of statistics, hydrodynamics, plasma physics, radiative transfer, observationsl methods, or applied quantum mechanics (P3.2): The contents discussed in the lecture are practised using corresponding applications, including numerical methods."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 1",
+        "title_full": "Current Research Topics in Advanced Biophysics",
+        "short_title": "Current Research Topics in Biophysics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 1", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Joachim Rädler" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 1.1 Current Research Topics in Advanced Biophysics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 1.2 Current Research Topics in Advanced Biophysics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced biophysics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced biophysics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 2",
+        "title_full": "Current Research Topics in Advanced Solid State Physics and Nanophysics",
+        "short_title": "Current Research Topics in Solid State Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 2", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "PD Dr. Theobald Lohmüller" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 2.1 Current Research Topics in Advanced Solid State Physics and Nanophysics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 2.2 Current Research Topics in Advanced Solid State Physics and Nanophysics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced solid state physics and nanophysics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced solid state physics and nanophysics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 3",
+        "title_full": "Current Research Topics in Advanced Elementary Particle Physics",
+        "short_title": "Current Research Topics in Particle Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 3", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Otmar Biebel, Prof. Dr. Thomas Kuhr" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 3.1 Current Research Topics in Advanced Elementary Particle Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 3.2 Current Research Topics in Advanced Elementary Particle Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced elementary particle physics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced elementary particle physics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 4",
+        "title_full": "Current Research Topics in Advanced Artificial Intelligence",
+        "short_title": "Current Research Topics in Advanced AI",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 4", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Daniel Grün" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 4.1 Current Research Topics in Advanced Artificial Intelligence (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 4.2 Current Research Topics in Advanced Artificial Intelligence (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced artificial intelligence. They gain an understanding of the theoretical background and how to apply such methods in practice."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced artificial intelligence. Special attention is paid to recent developments in research. Theoretical aspects and their practical implementation are covered."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 5",
+        "title_full": "Current Research Topics in Advanced Laser Physics",
+        "short_title": "Current Research Topics in Advanced Laser Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 5", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Apl. Prof. Dr. Vladislav Yakovlev" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 5.1 Current Research Topics in Advanced Laser Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 5.2 Current Research Topics in Advanced Laser Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced laser physics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced laser physics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 6",
+        "title_full": "Current Research Topics in Advanced Medical Physics",
+        "short_title": "Current Research Topics in Advanced Medical Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 6", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Katia Parodi" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 6.1 Current Research Topics in Advanced Medical Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 6.2 Current Research Topics in Advanced Medical Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced medical physics. Moreover, they acquire practical skills relevant to such recent research areas."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced medical physics. Special attention is paid to recent developments in research, including possibilities of practical insights."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 7",
+        "title_full": "Current Research Topics in Advanced Quantum Physics",
+        "short_title": "Current Research Topics in Advanced Quantum Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 7", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Immanuel Bloch" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 7.1 Current Research Topics in Advanced Quantum Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 7.2 Current Research Topics in Advanced Quantum Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of current research topics in advanced quantum physics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of current topics in advanced quantum physics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 8",
+        "title_full": "Prospective Advanced Research Topics in Modern Experimental Physics",
+        "short_title": "Prospective Advanced Research Topics in Modern Experimental Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 8", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Dean of Studies" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 8.1 Prospective Advanced Research Topics in Modern Experimental Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 8.2 Prospective Advanced Research Topics in Modern Experimental Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of prospective advanced topics in modern experimental physics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of prospective advanced topics in modern experimental physics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 9",
+        "title_full": "Advanced Research Topics in Advanced and Applied Quantum Mechanics",
+        "short_title": "Advanced Research Topics in Advanced and Applied Quantum Mechanics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 9", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Jan von Delft" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 9.1 Advanced Research Topics in Advanced and Applied Quantum Mechanics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 9.2 Advanced Research Topics in Advanced and Applied Quantum Mechanics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of advanced research topics in advanced and applied quantum mechanics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 10",
+        "title_full": "Advanced Research Topics in Quantum Field Theory and Gauge Theories",
+        "short_title": "Advanced Research Topics in Quantum Field Theory and Gauge Theories",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 10", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Georgi Dvali" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 10.1 Advanced Research Topics in Quantum Field Theory and Gauge Theories (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 10.2 Advanced Research Topics in Quantum Field Theory and Gauge Theories (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of advanced research topics in quantum field theory and gauge theories. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 11",
+        "title_full": "Advanced Research Topics in Cosmology, General Relativity, and Differential Geometry",
+        "short_title": "Advanced Research Topics in Cosmology, General Relativity, and Differential Geometry",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 11", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Viatcheslav Mukhanov" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 11.1 Advanced Research Topics in Cosmology, General Relativity, and Differential Geometry (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 11.2 Advanced Research Topics in Cosmology, General Relativity, and Differential Geometry (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of advanced research topics in cosmology, general relativity and differential geometry. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 12",
+        "title_full": "Advanced Research Topics in String Theory and Geometry",
+        "short_title": "Advanced Research Topics in String Theory and Geometry",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 12", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Dieter Lüst" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 12.1 Advanced Research Topics in String Theory and Geometry (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 12.2 Advanced Research Topics in String Theory and Geometry (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of advanced research topics in string theory and geometry. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 13",
+        "title_full": "Advanced Research Topics in Statistical Physics and Stochastics",
+        "short_title": "Advanced Research Topics in Statistical Physics and Stochastics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 13", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Erwin Frey" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 13.1 Advanced Research Topics in Statistical Physics and Stochastics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 13.2 Advanced Research Topics in Statistical Physics and Stochastics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of advanced research topics in statistical physics and stochastics. This includes topics from the fields of quantum systems, complex many-body systems, soft and living matter, and biological systems. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 14",
+        "title_full": "Prospective Advanced Research Topics in Theoretical and Mathematical Physics",
+        "short_title": "Prospective Advanced Research Topics in Theoretical and Mathematical Physics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "1st semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 14", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Jan von Delft" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 14.1 Prospective Advanced Research Topics in Theoretical and Mathematical Physics (Lecture)",
+                "SWS": 3,
+                "Präsenzzeit (h)": 45,
+                "Selbststudium (h)": 75
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 14.2 Prospective Advanced Research Topics in Theoretical and Mathematical Physics (Exercise Course)",
+                "SWS": 1,
+                "Präsenzzeit (h)": 15,
+                "Selbststudium (h)": 45
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 1 to WP 14, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Students acquire in-depth knowledge and gain an understanding of the discussed topics."
+        ],
+        "content": [
+          "The module provides an in-depth discussion of prospective advanced research topics in theoretical and mathematical physics. Special attention is paid to recent developments in research."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 15",
+        "title_full": "Presentation of Basic Concepts and Methods of Advanced Astrophysics",
+        "short_title": "Presentation of Basic Concepts and Methods",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 15", "3 CP"] },
+          { "label": "Workload", "value": "90 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Daniel Grün" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 15.1 Presentation of Basic Concepts and Methods of Advanced Astrophysics (Seminar)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "Participating students will learn how specific astrophysical concepts and methods can be used to investigate a wide range of current astrophysical questions. The presentations will be prepared by the students supported by experienced supervisors, and they will learn (besides the actual topic of the talk) how to give a scientific presentation, and how to use modern visual media."
+        ],
+        "content": [
+          "The module provides an overview of basic concepts and methods of advanced astrophysics. The students will present seminar talks, selected from a variety of topics covered by the working groups of the University Observatory and collaborating institutes. In this respect, the seminar talks also offer an opportunity to become familiar with the various research activities of the University Observatory, and to facilitate the choice of a topic for the upcoming Master's thesis."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 16",
+        "title_full": "Instrumental Methods of Advanced Astrophysics in Practice",
+        "short_title": "Instrumental Methods in Practice",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 16", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Dr. Arno Riffeser" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lab course",
+                "Titel": "WP 16.1 Instrumental Methods of Advanced Astrophysics in Practice (Lab Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 16.2 Instrumental Methods of Advanced Astrophysics in Practice (Exercise Course)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Scientific protocol and presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this module is to practise various observational/instrumental techniques and methods, the handling of observational/instrumental data (reduction and analysis), and the critical evaluation and scientific documentation of corresponding results. This is a first introduction to working methods based on observational instruments and techniques."
+        ],
+        "content": [
+          "Content of this module is a lab course and practical exercises on instrumental methods of advanced astrophysics. The corresponding experiments can be (i) either performed as a one-semester lab project within the observationally/instrumentally oriented working groups at the USM or collaborating groups in Garching, supervised by experienced scientists, or (ii) as a series of different lab-courses and exercises conducted at the USM. In case (i), the experiments will be designed by the individual working groups, whilst in case (ii) they will be selected from a pool of topics:",
+          "Photometric and/or spectroscopic observations at the USM Mount Wendelstein Observatory, with follow-up data reduction and analysis, observations and analysis of the Galactic 21 cm line with our 2-m radio telescope, and lab-experiments covering interferometry, adaptive optics, and spectroscopy.",
+          "The various topics might be updated and/or exchanged from time to time, following the astrophysical progress and change of focus."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 17",
+        "title_full": "Numerical Methods of Advanced Astrophysics in Practice",
+        "short_title": "Numerical Methods in Practice",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 17", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lab course",
+                "Titel": "WP 17.1 Numerical Methods of Advanced Astrophysics in Practice (Lab Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 17.2 Numerical Methods of Advanced Astrophysics in Practice (Exercise Course)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Scientific protocol and presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of the course is to understand and to apply numerical algorithms, procedures, and methods. Students will practise the use of operating systems, the coding of computer programs, and the visualization and critical evaluation and documentation of numerical results. This is a first step to introduce students to scientific numerical working methods."
+        ],
+        "content": [
+          "Content of this module is a lab course and practical exercises on numerical methods of advanced astrophysics. The corresponding experiments can be (i) either performed as a one-semester lab project within the theoretically/numerically oriented working groups at the USM or collaborating groups in Garching, supervised by experienced scientists, or (ii) as a series of different lab-courses and exercises conducted at the USM. In case (i), the numerical experiments (related to prototypical astrophysical problems) will be designed by the individual working groups, whilst in case (ii) they will be selected from a pool of topics:",
+          "Integration methods, linear equation systems and matrix inversion, differential equations, N-body simulations, Monte Carlo simulations (random numbers and radiative transfer), MCMC (Monte Carlo Markov Chain) methods.",
+          "These topics might be updated and/or exchanged from time to time, following the astrophysical progress and change of focus.",
+          "All numerical methods will be used to solve prototypical astrophysical problems."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 18",
+        "title_full": "Current Research Approaches in Advanced Astrophysics I",
+        "short_title": "Current Research Approaches I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 18", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Kevin Heng" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 18.1 Current Research Approaches in Advanced Astrophysics 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 18.2 Current Research Approaches in Advanced Astrophysics 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 18.3 Current Research Approaches in Advanced Astrophysics 1 (Seminar)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this module is to provide students with a deep understanding of the fundamental knowledge, concepts and methods of current research in one of the major branches of astrophysics, as well as to become familiar with concrete applications to typical situations. In the seminar, participating students will present additional material and/or important details not covered in the lecture, and in the exercise course they will be enabled to solve corresponding problems (referring to the contents of both lecture and seminar), on the basis of understanding the complex interrelation between the involved astrophysical processes. This module, if chosen, will substantially facilitate an understanding of the scientific background of the upcoming Master's thesis, when conducted on a similar topic as covered here.",
+          "Lecture: Current Research Approaches in Advanced Astrophysics 1 (WP 18.1): Students should gain an overview on the current research status of a specific, important branch of astrophysics, by providing them with the fundamental knowledge and insights into corresponding astrophysical processes and procedures as well as their concrete applications. In particular, students should learn to recognise interrelationships across topics.",
+          "Exercise course: Current Research Approaches in Advanced Astrophysics 1 (WP 18.2): Students should learn to apply the contents discussed in the lecture and seminar to practical tasks. Simple problem solutions are to be developed, specified and implemented independently.",
+          "Seminar: Current Research Approaches in Advanced Astrophysics 1 (WP 18.3): Participating students will present additional material and/or important details about the current research status of the specific field that are not covered in the lecture. They should learn how specific concepts and methods can be used to investigate corresponding current astrophysical questions. The presentations will be prepared by the students under the guidance of experienced supervisors, and they will learn (besides the actual topic of the talk) how to give a scientific presentation, and how to use modern visual media."
+        ],
+        "content": [
+          "The module comprises a lecture covering current research in one of the major astrophysical branches, and a corresponding seminar and exercise course. During the lecture, fundamental concepts and methods of the field will be discussed, whilst during the seminar, specific aspects of current research will be detailed by participating students.",
+          "Lecture: Current Research Approaches in Advanced Astrophysics 1 (WP 18.1): In this lecture, the most important concepts and methods of one of the major branches of astrophysics are outlined, leading also to an understanding of the interplay of the corresponding astrophysical processes.",
+          "Exercise course: Current Research Approaches in Advanced Astrophysics 1 (WP 18.2): The contents discussed in the lecture and seminar will be practised using typical applications.",
+          "Seminar: Current Research Approaches in Advanced Astrophysics 1 (WP 18.3): In this seminar, specific aspects of current research in the field covered by the lecture will be presented by participating students, both with respect to concepts and methods, as well as with respect to examples for typical applications. The seminar is particularly intended to cover those details which are not discussed in the lecture."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 19",
+        "title_full": "Basic Research Concepts of Advanced Astrophysics I",
+        "short_title": "Basic Research Concepts I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 19", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 19.1 Basic Research Concepts of Advanced Astrophysics 1 (Lecture)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 19.2 Basic Research Concepts of Advanced Astrophysics 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this elective module is to provide students with a detailed understanding of the concepts and research methods in one of the major branches of astrophysics, as well as to become familiar with concrete applications to typical situations. Both objectives will be reached on the basis of understanding the complex interrelation between the involved astrophysical processes. This module, if chosen, will substantially facilitate an understanding of the scientific background of the upcoming Master's thesis, when conducted on a similar topic as covered here.",
+          "Lecture: Basic Research Concepts of Advanced Astrophysics 1 (WP 19.1): Students should gain a detailed overview on the current research status of a specific, important branch of astrophysics, by providing them with the fundamental knowledge and insights into field-related astrophysical processes and procedures as well as their concrete applications. In particular, students should learn how specific research concepts and methods can be used to investigate corresponding astrophysical questions, and to recognise interrelationships across topics.",
+          "Exercise course: Basic Research Concepts of Advanced Astrophysics 1 (WP 19.2): Students should learn to apply the contents discussed in the lecture to practical tasks. Simple problem solutions are to be developed, specified and implemented independently."
+        ],
+        "content": [
+          "The module comprises a lecture concentrating on one of the major astrophysical branches, and a corresponding exercise course. During the lecture, fundamental concepts and methods of the field will be discussed in detail.",
+          "Lecture: Basic Research Concepts of Advanced Astrophysics 1 (WP 19.1): In this 4-SWS lecture, the most important concepts and methods of one of the major branches of astrophyiscs are discussed in detail, leading to an understanding of the interplay of the corresponding astrophysical processes.",
+          "Exercise course: Basic Research Concepts of Advanced Astrophysics 1 (WP 19.2): The contents discussed in the lecture will be practised using typical applications."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 20",
+        "title_full": "Current Research Approaches in Advanced Astrophysics II",
+        "short_title": "Current Research Approaches II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 20", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Kevin Heng" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 20.1 Current Research Approaches in Advanced Astrophysics 2 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 20.2 Current Research Approaches in Advanced Astrophysics 2 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 20.3 Current Research Approaches in Advanced Astrophysics 2 (Seminar)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Presentation",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this elective module is to provide students with a deep understanding of the fundamental knowledge, concepts and methods of current research in one of the major branches of astrophysics, as well as to become familiar with concrete applications to typical situations. In the seminar, participating students will present additional material and/or important details not covered in the lecture, and in the exercise course they will be enabled to solve corresponding problems (referring to the contents of both lecture and seminar), on the basis of understanding the complex interrelation between the involved astrophysical processes. This module, if chosen, will substantially facilitate an understanding of the scientific background of the upcoming Master's thesis, when conducted on a similar topic as covered here.",
+          "Lecture: Current Research Approaches in Advanced Astrophysics 2 (WP 20.1): Students should gain an overview on the current research status of a specific, important branch of astrophysics, by providing them with the fundamental knowledge and insights into corresponding astrophysical processes and procedures as well as their concrete applications. In particular, students should learn to recognise interrelationships across topics.",
+          "Exercise course: Current Research Approaches in Advanced Astrophysics 2 (WP 20.2): Students should learn to apply the contents discussed in the lecture and seminar to practical tasks. Simple problem solutions are to be developed, specified and implemented independently.",
+          "Seminar: Current Research Approaches in Advanced Astrophysics 2 (WP 20.3): Participating students will present additional material and/or important details about the current research status of the specific field that are not covered in the lecture. They should learn how specific concepts and methods can be used to investigate corresponding current astrophysical questions. The presentations will be prepared by the students under the guidance of experienced supervisors, and they will learn (besides the actual topic of the talk) how to give a scientific presentation, and how to use modern visual media."
+        ],
+        "content": [
+          "The module comprises a lecture covering current research in one of the major astrophysical branches, and a corresponding seminar and exercise course. During the lecture, fundamental concepts and methods of the field will be discussed, whilst during the seminar, specific aspects of current research will be detailed by participating students.",
+          "Lecture: Current Research Approaches in Advanced Astrophysics 2 (WP 20.1): In this lecture, the most important concepts and methods of one of the major branches of astrophysics are outlined, leading also to an understanding of the interplay of the corresponding astrophysical processes.",
+          "Exercise course: Current Research Approaches in Advanced Astrophysics 2 (WP 20.2): The contents discussed in the lecture and seminar will be practised using typical applications.",
+          "Seminar: Current Research Approaches in Advanced Astrophysics 2 (WP 20.3): In this seminar, specific aspects of current research in the field covered by the lecture will be presented by participating students, both with respect to concepts and methods, as well as with respect to examples for typical applications. The seminar is particularly intended to cover those details which are not discussed in the lecture."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 21",
+        "title_full": "Basic Research Concepts of Advanced Astrophysics II",
+        "short_title": "Basic Research Concepts II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 21", "9 CP"] },
+          { "label": "Workload", "value": "270 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 21.1 Basic Research Concepts of Advanced Astrophysics 2 (Lecture)",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 21.2 Basic Research Concepts of Advanced Astrophysics 2 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The aim of this elective module is to provide students with a detailed understanding of the concepts and research methods in one of the major branches of astrophysics, as well as to become familiar with concrete applications to typical situations. Both objectives will be reached on the basis of understanding the complex interrelation between the involved astrophysical processes. This module, if chosen, will substantially facilitate an understanding of the scientific background of the upcoming Master's thesis, when conducted on a similar topic as covered here.",
+          "Lecture: Basic Research Concepts of Advanced Astrophysics 2 (WP 21.1): Students should gain a detailed overview on the current research status of a specific, important branch of astrophysics, by providing them with the fundamental knowledge and insights into field-related astrophysical processes and procedures as well as their concrete applications. In particular, students should learn how specific research concepts and methods can be used to investigate corresponding astrophysical questions, and to recognise interrelationships across topics.",
+          "Exercise course: Basic Research Concepts of Advanced Astrophysics 2 (WP 21.2): Students should learn to apply the contents discussed in the lecture to practical tasks. Simple problem solutions are to be developed, specified and implemented independently."
+        ],
+        "content": [
+          "The module comprises a lecture concentrating on one of the major astrophysical branches, and a corresponding exercise course. During the lecture, fundamental concepts and methods of the field will be discussed in detail.",
+          "Lecture: Basic Research Concepts of Advanced Astrophysics 2 (WP 21.1): In this 4-SWS lecture, the most important concepts and methods of one of the major branches of astrophyiscs are discussed in detail, leading to an understanding of the interplay of the corresponding astrophysical processes.",
+          "Exercise course: Basic Research Concepts of Advanced Astrophysics 2 (WP 21.2): The contents discussed in the lecture will be practised using typical applications."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 22",
+        "title_full": "Stars, Planets, Star Formation I",
+        "short_title": "Stars, Planets, Star Formation I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 22", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 22.1 Stars, Planets, Star Formation 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 22.2 Stars, Planets, Star Formation 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the properties of stars and/or planets, and/or into the various processes controlling and affecting the formation of stars. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of stellar and/or planetary structure and evolution and/or of star formation. The contents discussed in the lecture are practised by means of typical applications."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 23",
+        "title_full": "Circumstellar Disks and Planet Formation I",
+        "short_title": "Circumstellar Disks and Planet Formation I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Module availability", "value": "WiSe and SoSe" },
+          { "label": "Module number and ECTS", "value": ["WP 23", "6 CP"] },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Duration", "value": "1 semester" },
+          { "label": "Responsibility", "value": "Prof. Dr. Til Birnstiel" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 23.1 Circumstellar Disks and Planet Formation 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 23.2 Circumstellar Disks and Planet Formation 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Participation requirements", "value": "None" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" },
+          {
+            "label": "Examinations (duration; weighting) and pre-examination requirements",
+            "value": [
+              "Written exam or oral examination",
+              "Pre-examination requirements: ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully."
+            ]
+          }
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the properties and evolution of circumstellar disks, and the formation of planets. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of circumstellar disks and the formation of planets. The contents discussed in the lecture are practised by means of typical applications."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 24",
+        "title_full": "Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium I",
+        "short_title": "Radiative Processes in the Atmospheres I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 24.1 Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 24.2 Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 24", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Kevin Heng" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of radiative processes in astrophysics, particularly in the atmospheres of planets, stars, and in the Interstellar Medium. The contents discussed in the lecture are practised by means of typical applications."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the the approaches and methods of radiative transfer in astrophysics. Important radiative processes and their effects within the atmospheres of planets, stars, and in the Interstellar Medium should be understood. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 25",
+        "title_full": "Structure and Evolution of Galaxies I",
+        "short_title": "Structure and Evolution of Galaxies I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 25.1 Structure and Evolution of Galaxies 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 25.2 Structure and Evolution of Galaxies 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 25", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research on the structure and evolution of galaxies. The contents discussed in the lecture are practised by means of typical applications."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the structure and evolution of galaxies. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 26",
+        "title_full": "Cosmology and Large Scale Structures I",
+        "short_title": "Cosmology and Large Scale Structures I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 26.1 Cosmology and Large Scale Structures 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 26.2 Cosmology and Large Scale Structures 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 26", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Jochen Weller" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research on Cosmology, as well as studies of the design and properties of large-scale structures. The contents discussed in the lecture are practised by means of typical applications."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into Cosmology and Large Scale Structures. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 27",
+        "title_full": "Specific Research Approaches in the Application of Experimental and Observational Methods I",
+        "short_title": "Experimental and Observational Methods I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 27.1 Specific Research Approaches in the Application of Experimental and Observational Methods 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 27.2 Specific Research Approaches in the Application of Experimental and Observational Methods 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 27", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Joseph Mohr" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and applications of selected experimental and observational methods in astrophysics. The contents discussed in the lecture are practised by means of typical examples."
+        ],
+        "objectives": [
+          "By providing basic knowledge and insights into experimental and observational methods in astrophysics as well as their concrete applications, students should develop the ability to transfer the content presented in the lecture to current problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 28",
+        "title_full": "Specific Research Approaches in the Application of Theoretical and Numerical Methods I",
+        "short_title": "Theoretical and Numerical Methods I",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 15 to WP 28, compulsory elective modules amounting to 30 ECTS credits must be selected. Students who choose the compulsory elective module WP 16 may not choose the compulsory elective module WP 17. Students who choose the compulsory elective module WP 17 may not choose the compulsory elective module WP 16." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "2nd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 28.1 Specific Research Approaches in the Application of Theoretical and Numerical Methods 1 (Lecture)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 28.2 Specific Research Approaches in the Application of Theoretical and Numerical Methods 1 (Exercise Course)",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 28", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and applications of selected theoretical and numerical methods in astrophysics. The contents discussed in the lecture are practised by means of typical examples. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "By providing basic knowledge and insights into theoretical and numerical methods in astrophysics as well as their concrete applications, students should develop the ability to transfer the content presented in the lecture to current problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 29",
+        "title_full": "Stars, Planets, Star Formation II",
+        "short_title": "Stars, Planets, Star Formation II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 29.1 Stars, Planets, Star Formation 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 29.2 Stars, Planets, Star Formation 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 29", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of stellar and/or planetary structure and evolution and/or of star formation. The contents discussed in the lecture are practised by means of typical applications. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the properties of stars and/or planets, and/or into the various processes controlling and affecting the formation of stars. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 30",
+        "title_full": "Circumstellar Disks and Planet Formation II",
+        "short_title": "Circumstellar Disks and Planet Formation II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 30.1 Circumstellar Disks and Planet Formation 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 30.2 Circumstellar Disks and Planet Formation 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 30", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Til Birnstiel" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of circumstellar disks and the formation of planets. The contents discussed in the lecture are practised by means of typical applications. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the properties and evolution of circumstellar disks, and the formation of planets. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 31",
+        "title_full": "Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium II",
+        "short_title": "Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 31.1 Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 31.2 Radiative Processes in the Atmospheres of Planets, Stars, and the Interstellar Medium 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 31", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Kevin Heng" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research of radiative processes in astrophysics, particularly in the atmospheres of planets, stars, and in the Interstellar Medium. The contents discussed in the lecture are practised by means of typical applications. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the approaches and methods of radiative transfer in astrophysics. Important radiative processes and their effects within the atmospheres of planets, stars, and in the Interstellar Medium should be understood. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 32",
+        "title_full": "Structure and Evolution of Galaxies II",
+        "short_title": "Structure and Evolution of Galaxies II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 32.1 Structure and Evolution of Galaxies 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 32.2 Structure and Evolution of Galaxies 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 32", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research on the structure and evolution of galaxies. The contents discussed in the lecture are practised by means of typical applications. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into the structure and evolution of galaxies. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 33",
+        "title_full": "Cosmology and Large Scale Structures II",
+        "short_title": "Cosmology and Large Scale Structures II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 33.1 Cosmology and Large Scale Structures 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 33.2 Cosmology and Large Scale Structures 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 33", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Jochen Weller" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and methods used within the research on Cosmology, as well as studies of the design and properties of large-scale structures. The contents discussed in the lecture are practised by means of typical applications. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "The lecture shall provide the students with basic knowledge and insights into Cosmology and Large Scale Structures. From this knowledge, and the concrete interpretation of corresponding theoretical predictions, students should develop the ability to transfer the content presented in the lecture to current astrophysical problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 34",
+        "title_full": "Specific Research Approaches in the Application of Experimental and Observational Methods II",
+        "short_title": "Experimental and Observational Methods II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 34.1 Specific Research Approaches in the Application of Experimental and Observational Methods 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 34.2 Specific Research Approaches in the Application of Experimental and Observational Methods 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 34", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Joseph Mohr" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and applications of selected experimental and observational methods in astrophysics. The contents discussed in the lecture are practised by means of typical examples. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "By providing basic knowledge and insights into experimental and observational methods in astrophysics as well as their concrete applications, students should develop the ability to transfer the content presented in the lecture to current problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 35",
+        "title_full": "Specific Research Approaches in the Application of Theoretical and Numerical Methods II",
+        "short_title": "Theoretical and Numerical Methods II",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "MSc Physics" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: With regard to the compulsory elective modules WP 29 to WP 35, one compulsory elective module must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Lecture",
+                "Titel": "WP 35.1 Specific Research Approaches in the Application of Theoretical and Numerical Methods 2 (Lecture)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              },
+              {
+                "Typ": "Exercise course",
+                "Titel": "WP 35.2 Specific Research Approaches in the Application of Theoretical and Numerical Methods 2 (Exercise Course)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 2,
+                "Präsenzzeit (h)": 30,
+                "Selbststudium (h)": 60,
+                "ECTS": 3
+              }
+            ]
+          },
+          { "label": "Workload", "value": "180 h" },
+          { "label": "Module number and ECTS", "value": ["WP 35", "6 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Written exam or oral examination" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Klaus Dolag" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module (lecture plus exercise course) provides the students with an overview of concepts and applications of selected theoretical and numerical methods in astrophysics. The contents discussed in the lecture are practised by means of typical examples. This module is recommended to be selected if its contents comply with the focus of the students’ forthcoming Master’s Thesis."
+        ],
+        "objectives": [
+          "By providing basic knowledge and insights into theoretical and numerical methods in astrophysics as well as their concrete applications, students should develop the ability to transfer the content presented in the lecture to current problems and questions. During the exercise course, simple problem solutions shall be independently developed, specified and implemented, both using analytic and, if required, computational approaches. In this way, students should learn to apply the content discussed in the lecture to practical tasks."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 36",
+        "title_full": "Research Project: Introduction to Scientific Working Methods in the Area of Experimental Working and Instrument Development in Astronomy",
+        "short_title": "Research Project: Experimental Working and Instrument Development in Astronomy",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly one of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 36.1 Scientific Working Methods in the Area of Experimental Working and Instrument Development in Astronomy (Project Seminar)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              },
+              {
+                "Typ": "Colloquium",
+                "Titel": "WP 36.2 Scientific Working Methods in the Area of Experimental Working and Instrument Development in Astronomy (Colloquium)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              }
+            ]
+          },
+          { "label": "Workload", "value": "360 h" },
+          { "label": "Module number and ECTS", "value": ["WP 36", "12 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will not be graded." },
+          { "label": "Type of examination", "value": "Presentation" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The core content of the module is the preparation of a scientific research project, with focus on the required scientific working methods, and regarding the area of “Experimental Working and Instrument Development in Astronomy”. A project seminar and a colloquium serve as an introduction to the Master's thesis in terms of subject specialisation. Together with the module on scientific project planning and the final (thesis) module, the current module forms an inseparable unit and must therefore be taken in the same working group in which the Master's thesis is to be conducted. The module contains concepts and methods from one of the main areas of research in astronomy, and comprises a preparatory project split into different tasks. By working on such preparatory tasks/sub-projects, students should familiarise with the area-specific experimental and observational methods and instrumental techniques. The lecturer/supervisor will organise the sub-projects under individual guidance and give advice on how to work on them. Students should outline the knowledge they have acquired by regularly reporting on their progress (in oral or written form). In a project seminar, students will give a presentation related to the astrophysical/astronomical area of their future Master's thesis, demonstrating which scientific methods and techniques (experimental, observational, and instrumental) are relevant in this context, discussing the astronomical background, and outlining current problems. The corresponding colloquium is aimed at reflecting on and discussing fundamental issues in the chosen subject, particularly regarding its current state of research and related observations and instruments. Moreover, the colloquium should clarify the student’s progress in understanding all relevant topics and issues, and to guide the students in improving potential shortcomings. The above two courses shall be tightly connected with a literature study, which is intensified by working on case studies. The aim is, among others, to create an oral and/or poster-presentation, as well as an essay that might be valuable for the introduction of the written version of the Master's thesis."
+        ],
+        "objectives": [
+          "The aim of this module is to familiarise students with the current state of research in those astrophysical/astronomical fields central to their future Master’s thesis. The focus is here on the scientific working methods in the area of “Experimental Working and Instrument Development in Astronomy”. Particularly, the students should acquire the necessary knowledge and theoretical and practical skills to such an extent that they can successfully apply them in their Master’s thesis work. To this end, they are individually supported by supervisors. The aim of the project seminar is to impart specific knowledge from the above-mentioned special field. Students should be able to transfer the content covered in the course – and leading up to the Master's thesis -- to current scientific problems. The aim of the colloquium is to serve as a working forum for analysing the current state of research, as well as to reveal the students’ progress in understanding all relevant topics and issues."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 37",
+        "title_full": "Research Project: Introduction to Scientific Working Methods in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics",
+        "short_title": "Research Project: Theoretical and Numerical Methods in Astrophysics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly one of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 37.1 Scientific Working Methods in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics (Project Seminar)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              },
+              {
+                "Typ": "Colloquium",
+                "Titel": "WP 37.2 Scientific Working Methods in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics (Colloquium)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              }
+            ]
+          },
+          { "label": "Workload", "value": "360 h" },
+          { "label": "Module number and ECTS", "value": ["WP 37", "12 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will not be graded." },
+          { "label": "Type of examination", "value": "Presentation" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The core content of the module is the preparation of a scientific research project, with focus on the required scientific working methods, and regarding the area of the “Development and Application of Theoretical and Numerical Methods in Astrophysics”. A project seminar and a colloquium serve as an introduction to the Master's thesis in terms of subject specialisation. Together with the module on scientific project planning and the final (thesis) module, the current module forms an inseparable unit and must therefore be taken in the same working group in which the Master's thesis is to be conducted. The module contains concepts and methods from one of the main areas of research in astrophysics, and comprises a preparatory project split into different tasks. By working on such preparatory tasks/sub-projects, students should familiarise with the area-specific theoretical and numerical methods. The lecturer/supervisor will organise the sub-projects under individual guidance and give advice on how to work on them. Students should outline the knowledge they have acquired by regularly reporting on their progress (in oral or written form). In a project seminar, students will give a presentation related to the astrophysical area of their future Master's thesis, demonstrating which scientific methods (theoretical and numerical) are relevant in this context, discussing the physical and numerical background, and outlining current problems. The corresponding colloquium is aimed at reflecting on and discussing fundamental issues in the chosen subject, particularly regarding its current state of research. Moreover, the colloquium should clarify the student’s progress in understanding all relevant topics and issues, and to guide the students in improving potential shortcomings. The above two courses shall be tightly connected with a literature study, which is intensified by working on case studies. The aim is, among others, to create an oral and/or poster-presentation, as well as an essay that might be valuable for the introduction of the written version of the Master's thesis."
+        ],
+        "objectives": [
+          "The aim of this module is to familiarise students with the current state of research in those astrophysical fields central to their future Master’s thesis. The focus is here on the scientific working methods in the area of “Development and Application of Theoretical and Numerical Methods”. Particularly, the students should acquire the necessary knowledge and skills to such an extent that they can successfully apply them in their Master’s thesis work. To this end, they are individually supported by supervisors. The aim of the project seminar is to impart specific knowledge from the above-mentioned special field. Students should be able to transfer the content covered in the course – and leading up to the Master's thesis -- to current scientific problems. The aim of the colloquium is to serve as a working forum for analysing the current state of research, as well as to reveal the students’ progress in understanding all relevant topics and issues."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 38",
+        "title_full": "Research Project: Scientific Project Planning in the Area of Experimental Working and Instrument Development in Astronomy",
+        "short_title": "Research Project: Project Planning Experimental Working and Instrument Development in Astronomy",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly one of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 38.1 Scientific Project Planning in the Area of Experimental Working and Instrument Development in Astronomy (Project Seminar)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              },
+              {
+                "Typ": "Tutorial",
+                "Titel": "WP 38.2 Scientific Project Planning in the Area of Experimental Working and Instrument Development in Astronomy (Tutorial)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              }
+            ]
+          },
+          { "label": "Workload", "value": "360 h" },
+          { "label": "Module number and ECTS", "value": ["WP 38", "12 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will not be graded." },
+          { "label": "Type of examination", "value": "Presentation" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The core content of the module is the preparation of a scientific research project, with focus on the required scientific project planning, and regarding the area of “Experimental Working and Instrument Development in Astronomy”. A project seminar and a tutorial serve as an introduction and guidance towards this focus, respectively, and shall be related to potential topics of the future Master’s thesis. Together with the module on scientific working methods and the final (thesis) module, the current module forms an inseparable unit and must therefore be taken in the same working group in which the Master's thesis is to be conducted. The module contains general and astrophysical/astronomical area-specific concepts, and comprises a preparatory project related to the area of the future Master’s thesis. By working on such a preparatory project, students should familiarise with scientific project planning, such that they can successfully apply the acquired knowledge and concepts to other projects (e.g., but not exclusively, related to their future Master's thesis). The lecturer will organise the preparatory project under individual guidance and, if necessary, will help with advice. Students should regularly outline their progress in form of oral or written reports. In a project seminar, students will give a presentation on scientific project planning, by means of a case-study related to the astrophysical/astronomical area of their future Master's thesis. In particular, they should stress the importance of defining the scope, allocating resources efficiently, establishing realistic timelines and milestones, implementing robust data management strategies, and conducting thorough risk assessments, exemplified for the above case-study. The corresponding tutorium is aimed at identifying and discussing fundamental issues related to the chosen subject. Particular topics (for the considered area of experimental working and instrument development in Astronomy) are time-lines, resource allocation and collaboration, data-management strategies, and risk assessments, and the tutorium should serve to help the student in establishing these issues for the considered preparatory project."
+        ],
+        "objectives": [
+          "The aim of this module is to familiarise students with scientific project planning, particularly in the area of “Experimental Working and Instrument Development in Astronomy”, and related to topics central to their future Master’s thesis. The students should acquire the necessary background, knowledge, and skills to such an extent that they can successfully apply them in their Master’s thesis project and in their subsequnt working career, be it inside or outside science. To this end, they are individually supported by supervisors. The aim of the project seminar is to teach students with the specific background, knowledge, and skills required to successfully plan and conduct a scientific project that either has an experimental/observational character, or concentrates on the development of instruments, by means of presenting a field-typical case-study. Students should be able to transfer the content covered in the course – and leading up to the Master's thesis -- to the planning of other (scientific and non-scientific) projects. The aim of the tutorium is to help students in identifying and discussing fundamental issues related to the chosen subject, particular those which have been mentioned in the above content section. Moreover, the tutorium will enable the supervisors to evaluate the students’ progress in understanding and considering all relevant topics and issues, and to guide the students in improving potential shortcomings."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 39",
+        "title_full": "Research Project: Scientific Project Planning in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics",
+        "short_title": "Research Project: Project Planning Theoretical and Numerical Methods in Astrophysics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module with mandatory courses" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly one of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "None" },
+          { "label": "Recommended for", "value": "3rd semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Seminar",
+                "Titel": "WP 39.1 Scientific Project Planning in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics (Project Seminar)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              },
+              {
+                "Typ": "Tutorial",
+                "Titel": "WP 39.2 Scientific Project Planning in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics (Tutorial)",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 4,
+                "Präsenzzeit (h)": 60,
+                "Selbststudium (h)": 120,
+                "ECTS": 6
+              }
+            ]
+          },
+          { "label": "Workload", "value": "360 h" },
+          { "label": "Module number and ECTS", "value": ["WP 39", "12 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will not be graded." },
+          { "label": "Type of examination", "value": "Presentation" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The core content of the module is the preparation of a scientific research project, with focus on the required scientific project planning, and regarding the area of the “Development and Application of Theoretical and Numerical methods in Astrophysics”. A project seminar and a tutorial serve as an introduction and guidance towards this focus, respectively, and shall be related to potential topics of the future Master’s thesis. Together with the module on scientific working methods and the final (thesis) module, the current module forms an inseparable unit and must therefore be taken in the same working group in which the Master's thesis is to be conducted. The module contains general and astrophysical area-specific concepts, and comprises a preparatory project related to the area of the future Master’s thesis. By working on such a preparatory project, students should familiarise with scientific project planning, such that they can successfully apply the acquired knowledge and concepts to other projects (e.g., but not exclusively, related to their future Master's thesis). The lecturer will organise the preparatory project under individual guidance and, if necessary, will help with advice. Students should regularly outline their progress in form of oral or written reports. In a project seminar, students will give a presentation on scientific project planning, by means of a case-study related to the astrophysical area of their future Master's thesis. In particular, they should stress the importance of defining the scope, allocating resources efficiently, establishing realistic timelines, implementing robust data management strategies, and conducting thorough risk assessments, exemplified for the above case-study. The corresponding tutorium is aimed at identifying and discussing fundamental issues related to the chosen subject. Particular topics (for the considered area of development and application of theoretical and numerical methods in Astrophysics) are time-lines, data-management strategies, and risk assessments, and the tutorium should serve to help the student in establishing these issues for the considered preparatory project."
+        ],
+        "objectives": [
+          "The aim of this module is to familiarise students with scientific project planning, particularly in the area of “Development and Application of Theoretical and Numerical Methods in Astrophysics”, and related to topics central to their future Master’s thesis. The students should acquire the necessary background, knowledge, and skills to such an extent that they can successfully apply them in their Master’s thesis project and in their subsequent work, be it inside or outside sience. To this end, they are individually supported by supervisors. The aim of the project seminar is to teach students with the specific background, knowledge, and skills required to successfully plan and conduct a theoretical or computational scientific project, by means of presenting a field-typical case-study. Students should be able to transfer the content covered in the course – and leading up to the Master's thesis -- to the planning of other (scientific and non-scientific) projects. The aim of the tutorium is to help students in identifying and discussing fundamental issues related to the chosen subject, particular those which have been mentioned in the above content section. Moreover, the tutorium will enable the supervisors to evaluate the students’ progress in understanding and considering all relevant topics and issues, and to guide the students in improving potential shortcomings."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 40",
+        "title_full": "Final Module in the Area of Experimental Working and Instrument Development in Astronomy",
+        "short_title": "Final Module: Experimental Working and Instrument Development in Astronomy",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly on of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "Successful participation in WP 36 and WP 38" },
+          { "label": "Recommended for", "value": "4th semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Master’s thesis",
+                "Titel": "WP 40.1 Master's Thesis in the Area of Experimental Working and Instrument Development in Astronomy",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 0,
+                "Präsenzzeit (h)": 0,
+                "Selbststudium (h)": 900,
+                "ECTS": 30
+              }
+            ]
+          },
+          { "label": "Workload", "value": "900 h" },
+          { "label": "Module number and ECTS", "value": ["WP 40", "30 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Master’s thesis" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module comprises the Master's thesis in the area of ”Experimental Working and Instrument Development in Astronomy”. Under the guidance of the supervisor of the Master's Thesis, the students will solve a specific problem (or several problems) from this area that should be related to one of the main research fields in Astronomy Astrophysics. Subsequently, the students will describe and discuss their solution (including the scientific context) and potential consequences in the written version of the Master’s Thesis. Together with the module on scientific working methods and scientific project planning, this final module forms an inseparable unit, and thus all three modules must be taken in the same working group. Under the guidance of the Master's thesis supervisor, students should at first plan the steps that lead to a successful completion of the topic, following the knowledge and strategies acquired in the module on scientific project planning. Thereafter, they should work on the solution of the concrete problem(s), using theoretical and practical methods and techniques studied in the module on scientific working methods. After having solved the problem(s) -- completely or in part, depending on the complexity and the available time frame --, the students should finally present their results (together with potential consequences) in the written version of the Master’s Thesis. The introduction of the Master’s Thesis (mostly, the scientific context) might lean on the essay formulated in the module on working methods."
+        ],
+        "objectives": [
+          "Under supervision, students should apply the content-related and methodological skills acquired during their studies to conducting a larger scientific project, solving related problems, and thereby advancing the skills they have learnt. By producing the written version of their Master’s Thesis, students should learn how to formulate and present a scientific publication independently."
+        ],
+        "references": [
+          "None"
+        ]
+      },
+      {
+        "code": "WP 41",
+        "title_full": "Final Module in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics",
+        "short_title": "Final Module: Theoretical and Numerical Methods in Astrophysics",
+        "table_fields": [
+          { "label": "Module type", "value": "Compulsory elective module" },
+          { "label": "Usability of the module in other programmes", "value": "None" },
+          { "label": "Elective guidelines", "value": "The module can be selected in compliance with the following rules: There must be taken exactly on of the compulsory elective areas \"Experimental Working and Instrument Development in Astronomy\" and \"Development and Application of Theoretical and Numerical Methods in Astrophysics\". By doing so, the following compulsory elective modules must be selected from the compulsory elective modules WP 36 to WP 41: 1. For the compulsory elective area \"Experimental Working and Instrument Development in Astronomy\", the compulsory elective modules WP 36, WP 38 and WP 40 must be chosen. 2. For the compulsory elective area \"Development and Application of Theoretical and Numerical Methods in Astrophysics\", the compulsory elective modules WP 37, WP 39 and WP 41 must be chosen." },
+          { "label": "Entry requirements", "value": "Successful participation in WP 37 and WP 39" },
+          { "label": "Recommended for", "value": "4th semester" },
+          { "label": "Duration", "value": "1 semester" },
+          {
+            "label": "Teaching units (SWS / tutorial hours / private study hours)",
+            "value": [
+              {
+                "Typ": "Master’s thesis",
+                "Titel": "WP 41.1 Master's Thesis in the Area of Development and Application of Theoretical and Numerical Methods in Astrophysics",
+                "Rotation": "WiSe and SoSe",
+                "SWS": 0,
+                "Präsenzzeit (h)": 0,
+                "Selbststudium (h)": 900,
+                "ECTS": 30
+              }
+            ]
+          },
+          { "label": "Workload", "value": "900 h" },
+          { "label": "Module number and ECTS", "value": ["WP 41", "30 CP"] },
+          { "label": "Type of assessment", "value": "The successful completion of the module will be graded." },
+          { "label": "Type of examination", "value": "Master’s thesis" },
+          { "label": "Requirements for the gain of ECTS credits", "value": "ECTS credits will be granted when the module examination (or the examination of pertinent mandatory and potential elective compulsary module parts) has/have been completed successfully." },
+          { "label": "Responsibility", "value": "Prof. Dr. Thomas Preibisch" },
+          { "label": "Language(s)", "value": "English" },
+          { "label": "Additional information", "value": "None" }
+        ],
+        "content": [
+          "The module comprises the Master's thesis in the area of “Development and Application of Theoretical and Numerical Methods in Astrophysics”. Under the guidance of the supervisor of the Master's Thesis, the students will solve a specific problem (or several problems) from this area that should be related to one of the main research fields in Astrophysics/Astronomy. Subsequently, the students will describe and discuss their solution (including the scientific context) and potential consequences in the written version of the Master’s Thesis. Together with the module on scientific working methods and scientific project planning, this final module forms an inseparable unit, and thus all three modules must be taken in the same working group. Under the guidance of the Master's thesis supervisor, students should at first plan the steps that lead to a successful completion of the topic, following the knowledge and strategies acquired in the module on scientific project planning. Thereafter, they should work on the solution of the concrete problem(s), using theoretical and numerical/computational methods and techniques studied in the module on scientific working methods. After having solved the problem(s) -- completely or in part, depending on the complexity and the available time frame --, the students should finally present their results (together with potentiall consequences) in the written version of the Master’s Thesis. The introduction of the Master’s Thesis (mostly, the scientific context) might lean on the essay formulated in the module on working methods."
+        ],
+        "objectives": [
+          "Under supervision, students should apply the content-related and methodological skills acquired during their studies to conducting a larger scientific project, solving related problems, and thereby advancing the skills they have learnt. By producing the written version of their Master’s Thesis, students should learn how to formulate and present a scientific publication independently."
+        ],
+        "references": [
+          "None"
+        ]
+      }
+    ]
+  }

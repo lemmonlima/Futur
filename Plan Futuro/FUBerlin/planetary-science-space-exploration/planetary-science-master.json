@@ -1,0 +1,2706 @@
+{
+  "studiengang": "Planetary Sciences and Space Exploration",
+  "universität": "Freie Universität Berlin",
+  "typ": "Master",
+  "dauer_semester": 4,
+  "ects_gesamt": 120,
+  "bereiche": {
+    "synchronisierungsbereich": {
+      "name": "Synchronisierungsbereich",
+      "ects": 12,
+      "typ": "Pflichtmodule (2 von 3 zu absolvieren)",
+      "module": [
+        "Geological foundations",
+        "Computational methods", 
+        "Physical and mathematical foundations"
+      ]
+    },
+    "kernbereich": {
+      "name": "Kernbereich",
+      "ects": 43,
+      "typ": "Pflichtmodule",
+      "module": [
+        "Introduction to planetary sciences and planet formation",
+        "Principles of GIS and remote sensing",
+        "Planetary physics",
+        "Planetary atmospheres and climate",
+        "Insights into current research",
+        "Insights into the professional and research landscape"
+      ]
+    },
+    "vertiefungsbereich": {
+      "name": "Vertiefungsbereich",
+      "ects": 35,
+      "typ": "Wahlpflichtmodule (Studienschwerpunkte)",
+      "module": [
+        "Planetary exploration: space missions",
+        "Planetary exploration: methods and instrumentation",
+        "Planetary surface processes and morphology",
+        "Advanced remote sensing of the Earth",
+        "Introduction to advanced geodata analysis",
+        "Celestial mechanics",
+        "The outer solar system",
+        "Magnetospheres",
+        "Satellite-based meteorology",
+        "Planetary evolution and habitability",
+        "Exoplanets",
+        "Geophysical modelling of planets and moons",
+        "Numerical methods in geosciences and planetary sciences",
+        "Meteorites and the formation of terrestrial planets",
+        "Laboratory methods for the analysis of planetary materials",
+        "Planetary field trips",
+        "Special topics of planetary sciences",
+        "Special topics of space exploration",
+        "Special topics of exploration of asteroids and other small bodies",
+        "Special topics of geology",
+        "Special topics of atmospheric sciences",
+        "Special topics of remote sensing"
+      ]
+    }
+  },
+  "module": [
+    {
+      "code": "PSY.001.01",
+      "title_full": "Geological foundations",
+      "short_title": "Geological foundations",
+      "bereich": "Synchronisierungsbereich",
+      "modul_typ": "Pflichtmodul (2 von 3 zu absolvieren)",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Geological foundations"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Action-Learning: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Action-Learning",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit AL 30 Vor- und Nachbereitung AL 50 Übungsaufgaben, Gruppenarbeit, Bestimmung von Gesteinen und Mineralen",
+              "Arbeitsaufwand (Stunden)": 80
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann.",
+            "Diese Modulprüfung wird nicht differenziert bewertet."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über ein grundlegendes Verständnis über den Aufbau, die Entwicklung und Dynamik terrestrischer Planeten aus der Perspektive der Erde.",
+        "Basierend auf dem Wissen der wichtigsten physikalischen und chemischen Prozesse verstehen sie die fundamentalen Kreisläufe des Systems Erde auch im Vergleich zu anderen planetaren Körpern.",
+        "Sie sind in der Lage, die wichtigsten gesteinsbildenden Minerale und Gesteine zu identifizieren und können diese den Bildungsbedingungen zuordnen.",
+        "Die Studierenden kennen die wesentlichen Prinzipien des Aufbaus und der Eigenschaften der gesteinsbildenden Minerale.",
+        "Sie können Aufgaben in Teams erfolgreich bearbeiten und die Ergebnisse angemessen vorstellen."
+      ],
+      "content": [
+        "Die Studierenden lernen die fundamentalen Systeme und Prozesse des Planeten Erde kennen.",
+        "Dazu gehören unter anderem die Dimensionen Raum und Zeit, der Stoffbestand, die geowissenschaftlichen Kreisläufe, wie z. B. sedimentäre Zyklen, ebenso wie die Interaktion zwischen Hydrosphäre, Atmosphäre und Geosphäre.",
+        "Sie befassen sich zudem mit Magmatismus, Metamorphose und Gesteinsdeformation sowie der Plattentektonik.",
+        "Mithilfe von Makroskopie und Mikroskopie werden Minerale und Gesteine bestimmt und Ergebnisse in Gruppen präsentiert und diskutiert."
+      ]
+    },
+    {
+      "code": "PSY.001.02",
+      "title_full": "Computational methods",
+      "short_title": "Computational methods",
+      "bereich": "Synchronisierungsbereich",
+      "modul_typ": "Pflichtmodul (2 von 3 zu absolvieren)",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Computational methods"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentinnen oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 50",
+              "Arbeitsaufwand (Stunden)": 80
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Programmieraufgabe (ca. 200 Zeilen) mit mündlicher Präsentation (ca. 20 Minuten).",
+            "Diese Modulprüfung wird nicht differenziert bewertet."
+          ]
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": [
+            "Vorlesung: Teilnahme wird empfohlen",
+            "Seminar am PC: Ja"
+          ]
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über die grundlegenden Kenntnisse um physikalische Probleme numerisch beschreiben und lösen zu können.",
+        "Sie können selbstständig numerische Algorithmen für praxisbezogene Anwendungsbeispiele in mehreren Programmiersprachen entwickeln und anwenden.",
+        "Sie können mithilfe von numerischen Modellen Messdaten statistisch aufarbeiten und interpretieren.",
+        "Sie sind in der Lage die Interpretationen argumentativ zu vertreten und ggf. in Teams weiterzuentwickeln."
+      ],
+      "content": [
+        "Die Studierenden beschäftigen sich mit den gängigen Programmiersprachen in den Geowissenschaften und deren Anwendungsgebieten.",
+        "Sie lernen die Grundlagen der Programmierung in modernen Entwicklungsumgebungen kennen und erhalten eine Einführung in numerische Methoden zur Lösung geowissenschaftlicher Probleme sowie einen Überblick über die Methode der Finiten Differenzen anhand von planetarischen Anwendungsbeispielen.",
+        "Sie lernen verschiedene Visualisierungsbeispiele aus Planetologie und Fernerkundung kennen.",
+        "Sie erlernen die Grundlagen der Wahrscheinlichkeitstheorie und Statistik.",
+        "Anhand praktischer Beispiele aus der Planetologie werden statistische Verfahren zur Datenauswertung in einer statistischen Programmierumgebung angewendet und interpretiert."
+      ]
+    },
+    {
+      "code": "PSY.001.03",
+      "title_full": "Physical and mathematical foundations",
+      "short_title": "Physical and mathematical foundations",
+      "bereich": "Synchronisierungsbereich",
+      "modul_typ": "Pflichtmodul (2 von 3 zu absolvieren)",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Physical and mathematical foundations"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30 Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 50",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Übungsaufgaben",
+              "Arbeitsaufwand (Stunden)": 80
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann.",
+            "Diese Modulprüfung wird nicht differenziert bewertet."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über grundlegende Kenntnisse der mathematischen und physikalischen Werkzeuge in den Planetenwissenschaften und in der Fernerkundung, insbesondere die fachliche Fähigkeit physikalische Prozesse und Daten selbstständig mathematisch zu beschreiben und zu lösen bzw. zu verarbeiten.",
+        "Sie können mathematische und physikalische Grundlagen auf spezielle planetenphysikalische Fragestellungen anwenden und erfolgreich bearbeiten."
+      ],
+      "content": [
+        "Die Studierenden befassen sich mit mathematischen und physikalischen Methoden in der Potentialtheorie und wenden diese auf Gravitationsfelder und Magnetfelder an.",
+        "Ebenso lernen sie die Grundlagen der Fluiddynamik, Thermodynamik und Strahlungsphysik kennen.",
+        "In Übungsaufgaben behandeln sie typische Probleme der Planetenwissenschaften und der Fernerkundung und wenden die physikalischen und mathematischen Grundlagen auf studienbezogene Problemstellungen an."
+      ]
+    },
+    {
+      "code": "PSY.002.01",
+      "title_full": "Introduction to planetary sciences and planet formation",
+      "short_title": "Introduction to planetary sciences and planet formation",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Introduction to planetary sciences and planet formation"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 45 Vor- und Nachbereitung V 45",
+              "Arbeitsaufwand (Stunden)": 90
+            },
+            {
+              "Typ": "Seminar",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit S 30 Vor- und Nachbereitung S 60",
+              "Arbeitsaufwand (Stunden)": 90
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 15 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 45
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 45",
+              "Arbeitsaufwand (Stunden)": 45
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (120 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Seminar und Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "270 Stunden 9 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        }
+      ],
+      "objectives": [
+        "Studierende besitzen grundlegende Kenntnisse in Himmelsmechanik und stellarer Astronomie, sie besitzen einen Überblick über den Aufbau des Sonnensystems und kennen planetare Prozesse. Sie verstehen die grundlegenden Prozesse, die zur Entstehung von Planeten in unserem Sonnensystem führen, können ihr Wissen auch auf extra- solare Planetensysteme übertragen und argumentativ vertreten. Sie haben einen Überblick zum Einsatz von Raumsonden in der Planetenforschung, können ihren Nutzen für die Forschung beurteilen und in Diskussionen Sichtweisen und Interessen anderer verstehen und berücksichtigen."
+      ],
+      "content": [
+        "Die Studierenden lernen die astronomischen und himmelsmechanischen Grundlagen kennen. Dabei befassen sie sich unter anderem mit der Entstehung, Funktionsweise, und Klassifikation von Sternen. Sie lernen die chemischen und physikalischen Prozesse im Rahmen der Entstehung unseres Sonnensystems mit all seinen Körpern und den fortdauernden planetaren Prozessen kennen und lernen ihr Wissen auf andere Planetensysteme zu übertragen und argumentativ zu vertreten. Sie erhalten einen Überblick über Raummissionen in der Planetenforschung."
+      ]
+    },
+    {
+      "code": "PSY.002.02",
+      "title_full": "Principles of GIS and remote sensing",
+      "short_title": "Principles of GIS and remote sensing",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Principles of GIS and remote sensing"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geographische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Seminar am PC: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Seminar am PC",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit PC-S 15 Vor- und Nachbereitung PC-S 60",
+              "Arbeitsaufwand (Stunden)": 75
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 45",
+              "Arbeitsaufwand (Stunden)": 45
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 15 Minuten)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über grundlegende Kenntnisse über Charakteristika und Verarbeitung von Geodaten im Allgemeinen sowie der physikalischen Grundlagen von Fernerkundung im Speziellen. Die Kenntnisse umfassen gängige Geodatenmodelle, die Erfassung von Geodaten sowie die Grundlagen geographischer Datenverarbeitung, zudem Eigenschaften elektromagnetischer Strahlung und ihrer Interaktion mit Materie und Partikeln. Die Studierenden sind mit den physikalischen und technischen Grundlagen verschiedener Sensorsysteme und deren Anwendungsmöglichkeiten vertraut und kennen die Schnittstellen zu anderen Teildisziplinen. Sie sind in der Lage, ihr Wissen unter Zuhilfenahme geeigneter Software strategisch auf konkrete Fragestellungen anzuwenden und ihre Ergebnisse angemessen zu präsentieren."
+      ],
+      "content": [
+        "Die Studierenden befassen sich mit den Grundlagen von Geodatenmodellen und Methoden der Verarbeitung mit inhaltlichem Schwerpunkt auf Fernerkundungsdaten. Hierzu zählen eine allgemeine Einführung in kartographische Grundlagen und Geodatenmodelle (Projektionen, Vektor, Raster), in Methoden der Geodatenerfassung (Digitalisierung, Fernerkundung) und in die Geodatenverarbeitung (radiometrische Kalibration, geometrische Entzerrung, Ratiobildung). Zudem beschäftigen Sie sich mit den physikalischen Grundlagen elektromagnetischer Strahlung und ihrer Interaktion mit Materie und Partikeln, die die Grundlage für fernerkundungsbasierte Sensoren bilden. Diese Grundlagen werden anhand realer Bedingungen von Planeten insbesondere der Erde vertieft. Die Inhalte umfassen u.a. elektromagnetische Strahlung im freien Raum (elektromagnetische Wellen, Polarisation, Dopplereffekt; Thermalstrahlung); Interaktion von Strahlung mit der Atmosphäre (Streuung durch Partikel verschiedener Größen, Strahlungstransfergleichung) und fester Materie (Absorption und Reflexion an rauen Oberflächen); Überblick über wichtige Fernerkundungssensoren zur Beobachtung von Oberflächen und Atmosphären. In praktischen Übungen werden die erlernten Grundlagen mittels gängiger Softwarepakete für Fernerkundung und GIS beispielhaft auf konkrete Fragestellungen angewendet und die Ergebnisse und Lösungswege in der Gruppe diskutiert."
+      ]
+    },
+    {
+      "code": "PSY.002.03",
+      "title_full": "Planetary physics",
+      "short_title": "Planetary physics",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary physics"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 40",
+              "Arbeitsaufwand (Stunden)": 70
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 40",
+              "Arbeitsaufwand (Stunden)": 70
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen grundlegende Kenntnisse über Struktur, Aufbau, Zusammensetzung der Planeten auf der Grundlage geophysikalischer Beobachtungen und thermodynamischer Modelle. Sie besitzen die Fähigkeit, Erlerntes sicher und selbstständig anzuwenden und können ihr Wissen auf neue Fragestellungen übertragen und ggf. in Teams weiterentwickeln. Sie können Gruppen im Rahmen komplexer Aufgabenstellungen verantwortlich leiten und Ergebnisse präsentieren und diskutieren."
+      ],
+      "content": [
+        "Die Studierenden lernen die grundlegenden physikalischen Unterschiede planetarer Körper kennen und erlernen Methoden zur Bestimmung ihrer Masse und Größe. Sie beschäftigen sich mit den Formen planetarer Körper, deren Vermessung, sowie der mathematischen Beschreibung und Analyse ihrer umgebenden Felder und Prozesse an der Oberfläche. Sie befassen sich mit der Figur und dem inneren Aufbau der Planeten und den dazugehörigen geophysikalischen und thermodynamischen Prozessen. Sie lernen in Gruppen verantwortlich Aufgabenstellungen zu bearbeiten und angemessen zu präsentieren und zu diskutieren."
+      ]
+    },
+    {
+      "code": "PSY.002.04",
+      "title_full": "Planetary atmospheres and climate",
+      "short_title": "Planetary atmospheres and climate",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary atmospheres and climate"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Meteorologie"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 40",
+              "Arbeitsaufwand (Stunden)": 70
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 40",
+              "Arbeitsaufwand (Stunden)": 70
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind mit dem Aufbau von planetaren Atmosphären vertraut. Sie verfügen über grundlegende Kenntnisse zum Erarbeiten und Interpretieren von Strahlungs- und Energiebilanzen. Sie sind mit den Grundlagen der Thermodynamik und Hydrodynamik von Planetenatmosphären vertraut und besitzen die methodische Fertigkeit für deren Anwendung. Sie können ihre Kenntnisse über die atmosphärischen Prozesse auf verschiedene planetare Klimazustände anwenden und ihre Erkenntnisse in der Gruppe argumentativ vertreten."
+      ],
+      "content": [
+        "Die Studierenden befassen sich mit dem Aufbau und den Eigenschaften von planetaren Atmosphären anhand von Beispielen innerhalb und außerhalb des Sonnensystems. Sie lernen Methoden zur Berechnung der Strahlungs- und Energiebilanz sowie die Grundlagen des Strahlungstransfers in planetaren Atmosphären kennen, und sie befassen sich mit den Grundlagen der atmosphärischen Thermo- und Hydrodynamik. Anhand von planetaren Klimazuständen lernen sie deren Abhängigkeit von der planetaren Konfiguration und atmosphärischen Beschaffenheit zu erläutern und zu diskutieren."
+      ]
+    },
+    {
+      "code": "PSY.002.05",
+      "title_full": "Insights into current research",
+      "short_title": "Insights into current research",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Insights into current research"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "180 Stunden 6 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Zwei Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Kolloquium I",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Vortrag",
+              "Arbeitsaufwand (Stunden)": 90
+            },
+            {
+              "Typ": "Kolloquium II",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Vortrag",
+              "Arbeitsaufwand (Stunden)": 90
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Keine"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind mit repräsentativen aktuellen Forschungsthemen in der Planetenforschung und der Weltraumforschung vertraut. Sie kennen die Grundsätze guter wissenschaftlicher Praxis und können Ansätze und Ergebnisse von wissenschaftlich komplexen Themen durch sinnvoll formulierte Kritik hinterfragen und übergreifende Diskussionen in fachlich und kulturell divers zusammengesetzten Gruppen führen. Sie haben einen Einblick in die Arbeitsmethoden und -ziele von wissenschaftlichen Arbeitsgruppen an verschiedenen Instituten und Forschungseinrichtungen. Sie sind in der Lage, sich eigenständig Inhalte anzueignen und zu präsentieren und so die Entwicklung anderer zu fördern."
+      ],
+      "content": [
+        "Den Studierenden erhalten im Rahmen von Vorträgen nationaler und internationaler Wissenschaftlerinnen und Wissenschaftlern einen Einblick in die Forschungsergebnisse aktueller Themen der Planetologie und Weltraumforschung. Darüber hinaus werden neue wissenschaftliche Erkenntnisse aus den laufenden Arbeiten der verschiedenen Fachrichtungen präsentiert und diskutiert sowie wechselnde aktuelle Themen über Literaturstudium besprochen. Die Studierenden erhalten einen repräsentativen Einblick in die Vielfalt wissenschaftlicher Themen und begleiten an Beispielen Themen aus dem Forschungsalltag den wissenschaftlichen Prozess von Hypothese bis zur Publikation. Sie machen unmittelbare Erfahrung des täglichen Ablaufs von Forschung in sich entwickelnden Arbeitsfeldern."
+      ]
+    },
+    {
+      "code": "PSY.002.06",
+      "title_full": "Insights into the professional and research landscape",
+      "short_title": "Insights into the professional and research landscape",
+      "bereich": "Kernbereich",
+      "modul_typ": "Pflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Insights into the professional and research landscape"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "300 Stunden 10 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Zwei Semester; fachbezogenes Praktikum in der vorlesungsfreien Zeit, Seminar im Wintersemester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Beginn in jedem Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Externes fachbezogenes Praktikum",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "260 Stunden",
+              "Arbeitsaufwand (Stunden)": 260
+            },
+            {
+              "Typ": "Seminar",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsentation",
+              "Arbeitsaufwand (Stunden)": 30
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 10",
+              "Arbeitsaufwand (Stunden)": 10
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Praktikumsbericht (ca. 1 000 Wörter); diese Modulprüfung wird nicht differenziert bewertet."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über praktische Erfahrungen in der Arbeit in einer universitären oder außeruniversitären Forschungseinrichtungen bzw. einem Unternehmen im In- oder Ausland und können diese mit den Arbeitsweisen und thematischen Schwerpunkten verschiedener anderer Forschungseinrichtungen und Unternehmen vergleichen und diskutieren."
+      ],
+      "content": [
+        "Die Studierenden erhalten im Rahmen des externen Praktikums einen praktischen Einblick in Aufbau und Arbeitsweisen einer universitären oder außeruniversitären Forschungseinrichtung oder eines Unternehmens im In- oder Ausland. Die Studierenden präsentieren in der Gruppe die verschiedenen Möglichkeiten der Berufspraxis in der Planetenforschung oder der Raumfahrt-basierten Fernerkundung mit ihren Anforderungen und Herausforderungen."
+      ]
+    },
+    {
+      "code": "PSY.003.01",
+      "title_full": "Planetary exploration: space missions",
+      "short_title": "Planetary exploration: space missions",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary exploration: space missions"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 20",
+              "Arbeitsaufwand (Stunden)": 50
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Hausarbeit (ca. 2 500 Wörter) oder Poster mit Präsentation (ca. 20 Minuten)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen Kenntnisse über die Geschichte planetarer Missionen, ihr Design und ihren technologischen Hintergrund. Sie können wissenschaftliche Ziele, Datengrundlagen und spezifische wissenschaftliche Ergebnisse von Missionen diskutieren. Sie haben Einblicke in die Rahmenbedingungen der Raumfahrt und sind in der Lage, selbstständig wissenschaftliche Ziele für Raumfahrtmissionen zu formulieren. Sie sind in der Lage, Aufgabenstellungen eigenständig zu bearbeiten und die Ergebnisse angemessen schriftlich und mündlich zu präsentieren."
+      ],
+      "content": [
+        "Studierende lernen anhand von Beispielen verschiedene Weltraumissionen zu den Objekten unseres Sonnensystems mit ihren Zielen, Ergebnissen und daraus resultierenden Erkenntnissen kennen. Es werden die Grundlagen der Raumfahrtmechanik vermittelt und Missionsprofile, mit denen Objekte im Sonnensystem erkundet werden in Bezug auf Technologie, Navigation, Antriebstechnik und wissenschaftliche Anforderungen diskutiert. Anhand konkreter Beispiele lernen sie, eigene Ziele unter Beachtung der Rahmenbedingungen für Raumfahrtmissionen zu erarbeiten. Hierzu werden auch Teamarbeiten zur Definition einer konkreten Weltraumission durchgeführt, beginnend mit der Fragestellung zu den Missionszielen, den technischen Anforderungen und der Operationellen Durchführung."
+      ]
+    },
+    {
+      "code": "PSY.003.02",
+      "title_full": "Planetary exploration: methods and instrumentation",
+      "short_title": "Planetary exploration: methods and instrumentation",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary exploration: methods and instrumentation"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 20",
+              "Arbeitsaufwand (Stunden)": 50
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 40",
+              "Arbeitsaufwand (Stunden)": 40
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Hausarbeit (ca. 2 500 Wörter) oder Poster mit Präsentation (ca. 20 Minuten)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden kennen Weltraum-Instrumente und ihre Leistungsfähigkeit, die wissenschaftlichen Techniken und Messstrategien sowie die Methoden der Auswertung von Instrumentendaten, die bei der Planetenforschung eingesetzt werden. Sie sind in der Lage, Messstrategien und Instrumentenvorschläge, sowie wissenschaftliche Auswertemethoden zielorientiert zu formulieren, mündlich und schriftlich zu präsentieren und argumentativ zu vertreten."
+      ],
+      "content": [
+        "Den Studierenden werden spezifischen Messmethoden und die erforderliche Instrumentierung vermittelt. Die Studierenden beschäftigen sich mit verschieden Fernerkundungstechniken auf Weltraumsonden, die einen weiten Bereich von Wellenlängen abdecken, und mit Instrumenten vom Orbit und In-situ durchgeführt werden. Dabei stehen geologische, geophysikalische und geochemische Fragestellungen und ihre fernerkundlichen Untersuchungsmethoden im Vordergrund. Es werden die typischen Techniken und Fernerkundungsmethoden zur Erforschung von astronomischen Objekten inklusive Probennahme und Probenrückführung an konkreten Beispielen diskutiert und dafür geeignete Messstrategien und Instrumententwicklungen erarbeitet."
+      ]
+    },
+    {
+      "code": "PSY.003.03",
+      "title_full": "Planetary surface processes and morphology",
+      "short_title": "Planetary surface processes and morphology",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary surface processes and morphology"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Seminar: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Seminar",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit S 30 Vor- und Nachbereitung S 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder mündliche Prüfung (ca. 30 Minuten)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen Kenntnisse geologischer und geomorphologischer Prozesse. Sie können die Morphologie bzw. die Eigenschaften planetarer Oberflächen mit verschiedenen Methoden quantitativ analysieren und die Ergebnisse im Kontext der Entwicklungsgeschichte des jeweiligen Körpers einordnen. Sie können Oberflächenmorphologie und -zusammensetzung im Vergleich zu anderen Körpern interpretieren und wissen welche physikalischen Parameter bzw. objektspezifischen Umweltbedingungen die Oberflächenprozesse beeinflussen. Sie sind in der Lage die Interpretationen argumentativ zu vertreten und ggf. in Teams weiterzuentwickeln und die Ergebnisse angemessen zu präsentieren."
+      ],
+      "content": [
+        "Die Studierenden lernen wichtige Oberflächeneigenschaften wie Albedo, Zusammensetzung, Rauigkeit, mechanische Eigenschaften, Topographie kennen und erhalten einen Überblick über planetare Oberflächenformen, wichtige morphologische Gemeinsamkeiten und Unterschiede verschiedener planetarer Oberflächen. Es werden grundlegende Kenntnisse relevanter und objektspezifischer physikalisch/geologischer Prozesse auf festen Oberflächen planetarer Körper sowie Kenntnisse wichtiger Kreislaufprozesse und Faktoren, die Oberflächenprozesse beeinflussen, vermittelt. Studierende erhalten einen Überblick über Chronologie von Oberflächenprozessen. Sie lernen, ihr Wissen auf verschiedene Fragestellungen anzuwenden und in Gruppen zu bearbeiten."
+      ]
+    },
+    {
+      "code": "PSY.003.04",
+      "title_full": "Advanced remote sensing of the Earth",
+      "short_title": "Advanced remote sensing of the Earth",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Advanced remote sensing of the Earth"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geographische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Erfolgreiche Absolvierung des Moduls \"Principles of GIS and remote sensing\"."
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Seminar am PC: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "300 Stunden 10 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Seminar am PC",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Präsenzzeit PC-S 45 Vor- und Nachbereitung PC-S 150",
+              "Arbeitsaufwand (Stunden)": 195
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 45",
+              "Arbeitsaufwand (Stunden)": 45
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "Hausarbeit (ca. 3 000 Wörter)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden können Verfahren der Erdbeobachtung und Geoinformation selbstständig anwenden und aktuelle Forschungsfragen und Literatur erschließen sowie Fragestellungen innerhalb eines größeren Kontextes systematisch bearbeiten. Sie sind in der Lage, die wichtigsten notwendigen Ansätze und Methoden zur fortgeschrittenen Geodatenanalyse aufzubereiten und Erdbeobachtungsdaten auszuwerten und Ergebnisse kritisch zu bewerten. Sie können wissenschaftliche Forschungsfragen in den Bereichen Fernerkundung und Geoinformation eigenständig und in der Gruppe entwickeln und mithilfe der erworbenen Kenntnisse einer angewandten Programmiersprache eigenständig umsetzen sowie die Ergebnisse fachgerecht präsentieren."
+      ],
+      "content": [
+        "Vorgestellt werden die zur thematischen Bearbeitung digitaler Bilddaten unverzichtbaren Konzepte, Methoden und Algorithmen; Prinzipien und fortgeschrittene Verfahren der Mustererkennung und Informationsextraktion, Methoden der Datenfusion, weitere Fernerkundungssysteme wie Hyperspektral und Radar und Verfahren zur raum-zeitlichen Analyse von Geodaten. Die theoretischen Inhalte der Vorlesung werden im Seminar mithilfe gängiger Softwarepakete und angewandter Programmiersprachen vertieft und geübt. Dazu gehören Programmierübungen zu quantitativen Analysen von Geo- und Umweltdaten z. B. die regelmäßige und eigenständige Durchführung von Übungsaufgaben in R und Matlab und deren Kurzpräsentation als auch die Konzeption und Durchführung eines Abschlussprojektes."
+      ]
+    },
+    {
+      "code": "PSY.003.05",
+      "title_full": "Introduction to advanced geodata analysis",
+      "short_title": "Introduction to advanced geodata analysis",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Introduction to advanced geodata analysis"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geographische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Erfolgreiche Absolvierung des Moduls \"Principles of GIS and remote sensing\"."
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Seminar am PC: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Seminar am PC",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Kurzpräsentationen, Abschlussprojekt",
+              "Arbeitsaufwand (Stunden)": 90
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 60",
+              "Arbeitsaufwand (Stunden)": 60
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Präsentation Abschlussprojekt (ca. 45 Minuten)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über weiterführende Kenntnisse aktueller Methoden zum automatisierten Prozessieren und zur Analyse von fernerkundungsbasierten Daten. Sie können selbstständig aktuelle Fragestellungen aus dem Bereich Planetary Sciences formulieren und diese mithilfe fachspezifischer Software und einer angewandten Programmiersprache in der Gruppe bearbeiten und die Ergebnisse fachgerecht präsentieren."
+      ],
+      "content": [
+        "Die Studierenden lernen aktuelle Verfahren aus dem Bereich der Geodatenverarbeitung kennen. Hierzu zählen zum Beispiel Verfahren zur Ableitung und Verarbeitung spezifischer Parameter (z. B. durch Analyse von Multispektral- und Hyperspektraldaten und deren Verschneidung). Dies umfasst auch Methoden zur Big-Data-Verarbeitung und deren Anwendungsmöglichkeiten sowie eine Einführung in verschiedene Machine-Learning-Ansätze, die deren theoretische Grundlagen, die praktische Anwendung sowie Bewertung verschiedener Algorithmen einschließen (z. B. Random Forest, Support Vector Machines, Neural Networks). Die Inhalte des Moduls werden in Gruppenarbeiten anhand einer spezifischen Fragestellung erarbeitet. Die theoretischen Grundlagen bereiten die Studierenden in Präsentation auf. Mithilfe gängiger Softwarepakete und angewandter Programmiersprachen werden diese Verfahren praktisch umgesetzt und erlernt. Die Studierenden diskutieren Konzepte und Fortschritte der Gruppenprojekte, inkl. Kurzpräsentationen."
+      ]
+    },
+    {
+      "code": "PSY.003.06",
+      "title_full": "Celestial mechanics",
+      "short_title": "Celestial mechanics",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Celestial mechanics"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Studierende besitzen grundlegende Kenntnisse über die Ableitung der Keplerschen Gesetze aus den Newtonschen Axiomen und dem Newtonschen Gravitationsgesetz, die Eigenschaften und Klassifikation der Bewegungstypen, sowie der Bestätigung der Keplerlösungen des Zweikörperproblems durch Beobachtungen der Bewegung von Körpern im Sonnensystem. Studierende besitzen grundlegende Kenntnisse über die physikalische Ableitung und die Eigenschaften des gravitativen Dreikörperproblems. Sie können ihre Kenntnisse selbstständig auf ausgewählte Fragestellungen übertragen und anwenden und Strategien zur Lösung entwickeln."
+      ],
+      "content": [
+        "Die Studierenden beschäftigen sich mit der Entwicklung des Weltbildes von Ptolemäus über Kopernikus zu Kepler und den Keplergesetze als empirische Befunde. Es wird die exakte Ableitung der Keplergesetze aus den Newtonschen Gleichungen beschrieben, die Erhaltungsgrößen, sowie die Klassifikation der Bewegungstypen und der Orbitalelemente. Die Studierenden befassen sich mit der Ableitung des eingeschränkten zirkularen Dreikörperproblems aus den dynamischen Grundgleichungen, dem Jacobi-Integral, den Null-Geschwindigkeits-Kurven und den Lagrangepunkten. Sie nutzen ihre Kenntnisse zur Klassifikation von Kometen anhand ausgewählter Beispiele. Sie arbeiten mit einfachen Störrechnungen des Zweikörperproblems."
+      ]
+    },
+    {
+      "code": "PSY.003.07",
+      "title_full": "The outer solar system",
+      "short_title": "The outer solar system",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "The outer solar system"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Meteorologie"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen grundlegende Kenntnisse über die Entwicklung des äußeren Sonnensystems, vom Jupiter bis zur Oortschen Wolke, einschließlich der Systeme der Gasriesen Jupiter und Saturn, sowie der Eisriesen Uranus und Neptun, der Zwergplaneten wie Pluto, der Kleinkörper (z. B. Kometen) und der Heliopause. Sie können die physikalischen und dynamischen Eigenschaften von Körpern und Prozessen beschreiben und kennen multidisziplinäre Techniken zur Untersuchung der physikalischen Eigenschaften dieser Objekte. Sie können Aufgaben in Gruppen erfolgreich bearbeiten und die Ergebnisse angemessen darstellen."
+      ],
+      "content": [
+        "Die Studierenden erarbeiten, zum Teil in Gruppen, die physikalischen und dynamischen Eigenschaften von Körpern und Prozessen, die im äußeren Sonnensystem – von Jupiter bis zur Oortschen Wolke – auftreten und präsentieren ihre Ergebnisse. Zu den Systemen im äußeren Sonnensystem gehören die Monde, einige davon mit aktivem Vulkanismus, Kryovulkanismus und Atmosphären und den kleineren Körpern jenseits des Neptuns, einige der unberührtesten bekannten Objekte. Es wird ein solides Verständnis über den aktuellen Zustand der Körper des äußeren Sonnensystems, sowie deren Entstehung und Entwicklung vermittelt und multidisziplinären Techniken wie z. B. Teleskopbeobachtungen oder In-Situ-Analysen gelehrt, die verwendet werden, um das breite Spektrum der physikalischen Eigenschaften von Objekten zu untersuchen."
+      ]
+    },
+    {
+      "code": "PSY.003.08",
+      "title_full": "Magnetospheres",
+      "short_title": "Magnetospheres",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Magnetospheres"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen grundlegende Kenntnisse über die Ausbildung von Magnetosphären durch die Wechselwirkung des Sonnenwindes und des interplanetaren Magnetfeldes mit den Magnetfeldern der Planeten. Sie können die physikalischen Grundlagen der Struktur und der Dynamik von Magnetosphären benennen und erklären und die Unterschiede der Magnetosphären im Sonnensystem beschreiben. Die Studierenden können grundlegende Methoden zur Beschreibung von Plasmen im Weltraum selbstständig anwenden."
+      ],
+      "content": [
+        "Die Studierenden befassen sich mit dem Sonnenwind und dem interplanetaren Magnetfeld sowie der daraus resultierenden Entstehung von unterschiedlichen Magnetosphären im Sonnensystem. Es werden die Bildung der Magnetosphären und ihrer Struktur, die Ausbildung von Tail und Cusp, Plasma und Strömen in der Magnetosphäre thematisiert. Weiterhin beschäftigen sich die Studierenden mit der Rekonnexion, der Kopplung der irdischen Magnetosphäre mit der Ionosphäre und ihrer Dynamik, sowie der Physik von induzierten Magnetosphären. Sie lernen Methoden zur Beschreibung von Plasmen kennen und wenden diese an."
+      ]
+    },
+    {
+      "code": "PSY.003.09",
+      "title_full": "Satellite-based meteorology",
+      "short_title": "Satellite-based meteorology",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Satellite-based meteorology"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Meteorologie"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentinnen oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Erfolgreiche Absolvierung des Moduls \"Planetary atmospheres and climate\"."
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "300 Stunden 10 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 45",
+              "Arbeitsaufwand (Stunden)": 75
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 45 Vor- und Nachbereitung Ü 80",
+              "Arbeitsaufwand (Stunden)": 125
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 100",
+              "Arbeitsaufwand (Stunden)": 100
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Hausarbeit (ca. 3 000 Wörter)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen grundlegendes Wissen über den gegenwärtigen Stand der satellitengestützten Erdfernerkundung in der Meteorologie. Sie kennen die physikalischen Grundlagen der Messmethoden und die mathematischen Grundlagen der Inversionsmethoden und können die vielfältigen Messungen und Messmethoden eigenständig interpretieren, bewerten und die Ergebnisse präsentieren. Dabei erhalten Sie eine Einführung in aktuelle Datenformate und Programmier-Entwicklungsumgebungen."
+      ],
+      "content": [
+        "Die Studierenden erlernen die Grundlagen der Strahlungstransporttheorie, mit Ausrichtung auf die für die Fernerkundung wichtigen Aspekte wie Absorption, Emission und Streuung von solarer und terrestrischer Strahlung an atmosphärischen Bestandteilen. Sie lernen verschiedene Inversionsmethoden wie z. B. Lookup-Tabellen, lineare und nichtlineare Regressionen, PCA, Neuronale Netze, optimale Schätzung kennen und erhalten einen Überblick über die aktuellen meteorologischen satellitengestützten Fernerkundungsinstrumente und -methoden. Sie wenden das erlernte Wissen auf aktuelle Satellitendaten an und diskutieren die Ergebnisse."
+      ]
+    },
+    {
+      "code": "PSY.003.10",
+      "title_full": "Planetary evolution and habitability",
+      "short_title": "Planetary evolution and habitability",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary evolution and habitability"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "Hausarbeit (ca. 3 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind mit der Entstehung und der thermo-chemischen Entwicklung planetarer Körper im Sonnensystem vertraut. Sie haben Kenntnisse von der Entstehung und Entwicklung des Lebens auf der Erde und ihrer Lebensräume und sind in der Lage zu beurteilen, in welchen extraterrestrischen Orten sich Leben bilden und entwickeln könnte. Sie können beurteilen, welche Beobachtungen und Experimente nötig sind, um außerirdisches Leben bzw. habitable Orte außerhalb der Erde zu detektieren. Sie können Aufgaben in Teams erfolgreich bearbeiten und die Ergebnisse angemessen vorstellen."
+      ],
+      "content": [
+        "Die Studierenden erhalten einen Überblick über die Entstehung und Entwicklung von Planeten und Monden und die Rahmenbedingungen für Leben im Universum. Sie diskutieren die Definition von Leben und Habitabilität und lernen die Bewohnbarkeit eines planetaren Körpers zu beurteilen. Sie befassen sich mit dem Ursprung des Lebens auf der Erde, den Voraussetzungen für die Evolution von komplexen Organismen und der Evolutionsgeschichte des Lebens auf der Erde und seinem Einfluss auf die Umgebung. Sie lernen Verfahren zur Detektion von extraterrestrischem Leben wie extremophile Organismen, Biomarker und Biosignaturen kennen."
+      ]
+    },
+    {
+      "code": "PSY.003.11",
+      "title_full": "Exoplanets",
+      "short_title": "Exoplanets",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Exoplanets"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden besitzen grundlegende Kenntnisse des Stands der Forschung zu extrasolaren Planeten sowie der in dem Forschungsgebiet angewandten Methoden. Sie können das Sonnensystem als ein Planetensystem unter vielen einordnen und ihre Kenntnisse der Planetologie auf Exoplaneten anwenden, die einen erweiterten und diversen Parameterbereich abdecken und im Sonnensystem so nicht vorkommen. Sie kennen Methoden aus verschiedenen Forschungsgebieten der beobachtenden Astronomie, Geowissenschaften, Physik sowie Astrobiologie und können diese in interdisziplinären Gruppen anwenden."
+      ],
+      "content": [
+        "Die Studierenden erhalten einen Überblick über Planetentypen, -populationen und deren Charakteristika. Sie lernen Planetensystemarchitekturen und Methoden zur Planetendetektion mit bodengebundenen und satellitenbasierten Teleskopen kennen. Sie befassen sich mit Methoden zur Bestimmung von Masse, Radius, Orbit, Bahnneigung und Love-Zahlen von Exoplaneten und der Beziehung der Parameter zueinander. Es werden Methoden zur Bestimmung der chemischen Atmosphärenzusammensetzung vermittelt und eine Übersicht über bisherige Daten extrasolarer Planetenatmosphären gegeben. Zudem erhalten die Studierenden einen Überblick über Habitabilität extrasolarer Planeten und die verschiedenen Methoden zur Detektion von Biosignaturen zum Nachweis von Leben außerhalb des Sonnensystems."
+      ]
+    },
+    {
+      "code": "PSY.003.12",
+      "title_full": "Geophysical modelling of planets and moons",
+      "short_title": "Geophysical modelling of planets and moons",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Geophysical modelling of planets and moons"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 15",
+              "Arbeitsaufwand (Stunden)": 45
+            },
+            {
+              "Typ": "Seminar am PC",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit PC-S 30 Vor- und Nachbereitung PC-S 45",
+              "Arbeitsaufwand (Stunden)": 75
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur mit praktischem Anwendungsteil (90 Minuten) oder Hausarbeit (ca. 3 000 Wörter)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind mit den Grundkenntnissen in der Ausführung und Entwicklung numerischer Modelle vertraut, welche in der praktischen Anwendung in der Geophysik und Planetologie benötigt werden. Sie sind in der Lage, verschiedene innere Strukturen von planetaren Körpern auf Basis ihrer Kenntnisse des inneren Sonnensystems abzuleiten. Sie verstehen die physikalischen Gleichungen für die thermische Entwicklung eines planetaren Körpers und können diese mit parametrisierten, eindimensionalen Modellen umsetzen. Sie sind in der Lage mithilfe von zweidimensionalen numerischen Codes die Konvektion des Gesteinsmantels zu modellieren und deren Einfluss auf die Evolution der planetaren Körper zu beurteilen und die Ergebnisse wissenschaftlich fundiert zu diskutieren."
+      ],
+      "content": [
+        "Die Studierenden lernen die elementaren physikalischen Gleichungen für den Wärmetransport durch Konvektion und Konduktion, die Rheologie des Mantels, die Materialeigenschaften des und die Innere-Struktur Modelle für verschiedene Planeten und Monde kennen. In Übungen befassen sie sich ergänzend mit den Grundlagen der Numerik. Darüber hinaus werden mathematische und physikalische Grundlagen angewendet, einfache 1D Konduktionsmodelle entwickelt, Materialeigenschaften für verschiedene Erdmineralien hergeleitet, ein Modell der inneren Struktur für erdähnliche Planeten ausgeführt und angepasst und Konvektions-Codes ausgeführt."
+      ]
+    },
+    {
+      "code": "PSY.003.13",
+      "title_full": "Numerical methods in geosciences and planetary sciences",
+      "short_title": "Numerical methods in geosciences and planetary sciences",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Numerical methods in geosciences and planetary sciences"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "Hausarbeit (ca. 3 500 Wörter)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über grundlegende Kenntnisse für die Lösung komplexer physikalischer Probleme mit Hilfe numerischer Methoden. Sie besitzen die methodische Fertigkeit zum Übersetzen eines physikalischen Problems in einen numerischen Algorithmus sowie die fachliche Fähigkeit, selbstständig mit praxisbezogenen Anwendungen in einer Programmiersprache komplexe Probleme in den Geo- und Planetenwissenschaften zu lösen und ihre Ergebnisse fachgerecht zu präsentieren."
+      ],
+      "content": [
+        "Die Studierenden lernen Vorgehensweisen zur numerischen Lösung von typischen Problemstellungen in den Geowissenschaften, z. B. Methoden zur Nullstellensuche, zur numerischen Differentiation und Integration und zur Lösung gewöhnlicher und partieller Differentialgleichungen kennen. Anhand von Übungsaufgaben werden typische Probleme der Geo- und Planetenwissenschaften behandelt und Lösungen erarbeitet und präsentiert."
+      ]
+    },
+    {
+      "code": "PSY.003.14",
+      "title_full": "Meteorites and the formation of terrestrial planets",
+      "short_title": "Meteorites and the formation of terrestrial planets",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Meteorites and the formation of terrestrial planets"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen, Seminar und Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 15",
+              "Arbeitsaufwand (Stunden)": 45
+            },
+            {
+              "Typ": "Seminar",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit S 15 Vor- und Nachbereitung S 30",
+              "Arbeitsaufwand (Stunden)": 45
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 15 Vor- und Nachbereitung Ü 15",
+              "Arbeitsaufwand (Stunden)": 30
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Studierende besitzen grundlegende Kenntnisse zur Zusammensetzung, Herkunft und Entstehung von Meteoriten. Sie können verschiedene Typen von Meteoriten auf Grundlage petrologischer und geochemischer Charakteristika unterscheiden. Sie verstehen wie die Zusammensetzung von Meteoriten Rückschlüsse auf die frühe Entwicklung des Sonnensystems und der terrestrischen Planeten zulässt. Sie können sich Inhalte selbst erarbeiten, präsentieren und mündlich und schriftlich präsentieren."
+      ],
+      "content": [
+        "Die Studierenden erhalten einen Überblick über die Grundlagen zur Klassifikation, Zusammensetzung, Herkunft und Entstehung von Meteoriten und den physikalischen Prozessen in und auf Meteoriten. Sie lernen Methoden zur petrographischen Charakterisierung von Meteoriten sowie deren Altersbestimmung kennen. Sie befassen sich mit der Relevanz von Meteoriten und anderen planetaren Materialien für das Verständnis der Entstehung, Chronologie und Entwicklung unseres Sonnensystems und insbesondere der terrestrischen Planeten."
+      ]
+    },
+    {
+      "code": "PSY.003.15",
+      "title_full": "Laboratory methods for the analysis of planetary materials",
+      "short_title": "Laboratory methods for the analysis of planetary materials",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Laboratory methods for the analysis of planetary materials"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Lernwerkstatt: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Wintersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 15 Vor- und Nachbereitung V 15",
+              "Arbeitsaufwand (Stunden)": 30
+            },
+            {
+              "Typ": "Lernwerkstatt",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Präsenzzeit LW 45 Vor- und Nachbereitung LW 45",
+              "Arbeitsaufwand (Stunden)": 90
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (60 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden sind in der Lage geeignete Strategien zur Untersuchung der Mineralogie, Gefüge und chemischen Zusammensetzung planetarer Materialen zu entwickeln und die analytischen Methoden in Grundzügen anzuwenden. Sie sind in der Lage, sich den Arbeitsprozess zur Lösung einer konkreten Fragestellung selbstständig zu erarbeiten und wissenschaftlich fundiert zu begründen. Sie können Aufgaben in Teams erfolgreich bearbeiten und Ergebnisse interpretieren und kritisch hinterfragen."
+      ],
+      "content": [
+        "Die Studierenden lernen die Grundlagen der Probenpräparation mit Fokus auf Impaktiten, Meteoriten und planetaren Analogmaterialien kennen. Sie wenden spektroskopische Methoden an praktischen Beispielen an und lernen die Grundzüge der Theorie und Anwendung optischer Spektroskopie sowie massenspektrometrischer Techniken kennen. Sie erlernen grundlegende Techniken zur Charakterisierung von Mineralstäuben und die Anwendung mikroanalytischer Methoden an praktischen Beispielen u.a. Rasterelektronenmikroskopie, Elektronenstrahlmikrosonde und Raman Spektroskopie sowie Grundzüge der Theorie und Anwendung zerstörungsfreier Mikro-Röntgenfluoreszenzanalytik."
+      ]
+    },
+    {
+      "code": "PSY.003.16",
+      "title_full": "Planetary field trips",
+      "short_title": "Planetary field trips",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Planetary field trips"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Praxisseminar",
+              "SWS": 3,
+              "Formen aktiver Teilnahme": "Präsenzzeit PrS 45 Vor- und Nachbereitung PrS 30",
+              "Arbeitsaufwand (Stunden)": 75
+            },
+            {
+              "Typ": "Seminar",
+              "SWS": 1,
+              "Formen aktiver Teilnahme": "Präsenzzeit S 15 Vor- und Nachbereitung S 30",
+              "Arbeitsaufwand (Stunden)": 45
+            },
+            {
+              "Typ": "Prüfungsvorbereitung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Protokoll (ca. 5 000 Wörter)"
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierende können typische Gesteine und Strukturen von Impaktkratern und Vulkanen erkennen, mit geeigneten Methoden analysieren und den Entstehungsprozess interpretieren. Sie sind in der Lage die Interpretationen argumentativ zu vertreten und ggf. in Teams weiterzuentwickeln."
+      ],
+      "content": [
+        "Die Studierenden befassen sich mit dem Aufbau und der Stratigraphie von Impaktstrukturen und analysieren Impaktprozesse anhand von Geländebefunden. Sie lernen die Grundlagen der Impaktmetamorphose kennen und Impaktite von ähnlichen Gesteinen geologischer Prozesse (speziell Vulkanismus) mit geeigneten Methoden im Gelände zu unterscheiden."
+      ]
+    },
+    {
+      "code": "PSY.003.17",
+      "title_full": "Special topics in planetary sciences",
+      "short_title": "Special topics in planetary sciences",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in planetary sciences"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefte Kenntnisse in ausgewählten Themen der Planetenforschung. Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und in Teams Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen der Planetenforschung unter besonderer Berücksichtigung laufender Forschungsprojekte."
+      ]
+    },
+    {
+      "code": "PSY.003.18",
+      "title_full": "Special topics in space exploration",
+      "short_title": "Special topics in space exploration",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in space exploration"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefte Kenntnisse in ausgewählten Themen der Raumfahrt. Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und in Teams Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen der Raumfahrt unter besonderer Berücksichtigung laufender Forschungsprojekte."
+      ]
+    },
+    {
+      "code": "PSY.003.19",
+      "title_full": "Special topics in exploration of asteroids and other small bodies",
+      "short_title": "Special topics in exploration of asteroids and other small bodies",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in exploration of asteroids and other small bodies"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefte Kenntnisse in ausgewählten Themen der Forschung an kleinen Körpern im Sonnensystem (Meteoriden, Asteroiden, Kometen, Zwergplaneten und anderen kleinen Körpern). Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und in Teams Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen im Bereich der Asteroiden-, Meteoriden-, Kometen- und Zwergplanetenforschung unter besonderer Berücksichtigung laufender Forschungsprojekte."
+      ]
+    },
+    {
+      "code": "PSY.003.20",
+      "title_full": "Special topics in geology",
+      "short_title": "Special topics in geology",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in geology"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geologische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefte Kenntnisse in ausgewählten Themen der geologischen Wissenschaften. Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und in Teams Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen der Geologie unter besonderer Berücksichtigung laufender Forschungsprojekte."
+      ]
+    },
+    {
+      "code": "PSY.003.21",
+      "title_full": "Special topics in atmospheric sciences",
+      "short_title": "Special topics in atmospheric sciences",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in atmospheric sciences"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Meteorologie"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Erfolgreiche Absolvierung des Moduls \"Planetary atmospheres and climate\"."
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Seminar: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit S 30 Vor- und Nachbereitung S 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefende Kenntnisse in ausgewählten Themen der planetaren Atmosphärenforschung. Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik, sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen im Bereich der planetaren Atmosphärenforschung unter besonderer Berücksichtigung aktueller Fragestellungen in der Forschung."
+      ]
+    },
+    {
+      "code": "PSY.003.22",
+      "title_full": "Special topics in remote sensing",
+      "short_title": "Special topics in remote sensing",
+      "bereich": "Vertiefungsbereich",
+      "modul_typ": "Wahlpflichtmodul",
+      "table_fields": [
+        {
+          "label": "Modul",
+          "value": "Special topics in remote sensing"
+        },
+        {
+          "label": "Hochschule/Fachbereich/Lehreinheit",
+          "value": "Freie Universität Berlin/Geowissenschaften/Geographische Wissenschaften"
+        },
+        {
+          "label": "Modulverantwortliche/r",
+          "value": "Dozentin oder Dozent des Moduls"
+        },
+        {
+          "label": "Zugangsvoraussetzungen",
+          "value": "Keine"
+        },
+        {
+          "label": "Modulsprache",
+          "value": "Englisch"
+        },
+        {
+          "label": "Pflicht zur regelmäßigen Teilnahme",
+          "value": "Vorlesung: Teilnahme wird empfohlen; Übung: Ja"
+        },
+        {
+          "label": "Arbeitsaufwand insgesamt",
+          "value": "150 Stunden 5 LP"
+        },
+        {
+          "label": "Dauer des Moduls",
+          "value": "Ein Semester"
+        },
+        {
+          "label": "Häufigkeit des Angebots",
+          "value": "Jedes Winter- und Sommersemester"
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": "Masterstudiengang Planetary Sciences and Space Exploration"
+        },
+        {
+          "label": "Lehr- und Lernformen",
+          "value": [
+            {
+              "Typ": "Vorlesung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit V 30 Vor- und Nachbereitung V 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Übung",
+              "SWS": 2,
+              "Formen aktiver Teilnahme": "Präsenzzeit Ü 30 Vor- und Nachbereitung Ü 30",
+              "Arbeitsaufwand (Stunden)": 60
+            },
+            {
+              "Typ": "Prüfungsvorbereitung und Prüfung",
+              "SWS": 0,
+              "Formen aktiver Teilnahme": "Prüfungsvorbereitung und Prüfung 30",
+              "Arbeitsaufwand (Stunden)": 30
+            }
+          ]
+        },
+        {
+          "label": "Modulprüfung",
+          "value": [
+            "Klausur (90 Minuten), die ggf. ganz oder teilweise in der Form des Antwort-Wahl-Verfahrens und auch in Form einer elektronischen Prüfungsleistung durchgeführt werden kann, oder",
+            "mündliche Prüfung (ca. 20 Minuten) oder",
+            "Bericht (ca. 4 000 Wörter) oder Protokoll (ca. 4 000 Wörter)."
+          ]
+        }
+      ],
+      "objectives": [
+        "Die Studierenden verfügen über vertiefte Kenntnisse in ausgewählten Themen der Fernerkundung. Sie besitzen die methodische Fertigkeit zum Verständnis der Thematik sowie die fachliche Fähigkeit, Erlerntes sicher und selbstständig auf spezielle Fragestellungen anzuwenden und in Teams Strategien zur Lösung zu erarbeiten."
+      ],
+      "content": [
+        "Aktuelle Themen der Fernerkundung unter besonderer Berücksichtigung laufender Forschungsprojekte."
+      ]
+    }
+  ]
+}

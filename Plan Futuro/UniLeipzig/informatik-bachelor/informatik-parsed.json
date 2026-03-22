@@ -1,0 +1,1634 @@
+{
+  "studiengang": "Bachelor of Science Informatik",
+  "universität": "Universität Leipzig",
+  "typ": "Bachelor of Science",
+  "dauer_semester": 6,
+  "ects_gesamt": 180,
+  "module": [
+    {
+      "code": "10-201-1011",
+      "title_full": "Analysis",
+      "title_en": "Analysis",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-1011",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 12 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Analysis\" (4SWS) Übung \"Analysis\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Analysis“ sind die Studierenden in der\nLage, grundlegende\nanalytische Begriffe (wie z.B. Folgen und Reihen, Funktionen, Stetigkeit,\nDifferentiation, Integration) zu\ndefinieren und deren Eigenschaften zu erläutern. Sie können den deduktiven\nAufbau der Mathematik erklären.\nDie Studierenden kennen mathematische Beweismethoden (u.a. direkter/indirekter\nBeweis, vollständige\nInduktion) und können mathematisch Beweise nachvollziehen.\nDie Studierenden sind in der Lage, auch in kleinen Gruppen Fragestellungen aus\ndem Bereich der Analysis zu bearbeiten und zu diskutieren.",
+      "inhalt": "Themen der Vorlesung:\n• Induktionsprinzip\n• Folgen und Reihen\n• Funktionenfolgen und -reihen\n• Stetigkeit von Funktionen einer Veränderlichen\n• Elementare Funktionen (z.B. Exponentialfunktion, trigonometrische Funktionen\nund\nUmkehrfunktionen)\n• Differentiation und Integration von Funktionen einer Veränderlichen\n(einschließlich\nFundamentalsatz, Taylorentwicklung, uneigentliche Integrale).\n• partielle Ableitungen von Funktionen mehrerer Veränderlicher\n• Lösungsformeln für spezielle gewöhnliche Differentialgleichungen erster\nOrdnung (lineare, separierbare)\n• Interpolation und Newton-Verfahren oder approximative Differentiation und\nIntegration",
+      "lehrformen": "• Vorlesung \"Analysis\" (4 SWS) = 60 h Präsenzzeit und 105 h Selbststudium = 165\nh\n• Übung \"Analysis\" (2 SWS) = 30 h Präsenzzeit und 105 h Selbststudium = 135 h"
+    },
+    {
+      "code": "10-201-1015",
+      "title_full": "Lineare Algebra",
+      "title_en": "Linear Algebra",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-1015",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Lineare Algebra\" (4SWS) Übung \"Lineare Algebra\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Lineare Algebra“ sind die Studierenden in\nder Lage, grundlegende Begriffe der Linearen Algebra (wie z.B. Vektorraum,\nLineare Abbildung, Matrix, Determinante) zu definieren und kennen deren\nEigenschaften.\nDie Studierenden kennen mathematische Beweismethoden (u.a. direkter/indirekter\nBeweis, vollständige\nInduktion) und weisen dies nach, indem sie diese selbstständig auf\nProblemstellungen anwenden.\nDie Studierenden sind in der Lage, auch in kleinen Gruppen Fragestellungen aus\ndem Bereich der Linearen Algebra zu bearbeiten und zu diskutieren.",
+      "inhalt": "Vorlesungen zur linearen Algebra:\nZahlbereiche, Mathematische Grundlagen, Mengen und Aussagenlogik,\nRelationen, Lineare Gleichungssysteme, Grundbegriffe der Algebra\n(Gruppe, Körper, Vektorraum) und Beispiele, Basis und Dimension, Grundlagen\nder Matrizentheorie, lineare Abbildungen und darstellende Matrix, Determinanten,\nEigenwerte, Numerik linearer Gleichungssysteme",
+      "lehrformen": "• Vorlesung \"Lineare Algebra\" (4 SWS) = 60 h Präsenzzeit und 105 h\nSelbststudium = 165 h\n• Übung \"Lineare Algebra\" (2 SWS) = 30 h Präsenzzeit und 105 h Selbststudium =\n135 h"
+    },
+    {
+      "code": "10-201-1602",
+      "title_full": "Diskrete Strukturen",
+      "title_en": "Discrete Structures",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-1602",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Diskrete Strukturen\" (2SWS) Übung \"Diskrete Strukturen\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Diskrete Strukturen“ sind die Studierenden\nin der Lage:\n - grundlegende Begriffe und Konzepte aus der diskreten Mathematik präzise\nformal zu spezifizieren,\n - algebraische Aussagen über diskrete Strukturen zu überprüfen und\nnachzuweisen oder zu widerlegen und\n - grundlegende formale Beweisverfahren für diskrete Strukturen anzuwenden.",
+      "inhalt": "Mengen, Relationen, Funktionen, Beweise mittels Induktion, Grundlagen der\nAussagenlogik, relationale und algebraische  Strukturen, Gruppen, Ringe, Körper,\nGrundlagen der Graphentheorie,  geordnete Strukturen und Fixpunktsätze,\nBoolesche Algebren, Anwendungen dieser Konzepte in der Informatik",
+      "lehrformen": "• Vorlesung \"Diskrete Strukturen\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Diskrete Strukturen\" (2 SWS) = 30 h Präsenzzeit und 45 h Selbststudium\n= 75 h"
+    },
+    {
+      "code": "10-201-1802",
+      "title_full": "Wahrscheinlichkeitstheorie",
+      "title_en": "Probability Theory",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-1802",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Wahrscheinlichkeitstheorie\" (3SWS) Übung \"Wahrscheinlichkeitstheorie\" (1SWS)"
+        }
+      ],
+      "ziele": "Teilnahmevoraus-\nsetzungen",
+      "inhalt": "Nach der aktiven Teilnahme am Modul „Wahrscheinlichkeitstheorie“ sind die\nStudierenden in der Lage, grundlegende Begriffe aus dem Bereich der\nWahrscheinlichkeitstheorie (wie z.B. Wahrscheinlichkeit (klassisch, statistisch und\naxiomatisch), bedingte Wahrscheinlichkeit, stochastische Unabhängigkeit,\nZufallsgröße, Verteilungsfunktion, Erwartungswert, Varianz) zu definieren und\nkennen deren Eigenschaften.\nDie Studierenden kennen die wichtigsten stetigen und diskreten Verteilungen (z.B.\nBinomialverteilung, Hypergeometrische Verteilung, Poisson Verteilung,\nExponentialverteilung, Normalverteilung) und können diese konkreten Beispielen\nzuordnen.\nDie Studierenden sind in der Lage, auch in kleinen Gruppen Fragestellungen aus\ndem Bereich der Wahrscheinlichkeitstheorie zu bearbeiten und zu diskutieren.\n\ndiskrete Wahrscheinlichkeitsräume und Wahrscheinlichkeiten mit Dichten:\ngrundlegende Konzepte (Erwartungswert, Varianz, Unabhängigkeit,\nZufallsgrößen), Beispiele für Verteilungen, Gesetz der Großen Zahlen, Satz von\nMoivre-Laplace, einführende Betrachtungen der mathematischen Statistik\n(Schätztheorie, Konfidenzbereiche, Testtheorie)\n\nTeilnahme am Modul \"Analysis\" (10-201-1011) oder gleichwertige Kenntnisse",
+      "lehrformen": "• Vorlesung \"Wahrscheinlichkeitstheorie\" (3 SWS) = 45 h Präsenzzeit und 45 h\nSelbststudium = 90 h\n• Übung \"Wahrscheinlichkeitstheorie\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h"
+    },
+    {
+      "code": "10-201-2001-1",
+      "title_full": "Algorithmen und Datenstrukturen 1",
+      "title_en": "Algorithms and Data Structures 1",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2001-1",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Algorithmen und Datenstrukturen I\" (2SWS) Übung \"Algorithmen und Datenstrukturen I\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Algorithmen und Datenstrukturen 1“ sind\ndie Studierenden in der Lage:\n- grundlegende Datenstrukturen zu erklären,\n- einfache Algorithmen zu analysieren und deren Funktionsweise zu reproduzieren\nund\n- einfache Textaufgaben mit Hilfe der erlernten Algorithmen und Datenstrukturen\nzu lösen",
+      "inhalt": "Wesentliche Inhalte sind:\n- Arbeiten mit großen Datenmengen: Effektive Datenstrukturen, Sortieren, Suchen\n- Algorithmen für Graphen\n- Kompressionsalgorithmen\n- Grundlegende Strategien von Algorithmen",
+      "lehrformen": "• Vorlesung \"Algorithmen und Datenstrukturen I\" (2 SWS) = 30 h Präsenzzeit und\n55 h Selbststudium = 85 h\n• Übung \"Algorithmen und Datenstrukturen I\" (2 SWS) = 30 h Präsenzzeit und 35 h\nSelbststudium = 65 h"
+    },
+    {
+      "code": "10-201-2001-2",
+      "title_full": "Algorithmen und Datenstrukturen 2",
+      "title_en": "Algorithms and Data Structures 2",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2001-2",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Algorithmen und Datenstrukturen II\" (2SWS) Übung \"Algorithmen und Datenstrukturen II\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Algorithmen und Datenstrukturen 2“ sind\ndie Studierenden in der Lage:\n- erweiterte Datenstrukturen zu erklären,\n- komplexere Algorithmen zu analysieren und deren Funktionsweise zu\nreproduzieren und\n- für ein gegebenes Anwendungsszenario geeignete Algorithmen und\nDatenstrukturen zu wählen.",
+      "inhalt": "Wesentliche Inhalte sind:\n- Algorithmen auf Graphen - Greedy Algorithmen und Mengensysteme\n- Dynamische Programmierung\n- Branch and Bound Algorithmen\n- Randomizierte Algorithmen - Heuristische Optimierungsverfahren\n- Lineare Programme und ILP\n- Grundzüge der Kryptographie\n- Kurze Einführung in das Maschinelle Lernen",
+      "lehrformen": "• Vorlesung \"Algorithmen und Datenstrukturen II\" (2 SWS) = 30 h Präsenzzeit und\n55 h Selbststudium = 85 h\n• Übung \"Algorithmen und Datenstrukturen II\" (2 SWS) = 30 h Präsenzzeit und 35\nh Selbststudium = 65 h"
+    },
+    {
+      "code": "10-201-2004",
+      "title_full": "Betriebs- und Kommunikationssysteme",
+      "title_en": "Operating and Communications Systems",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2004",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein) - Bearbeitungszeit für Programmierübung 6 Wochen Vorlesung \"Betriebs- und Kommunikationssysteme\" (2SWS) Übung \"Betriebs- und Kommunikationssysteme\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Betriebs- und Kommunikationssysteme\"\nsind die Studierenden in der Lage, die Grundlagen des Internets (Technologien\nund Konzepte) zu erklären. Sie können die Aufgaben der einzelnen Schichten des\nTCP / IP Protokoll-Stacks erläutern und die wichtigsten Protokolle grundlegend\nerklären. Mit der Bearbeitung der Programmieraufgabe sind die Studierenden in\nder Lage, mobile Android Anwendungen selbstständig zu entwerfen und zu\nrealisieren. Die Studierenden sind außerdem in der Lage, Fragestellungen und\nRechenaufgaben zu den in der Vorlesung und Übung behandelten\nmathematischen Formeln und Verfahren selbstständig zu beantworten bzw. zu\nlösen.",
+      "inhalt": "Wesentliche Inhalte sind:\n- Internet Trends\n- Programmierung mobiler Anwendungen mit Android\n- Protokolldesign und das Internet\n- Anwendungen und Netzwerkprogrammierung\n- LAN und Medienzugriff\n- Ethernet und drahtlose Netze\n- LAN-Komponenten und WAN-Technologien\n- Internetworking und Adressierung mit IP\n- IP-Datagramme\n- zusätzliche Protokolle und Technologien (DNS, E-Mail, World Wide Web)\n- User Datagram Protocol und Transmission Control Protocol\n- Internet Routing und Routingprotokolle\n- Mobile Peer-to-Peer-Systeme",
+      "lehrformen": "• Vorlesung \"Betriebs- und Kommunikationssysteme\" (2 SWS) = 30 h Präsenzzeit\nund 55 h Selbststudium = 85 h\n• Übung \"Betriebs- und Kommunikationssysteme\" (1 SWS) = 15 h Präsenzzeit und\n50 h Selbststudium = 65 h"
+    },
+    {
+      "code": "10-201-2005-2",
+      "title_full": "Programmierparadigmen",
+      "title_en": "Programming Paradigms",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2005-2",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Programmierparadigmen\" (2SWS) Übung \"Programmierparadigmen\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Programmierparadigmen\" sind die\nStudierenden in der Lage, grundlegende Programmierparadigmen (imperativ,\nobjekt-orientiert, funktional und logikbasiert) zu erläutern und mit Hilfe\nentsprechender Programmiersprachen anzuwenden. Dazu können sie einfache\nAlgorithmen in den unterschiedlichen Paradigmen mittels einer entsprechenden\nProgrammiersprache implementieren. Ferner haben die Studierenden\ngrundlegendes Wissen über Programmiersprachen und wissen, wie diese\nKenntnisse in Bezug zu anderen Gebieten der Informatik stehen.",
+      "inhalt": "Wesentliche Inhalte sind:\n- Begriffe Programmierung, Programmiersprache, Algorithmus, Syntax, Semantik,\nCompiler, Interpreter\n- Zusammenhang Programmierung und Softwareentwicklung sowie Algorithmen\nund Datenstrukturen\n- Zusammenhang Programmierparadigmen und Programmiersprachen am\nBeispiel von imperativer und funktionaler und logikbasierter Programmierung\n- Multi-Paradigmen-Programmiersprachen",
+      "lehrformen": "• Vorlesung \"Programmierparadigmen\" (2 SWS) = 30 h Präsenzzeit und 55 h\nSelbststudium = 85 h\n• Übung \"Programmierparadigmen\" (2 SWS) = 30 h Präsenzzeit und 35 h\nSelbststudium = 65 h"
+    },
+    {
+      "code": "10-201-2006-1",
+      "title_full": "Grundlagen der Technischen Informatik 1",
+      "title_en": "Principles for Computer Engineering 1",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2006-1",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Technischen Informatik I\" (2SWS) Übung \"Technischen Informatik I\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Grundlagen der technischen Informatik 1“\nsind die Studierenden in der Lage:\n - grundlegende Begriffe der Elektronik zu definieren,\n - ausgewählte Bauteile aus dem Bereich der technischen Informatik zu\nbeschreiben, zu analysieren und ihre Funktionsweise zu erklären und\n - einfache analoge und digitale Schaltungen zu berechnen, zu analysieren, zu\nkonzipieren und ihre Funktionsweise zu erklären.",
+      "inhalt": "- Grundlagen der Schaltungstechnik und Transistoren als Schalter\n- Darstellung, Entwurfsminimierung und -realisierung digitaler Schaltungen\n- Aufbau und Funktionsweise von Rechnersystemen inklusive deren Peripherie",
+      "lehrformen": "• Vorlesung \"Technischen Informatik I\" (2 SWS) = 30 h Präsenzzeit und 55 h\nSelbststudium = 85 h\n• Übung \"Technischen Informatik I\" (1 SWS) = 15 h Präsenzzeit und 50 h\nSelbststudium = 65 h"
+    },
+    {
+      "code": "10-201-2006-2",
+      "title_full": "Grundlagen der Technischen Informatik 2",
+      "title_en": "Principles for Computer Engineering 2",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2006-2",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (5 Versuche inkl. Durchführung und Protokoll (1 Woche)) im Praktikum: \"Hardware-Praktikum\" Vorlesung \"Grundlagen der Technischen Informatik 2\" (1SWS) Übung \"Grundlagen der Technischen Informatik 2\" (1SWS) Praktikum \"Hardware-Praktikum\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage\n- grundlegende Begriffe der Elektronik zu definieren\n- ausgewählte Bauteile aus dem Bereich der technischen Informatik zu\nbeschreiben, zu  analysieren und ihre Funktionsweise zu erklären\n- einfache analoge und digitale Schaltungen zu berechnen, zu analysieren, zu\nkonzipieren und ihre Funktionsweise zu erklären\n- Experimente entsprechend einer Vorgabe durchzuführen und zu protokollieren\nsowie die Experimente zu analysieren und zu erklären\n- Versuchsmitschriften und Versuchsprotokolle verständlich und nachvollziehbar\nzu erstellen",
+      "inhalt": "Wesentliche Inhalte sind:\n- Grundlagen der Schaltungstechnik und Transistoren als Schalter\n- Darstellung, Entwurfsminimierung und -realisierung digitaler Schaltungen\n- Aufbau und Funktionsweise von Rechnersystemen inklusive deren Peripherie",
+      "lehrformen": "• Vorlesung \"Grundlagen der Technischen Informatik 2\" (1 SWS) = 15 h\nPräsenzzeit und 20 h Selbststudium = 35 h\n• Übung \"Grundlagen der Technischen Informatik 2\" (1 SWS) = 15 h Präsenzzeit\nund 25 h Selbststudium = 40 h\n• Praktikum \"Hardware-Praktikum\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h"
+    },
+    {
+      "code": "10-201-2009",
+      "title_full": "Berechenbarkeit",
+      "title_en": "Computability",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2009",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Berechenbarkeit\" (2SWS) Übung \"Berechenbarkeit\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Berechenbarkeit“ sind die Studierenden in\nder Lage:\n- grundlegende Begriffe und Konzepte aus der Algorithmentheorie und der\nKomplexitätstheorie präzise formal zu spezifizieren,\n- mathematische Aussagen über Berechenbarkeitskonzepte zu überprüfen und\nnachzuweisen oder zu widerlegen und\n- grundlegende formale Beweisverfahren für Entscheidbarkeits-,\nBerechenbarkeits- und Komplexitätsfragen anzuwenden.",
+      "inhalt": "In der Vorlesung werden grundlegende Begriffe, Prinzipien und Methoden aus der\nAlgorithmentheorie und der Komplexitätstheorie behandelt. Die Vorlesung wird\ndurch Übungen begleitet. Zu den behandelten Themen gehören:\n• Begriff des Algorithmus und des Kalküls\n• Turingmaschinen und Registermaschinen\n• Partiell Rekursive Funktionen\n• Churchsche Hypothese und Äquivalenzsätze\n• Kleenesche Normaltheoreme\n• berechenbare Numerierungen,\n• Rekursiv aufzählbare und entscheidbare Mengen\n• Halteproblem\n• Elemente der Komplexitätstheorie.",
+      "lehrformen": "• Vorlesung \"Berechenbarkeit\" (2 SWS) = 30 h Präsenzzeit und 55 h\nSelbststudium = 85 h\n• Übung \"Berechenbarkeit\" (1 SWS) = 15 h Präsenzzeit und 50 h Selbststudium =\n65 h"
+    },
+    {
+      "code": "10-201-2010",
+      "title_full": "Bachelorseminar Informatik",
+      "title_en": "Bachelor Seminar: Computer Science",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2010",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat 60 Min., mit Wichtung: 1 Seminar \"Bachelorseminar Informatik\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Bachelorseminar Informatik\" sind die\nStudierenden in der Lage, sich selbstständig in ein wissenschaftliches Thema der\nInformatik einzuarbeiten, das eigenständig erarbeitete Wissen zu präsentieren und\nErgebnisse zu diskutieren.",
+      "inhalt": "In jedem Semester bieten mehrere Abteilungen des Instituts für Informatik ein\nSeminar an, das im Rahmen des Bachelorseminars belegt werden kann. Dabei\nwerden verschiedene, aktuelle Themen aus dem Wissenschaftsgebiet der\nInformatik vorgestellt. Die Studierenden können anhand eines selbst gewählten\nThemas wissenschaftliches Arbeiten erlernen, sowie ihre Präsentationsfähigkeiten\nverbessern.",
+      "lehrformen": "• Seminar \"Bachelorseminar Informatik\" (1 SWS) = 15 h Präsenzzeit und 135 h\nSelbststudium = 150 h"
+    },
+    {
+      "code": "10-201-2012",
+      "title_full": "Einführung in die Objekt-Orientierte Modellierung und Programmierung",
+      "title_en": "Introduction to Object-Oriented Modelling and Programming",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2012",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (6 Aufgaben), Bearbeitungszeit je Aufgabe zwei Wochen Vorlesung \"Einführung in die Objekt-Orientierte Modellierung und Programmierung\" (4SWS) Übung \"Einführung in die Objekt-Orientierte Modellierung und Programmierung\" (2SWS) Praktikum \"Einführung in die Objekt-Orientierte Modellierung und Programmierung\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Einführung in die Objekt-Orientierte\nModellierung und Programmierung\" sind die Studierenden in der Lage\nselbstständig objekt-orientiert Software zu modellieren, zu implementieren und zu\ntesten.\nSie können ein Modell für Objekt-Orientierte Software erstellen und weisen dies\nnach, indem sie informelle Beschreibungen der Struktur der Software in ein\nsolches Modell überführen. Darüber hinaus können sie dieses Modell in objekt-\norientierte Software umsetzen und weisen dies nach, indem sie aufgrund der\ninformellen Beschreibungen der Funktion und der informellen oder der formellen\nBeschreibung der Struktur objekt-orientierte Software implementieren. Ebenso\nkönnen sie die erstellte Software testen und weisen dies nach, indem sie Tests\nerstellen und durchführen.",
+      "inhalt": "Wesentliche Inhalte des Moduls sind:\nEinführung in die Informatik; Objektorientierte Softwareentwicklung: Objekte und\nRelationen zwischen Objekten; Interfaces und Relationen zwischen Interfaces und\nObjekten; Klassen und Instanzen; primitive Datentypen; Operationen, Operatoren,\nVergleiche;  bedingte Anweisungen und Schleifen; Aufzählungen; Klassen-\nDatentypen; Datenstrukturen und ihre Verwendung; Zeichenketten: Erstellung und\nVerwendung; Datei-Ein-/Ausgabe; Rekursion; Fehler- und Ausnahmebehandlung;\nNebenläufigkeit; Testen von Imple-mentierungen; Richtlinien zur Erstellung von\nModellen und Programmen; Refactoring; lambda-Ausdrücke\n\n19. September 2024\nUNIVERSITÄT LEIPZIG",
+      "lehrformen": "• Vorlesung \"Einführung in die Objekt-Orientierte Modellierung und\nProgrammierung\" (4 SWS) = 60 h Präsenzzeit und 60 h Selbststudium = 120 h\n• Übung \"Einführung in die Objekt-Orientierte Modellierung und Programmierung\"\n(2 SWS) = 30 h Präsenzzeit und 0 h Selbststudium = 30 h\n• Praktikum \"Einführung in die Objekt-Orientierte Modellierung und\nProgrammierung\" (2 SWS) = 30 h Präsenzzeit und 120 h Selbststudium = 150 h"
+    },
+    {
+      "code": "10-201-2101",
+      "title_full": "Rechnersysteme",
+      "title_en": "Computer Systems",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2101",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: • Referat (30 Min.) mit schriftlicher Ausarbeitung (4 Wochen) im Seminar Vorlesung \"Rechnersysteme I\" (2SWS) Vorlesung \"Rechnersysteme II\" (2SWS) Seminar \"Rechnersysteme\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2102",
+      "title_full": "Rechnernetze und Internetanwendungen",
+      "title_en": "Computer Networks and Internet Applications",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2102",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Vorlesung \"Rechnernetze\" (2SWS) Vorlesung \"Internetanwendungen\" (2SWS) Übung \"Rechnernetze\" (1SWS) Übung \"Internetanwendungen\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2105",
+      "title_full": "Formale Modelle",
+      "title_en": "Formal Models",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2105",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Referat (60 Min.) mit schriftlicher Ausarbeitung (4 Wochen) Vorlesung \"Formale Modelle\" (2SWS) Übung \"Formale Modelle\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2106",
+      "title_full": "Internetanwendungen",
+      "title_en": "Internet Applications",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2106",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Internetanwendungen\" (2SWS) Übung \"Internetanwendungen\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2107",
+      "title_full": "Rechnernetze",
+      "title_en": "Computer Networks",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2107",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Rechnernetze\" (2SWS) Übung \"Rechnernetze\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2108-1",
+      "title_full": "Logik",
+      "title_en": "Logic",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2108-1",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Logik\" (2SWS) Übung \"Logik\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Logik“ sind die Studierenden in der Lage:\n- Sachverhalte mit Hilfe von Aussagen- und Prädikatenlogik präzise formal zu\nspezifizieren,\n- nachzuweisen, ob eine Formel aus anderen logisch gefolgert werden kann und\n- grundlegende automatische und formale Beweisverfahren anzuwenden.",
+      "inhalt": "Wesentliche Inhalte sind:\n- Aussagenlogik\n- Normalformen\n- Horn Logik\n- Resolution und andere logische Kalküle\n- Endlichkeitssatz\n- Prädikatenlogik\n- Unentscheidbarkeit",
+      "lehrformen": "• Vorlesung \"Logik\" (2 SWS) = 30 h Präsenzzeit und 70 h Selbststudium = 100 h\n• Übung \"Logik\" (1 SWS) = 15 h Präsenzzeit und 35 h Selbststudium = 50 h"
+    },
+    {
+      "code": "10-201-2108-2",
+      "title_full": "Automaten und Sprachen",
+      "title_en": "Automata and Formal Languages",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2108-2",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Automaten und Sprachen\" (2SWS) Übung \"Automaten und Sprachen\" (1SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul „Automaten und Sprachen“ sind die\nStudierenden in der Lage:\n - grundlegende Begriffe und Konzepte aus der Automatentheorie und über formale\nSprachen präzise zu spezifizieren,\n - mathematische Aussagen über Automaten und formale Sprachen zu überprüfen\nund nachzuweisen oder zu widerlegen und\n - grundlegende formale Beweisverfahren für verschiedene Automatenmodelle und\nSprachklassen anzuwenden.",
+      "inhalt": "Formale Sprachen, Grammatiken, Chomsky-Hierarchie, endliche Automaten und\nreguläre Sprachen, Keller-Automaten und kontextfreie Sprachen, kontextsensitive\nSprachen.",
+      "lehrformen": "• Vorlesung \"Automaten und Sprachen\" (2 SWS) = 30 h Präsenzzeit und 70 h\nSelbststudium = 100 h\n• Übung \"Automaten und Sprachen\" (1 SWS) = 15 h Präsenzzeit und 35 h\nSelbststudium = 50 h"
+    },
+    {
+      "code": "10-201-2109",
+      "title_full": "Datenkompression",
+      "title_en": "Data Compression Methods",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2109",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat 30 Min., mit Wichtung: 1 Seminar \"Datenkompression\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2110",
+      "title_full": "Rechnernetze und Internetanwendungen",
+      "title_en": "Computer Networks",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2110",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (45 Min.) mit schriftlicher Ausarbeitung (4 Wochen), mit Wichtung: 1 Seminar \"Rechnernetze und Internetanwendungen\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2116",
+      "title_full": "Theoretische Informatik",
+      "title_en": "Theoretical Computer Science",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2116",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (60 Min.) mit schriftlicher Ausarbeitung (4 Wochen), mit Wichtung: 1 Seminar \"Automatentheorie\" (1SWS) Seminar \"Diskrete Strukturen in der Informatik\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2206",
+      "title_full": "Interaktive Visuelle Datenanalyse 1",
+      "title_en": "Interactive Visual Data Analysis 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2206",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: 5 Testate à 15 Minuten im Praktikum Vorlesung \"Informationsvisualisierung 1\" (2SWS) Vorlesung \"Interactive Visual Data Mining 1\" (2SWS) Praktikum \"Interaktive Visuelle Datenanalyse 1\" (4SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2209",
+      "title_full": "Computergrafik",
+      "title_en": "Computer Graphics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2209",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: • Testat (15 Min.) im Praktikum Vorlesung \"Computergrafik\" (2SWS) Praktikum \"Computergrafik\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2210",
+      "title_full": "Datenbankpraktikum",
+      "title_en": "Database Practical Course",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2210",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsleistung (3 Testate a 60 Min.), mit Wichtung: 1 Praktikum \"Datenbankpraktikum\" (4SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2211",
+      "title_full": "Datenbanksysteme I",
+      "title_en": "Database Systems I",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2211",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Komplexübung (umfasst theoretische Grundlagen bzgl. Datenbanken, Entwurfskonzepte sowie die Überführung dieser in das Relationenmodell; Bearbeitungszeit: 2 Tage) Vorlesung \"Datenbanksysteme I\" (2SWS) Übung \"Datenbanksysteme I\" (1SWS)"
+        }
+      ],
+      "ziele": "• B.Sc. Informatik\n• B.Sc. Digital Humanities\n• B.Sc. Wirtschaftsinformatik\n• Lehramt Informatik\n• M.Sc. Journalismus\n• M.Sc. Medizininformatik\n• M.Sc. Wirtschaftspädagogik (zweites Fach Informatik)\nDas Modul ist grundlegend für alle weiteren Module im Gebiet \"Datenbanken\".",
+      "inhalt": "Nach der aktiven Teilnahme am Modul „Datenbanksysteme 1“ kennen die\nStudierenden die grundlegenden Eigenschaften und Vorteile von\nDatenbanksystemen zur Verwaltung großer Datenmengen. Sie können für eine\ngegebene Anwendungsbeschreibung kleinere Informationsmodelle im Entity-\nRelationship-Modell sowie mit UML-Klassendiagrammen erstellen und solche\nModelle interpretieren. Sie kennen ferner die Merkmale  relationaler\nDatenbanksysteme sowie grundlegende und fortgeschrittene\nAnfragemöglichkeiten der Relationenalgebra sowie der standardisierten\nDatenbanksprache SQL. Sie können mit SQL auf einer gegebenen Datenbank\neinfache und komplexe Anfragen formulieren und ausführen. Die Studierenden\nkönnen zudem in einem gegebenen relationalen Datenbankschema Probleme\nerkennen und diese mit Hilfe der Normalisierungslehre beseitigen.\n\n- Einführung / Grundlagen von DBS\n- Informationsmodellierung: Entity-Relationship-Modell / UML\n- Grundlagen des Relationalen Datenmodells\n- Relationenalgebra\n- Einführung in die Standardsprache SQL\n- Normalisierung relationaler Schemas\n- Datendefinition in SQL\n- Datenkontrolle",
+      "lehrformen": "• Vorlesung \"Datenbanksysteme I\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Übung \"Datenbanksysteme I\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h"
+    },
+    {
+      "code": "10-201-2212",
+      "title_full": "Datenbanksysteme II",
+      "title_en": "Database Systems II",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2212",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Komplexübung (umfasst die Anwendungsprogrammierung sowie erweiterte Datenbankkonzepte wie z.B. objektrelationale DBS; Bearbeitungszeit: 2 Tage) Vorlesung \"Datenbanksysteme II\" (2SWS) Übung \"Datenbanksysteme II\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2213",
+      "title_full": "Verifikation",
+      "title_en": "Verification",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2213",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Verifikation\" (2SWS) Übung \"Verifikation\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2219S",
+      "title_full": "Grundlagen der Parallelverarbeitung (S)",
+      "title_en": "Foundations of Parallel Processing (S)",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2219S",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Referat (45 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Vorlesung \"Grundlagen der Parallelverarbeitung\" (2SWS) Seminar \"Grundlagen der Parallelverarbeitung\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2219V",
+      "title_full": "Grundlagen der Parallelverarbeitung (V)",
+      "title_en": "Foundations of Parallel Processing (V)",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2219V",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Vorlesung \"Grundlagen der Parallelverarbeitung\" (2SWS) Vorlesung mit seminaristischem Anteil \"Grundlagen der Parallelverarbeitung 2\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2221S",
+      "title_full": "Parallelverarbeitung (S)",
+      "title_en": "Parallel Processing (S)",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2221S",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 2 Referat (45 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Vorlesung \"Parallelverarbeitung I\" (2SWS) Vorlesung \"Parallelverarbeitung II\" (2SWS) Seminar \"Parallelverarbeitung\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2221V",
+      "title_full": "Parallelverarbeitung (V)",
+      "title_en": "Parallel Processing (V)",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2221V",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Vorlesung \"Parallelverarbeitung I\" (2SWS) Vorlesung \"Parallelverarbeitung II\" (2SWS) Vorlesung mit seminaristischem Anteil \"Parallelverarbeitung III\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2224",
+      "title_full": "Realisierung von Informationsystemen",
+      "title_en": "Implementing Information Systems",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2224",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Vorlesung mit seminaristischem Anteil \"Realisierung von Informationssystemen I\" (2SWS) Vorlesung \"Realisierung von Informationssystemen II\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2315",
+      "title_full": "Foundations of Machine Learning",
+      "title_en": "Foundations of Machine Learning",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2315",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% der Aufgaben aus 6 Übungsblättern müssen korrekt gelöst sein), Bearbeitungszeit je Übungsblatt: eine Woche Vorlesung \"Grundlagen des Maschinellen Lernens\" (2SWS) Übung \"Grundlagen des Maschinellen Lernens\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2316",
+      "title_full": "Grundlagen des Information Retrieval",
+      "title_en": "Foundations of Information Retrieval",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2316",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./5./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Foundations of Information Retrieval\" (2SWS) Übung \"Foundations of Information Retrieval\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2317",
+      "title_full": "Natural Language Processing",
+      "title_en": "Natural Language Processing",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2317",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Natural Language Processing\" (2SWS) Übung \"Natural Language Processing\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2320",
+      "title_full": "Software Engineering Praktikum",
+      "title_en": "Software Engineering Practical Course",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2320",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsleistung (2 Testate a 45 Min.), mit Wichtung: 1 Praktikum \"Software Engineering Praktikum\" (2SWS) Seminar \"Softwaretechnik\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Software Engineering Praktikum\" sind die\nStudierenden in der Lage, von einer Anforderungsbeschreibung bis hin zur\nRealisierung und Vorstellung des Produktes alle Phasen eines\nSoftwarelebenszyklus zu durchlaufen. Dabei sind sowohl die Erlangung\ntechnologischer Qualifikationen, wie z.B. die Analyse von Anforderungen, deren\nUmsetzung als Design und Architektur, sowie deren Realisierung mit Hilfe\nmodernster Softwaretechniken Ziele der Veranstaltung. Darüber hinaus sind\nStudierende in der Lage, sozio-technische Aufgaben, wie die Arbeit in Teams, die\nKommunikation und Aufteilung von Aufgaben, die Vorstellung von Produkten und\ndie Reviews der eigenen Leistung zu erfüllen. Praktische Fachkenntnisse werden\nso erworben und direkt angewendet, so dass später ein praktischer Einsatz\nmöglich ist.",
+      "inhalt": "Im Rahmen des Praktikums wird ein Softwareprojekt von der Planung, über die\nImplementierung, bis zum Testen und dessen Vorstellung in einem Team\ndurchlaufen. Dabei wird ein Thema vorgegeben von dessen aus Anforderungen\nzur Umsetzung gesammelt werden müssen.\nWesentliche Inhalte sind dabei:\n- Git- und Issue-basiertes entwickeln im Team,\n- Client-Server Architektur kennenlernen,\n- Mircoservice-Architektur realisieren,\n- Frontend-Backend Unterscheidung verstehen,\n- CI/CD Prozess umsetzen,\n- Agile Softwareentwicklung umsetzen,\n- Testing-Methoden anwenden,\n- Unterschiedliche Programmiersprachen einsetzen.\n\nIm zugehörigen Seminar werden einerseits praxisnahe Konzepte, wie z.B. das\nSchneiden von User Stories und Features in implementierbare Einheiten, durch\n(Praxis-)Vorträge vertieft und andererseits werden Zwischenpräsentationen der\n\n19. September 2024\nUNIVERSITÄT LEIPZIG\n\neinzelnen Gruppen (z.B. die Vorstellung des MVPs oder die Vorstellung des\naktuellen Standes bei Consultants) durchgeführt. Somit ist das Seminar direkt mit\nden Themen und den konkreten Arbeiten im Praktikum verzahnt und integriert\nwesentliche Arbeiten, die bei der Softwareentwicklung entstehen und im Praktikum\nvermittelt werden (wie z.B. Erwerb von Softskills durch die Vorstellung eines\neigenen Softwareproduktes).",
+      "lehrformen": "• Praktikum \"Software Engineering Praktikum\" (2 SWS) = 30 h Präsenzzeit und 75\nh Selbststudium = 105 h\n• Seminar \"Softwaretechnik\" (2 SWS) = 30 h Präsenzzeit und 15 h Selbststudium\n= 45 h"
+    },
+    {
+      "code": "10-201-2321",
+      "title_full": "Software Engineering",
+      "title_en": "Software Engineering",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2321",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Software Engineering\" (2SWS) Übung \"Software Engineering\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Software Engineering\" sind Studierenden\nin der Lage, für die verschiedenen Phasen des Softwarelebenszyklus\nunterschiedliche Herangehensweise zu ermitteln, zu bewerten und diese\nentsprechend auch umsetzen zu können. Dabei sind Studierende qualifiziert,\ngeeignete Konzepte und Methoden von der Anforderungsanalyse, über die\nArchitektur bis hin zur Automatisierung, der Testung und der Sicherstellung der\nSoftwarequalität adäquat auszuwählen und anzuwenden.",
+      "inhalt": "Unter Software Engineering versteht man Prinzipien, Modelle, Konzepte und\nHerangehensweisen, um Softwareprojekte erfolgreich und im Team\ndurchzuführen. Dabei beschäftigt man sich einerseits mit der Herstellung von\nSoftware und der Sicherstellung deren Qualität, andererseits mit Management-\nund Entwicklungsmethoden, um ein Arbeiten im Team und die Einhaltung von\nProjektanforderungen zu ermöglichen.\n\nWesentliche Inhalte des Moduls sind:\n- Anforderungsanalyse (Requirements Engineering)\n- Vorgehensmodelle in der Software Entwicklung (sequentiell, iterativ, agil)\n- Systementwurf (Spezifikation, Software Architektur, Design)\n- Objektentwurf und Implementierung hochwertiger Software (Wiederverwendung,\nEntwurfsmuster und Prinzipien der Softwarequalität)\n- Testverfahren (White-Box, Black-Box)\n- Automatisierung (CI/CD Pipelines)",
+      "lehrformen": "• Vorlesung \"Software Engineering\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Übung \"Software Engineering\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h"
+    },
+    {
+      "code": "10-201-2324",
+      "title_full": "Wissensrepräsentation",
+      "title_en": "Knowledge Representation",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2324",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Wissensrepräsentation\" (2SWS) Übung \"Wissensrepräsentation\" (1SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2336",
+      "title_full": "Externes Praktikum",
+      "title_en": "Practical Work Experience",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2336",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Semester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Praktikumsleistung (Präsentation 20 Min.) und schriftliche Ausarbeitung (8 Wochen), mit Wichtung: 1 UNIVERSITÄT LEIPZIG"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2401",
+      "title_full": "Formale Argumentation",
+      "title_en": "Formal Argumentation",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2401",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4./6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Formale Argumentation\" (2SWS) Übung \"Formale Argumentation\" (1SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ]
+    },
+    {
+      "code": "10-201-2402",
+      "title_full": "Wissensrevision in Nicht-klassischen Formalismen",
+      "title_en": "Belief Revision in Non-classical Formalisms",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2402",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (60 Min.) mit schriftlicher Ausarbeitung, mit Wichtung: 1 Seminar \"Wissensrevision in Nicht-klassischen Formalismen\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "10-207-0004",
+      "title_full": "Forschungsseminar Digital Humanities Ergänzungsbereich",
+      "title_en": "Research Seminar Digital Humanities",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-207-0004",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat 45 Min., mit Wichtung: 1 Seminar \"Forschungsseminar Digital Humanities\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Forschungsseminar Digital Humanities\"\nsind die Studierenden in der Lage:\n- wissenschaftliche Standards und Arbeitstechniken in den Digital Humanities\nanzuwenden,\n- typische Forschungsfragen und wissenschaftliche Methoden in den Digital\nHumanities zu benennen und zu erklären,\n- eigene Forschungsfragen in den Digital Humanities zu identifizieren und in der\nGruppe zu diskutieren.",
+      "inhalt": "In diesem Seminar erhalten Studierende einen detaillierten Einblick in die Digital\nHumanities als wissenschaftliche Disziplin bzw. als eigenes Forschungsgebiet.\nDas Seminar soll mit methodischen und inhaltlichen Impulsen insbesondere auf\ndie Bachelorarbeit vorbereiten. Folgende Themen sind Bestandteil des\nSeminarmoduls:\n- Überblick zur Forschungslandschaft der Digital Humanities, insbesondere zu\nunterschiedlichen Teilbereichen wie etwa \"Cultural Analytics\", \"Computational\nLiterary Studies\", \"Digital History\", etc.\n- Überblick zu typischen Fragestellungen und Methoden in den Digital Humanities\n\nLehrsprache: englisch oder deutsch\nPrüfungssprache: englisch oder deutsch\n\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Seminar \"Forschungsseminar Digital Humanities\" (2 SWS) = 30 h Präsenzzeit\nund 120 h Selbststudium = 150 h"
+    },
+    {
+      "code": "10-207-0005",
+      "title_full": "Anwendungsbereiche der Computational Humanities Ergänzungsbereich",
+      "title_en": "Computational Humanities Applications",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-207-0005",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (30 Min.) mit schriftlicher Ausarbeitung (4 Wochen), mit Wichtung: 1 Seminar \"Anwendungsbereiche der Computational Humanities\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Anwendungsbereiche der Computational\nHumanities\" sind die Studierenden in der Lage, ausgewählte\nAnwendungsbereiche der Computational Humanities zu benennen und die damit\neinhergehenden Anforderungen an Forschungsfragen und Experimentdesign mit\nentsprechenden computergestützten Methoden umzusetzen. Dabei können sie\ngrundlegende Tools und Methoden der Statistik, des maschinellen Lernens und\nder Visual Analytics anwenden.",
+      "inhalt": "Das Seminar beschäftigt sich mich wechselnden Anwendungsfeldern der\nComputational Humanities. In Abgrenzung zu den breiter interpretierbaren Digital\nHumanities, fokussieren die Computational Humanities auf Aspekte der\nalgorithmischen und statistischen Analyse. Der konkrete Anwendungsschwerpunkt\njeder Veranstaltung wird jeweils im Vorlesungsverzeichnis bekannt gegeben.\n\nLehrsprache: englisch oder deutsch\nPrüfungssprache: englisch oder deutsch\n\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n(Vorlesungsverzeichnis).",
+      "lehrformen": "• Seminar \"Anwendungsbereiche der Computational Humanities\" (2 SWS) = 30 h\nPräsenzzeit und 120 h Selbststudium = 150 h"
+    },
+    {
+      "code": "10-207-0101",
+      "title_full": "Aktuelle Trends in den Digital Humanities Ergänzungsbereich",
+      "title_en": "Current Trends in Digital Humanities",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-207-0101",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (30 Min.) mit schriftlicher Ausarbeitung (4 Wochen), mit Wichtung: 1 Seminar \"Aktuelle Trends in den Digital Humanities\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "ziele": "Nach der aktiven Teilnahme am Modul \"Aktuelle Trends in den Digital Humanities\"\n sind die Studierenden in der Lage:\n- Begriffe und Verfahren eines aktuellen Themas der Digital Humanities zu\nbenennen und zu erklären,\n- ausgewählte Tools und Methoden zu analysieren, zu beurteilen und diese\nselbstständig auf Problemstellungen anzuwenden und\n- verschiedene Ansätze in der Gruppe zu diskutieren.",
+      "inhalt": "Das Seminar beschäftigt sich mich wechselnden, aktuellen Forschungsgebieten\nund Anwendungsfeldern der Digital Humanities. Der konkrete Inhalt jeder\nVeranstaltung wird jeweils im Vorlesungsverzeichnis bekannt gegeben.\n\nLehrsprache: englisch oder deutsch\nPrüfungssprache: englisch oder deutsch\n\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Seminar \"Aktuelle Trends in den Digital Humanities\" (2 SWS) = 30 h Präsenzzeit\nund 120 h Selbststudium = 150 h"
+    },
+    {
+      "code": "11-201-5101",
+      "title_full": "Einführung in die Biochemie Ergänzungsbereich Biologie",
+      "title_en": "Introduction to Biochemistry",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-201-5101",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Einführung in die Biochemie\" (3SWS) Seminar \"Einführung in die Biochemie\" (1SWS)"
+        }
+      ],
+      "ziele": "Erarbeitung von Kenntnissen und Verständnis der Grundlagen der Biochemie,\ninsbesondere der Bedeutung einzelner relevanter Molekülklassen und\nbiochemischer Reaktionen.",
+      "inhalt": "Biochemisch relevante Moleküle: Proteine, Aminosäuren, Nukleinsäuren, Lipide,\nKohlenhydrate, Grundlagen der wichtigsten Stoffwechselwege (Glykose, Beta-\nOxidation, Fettsäurebiosynthese, Atmungskette, Aminosäurenauf- und -abbau),\nder DANN- und Proteinbiosynthese (Transkription, Translation), Einführung in die\nBiochemie der Kommuniaktion zwischen Zellen.",
+      "lehrformen": "• Vorlesung \"Einführung in die Biochemie\" (3 SWS) = 45 h Präsenzzeit und 30 h\nSelbststudium = 75 h\n• Seminar \"Einführung in die Biochemie\" (1 SWS) = 15 h Präsenzzeit und 60 h\nSelbststudium = 75 h"
+    },
+    {
+      "code": "11-201-5102",
+      "title_full": "Grundzüge der Allgemeinen Zoologie Ergänzungsbereich Biologie",
+      "title_en": "Foundations of General Zoology",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-201-5102",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Grundzüge der Allgemeinen Zoologie\" (3SWS) Seminar \"Grundzüge der Allgemeinen Zoologie\" (1SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "ziele": "Vermittlung von Kenntnissen über Organisationsformen, Systematik und\nVerhaltensstrategien der Tiere sowie Verständnis der allgemeinen Zoologie.\nErlernen von Datenanalysen mittels Software Paketen und graphischer\nDokumentationen.",
+      "inhalt": "Struktur und Funktion der Baupläne ausgewählter Tierstämme\nAllgemeine Zellbiologie und Histologie\nAllgemeine Genetik und Ontogenese\nEvolution\nStoff- und Energiewechsel\nVergleich ausgewählter Funktionssysteme (Immunsystem, Hormonsystem,\nSinnes- und Nervensystem, Bewegungssystem, Verhalten)\nGrundlagen der Ökologie\n\nDie Lehrveranstaltungen können durch Tutorien begleitet werden.",
+      "lehrformen": "• Vorlesung \"Grundzüge der Allgemeinen Zoologie\" (3 SWS) = 45 h Präsenzzeit\nund 45 h Selbststudium = 90 h\n• Seminar \"Grundzüge der Allgemeinen Zoologie\" (1 SWS) = 15 h Präsenzzeit und\n45 h Selbststudium = 60 h"
+    },
+    {
+      "code": "11-201-5103",
+      "title_full": "Grundlagen der Evolution Ergänzungsbereich Biologie",
+      "title_en": "Foundations of Evolution",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-201-5103",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5.–6. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Seminarvortrag (20 Min.) Vorlesung \"Grundlagen der Evolution\" (3SWS) Seminar \"Grundlagen der Evolution\" (1SWS)"
+        }
+      ],
+      "ziele": "Verständnis evolutionärer Grundprinzipien, historischer Zusammenhänge und\nFunktionsmechanismen.\nBeherrschen fortgeschrittener Präsentationstechniken und Erstellung\nwissenschaftlicher Berichte.",
+      "inhalt": "Genetische Differenzierung von Tierpopulationen; Artbegriff und Artenbildung;\nPrinzipien der phylogenetischen Systematik.",
+      "lehrformen": "• Vorlesung \"Grundlagen der Evolution\" (3 SWS) = 45 h Präsenzzeit und 45 h\nSelbststudium = 90 h\n\n• Seminar \"Grundlagen der Evolution\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h"
+    },
+    {
+      "code": "11-201-5104",
+      "title_full": "Genetik I für Informatiker Ergänzungsbereich Biologie",
+      "title_en": "Genetics I for Computer Scientists",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-201-5104",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Seminarvortrag (20 Min.) Vorlesung \"Genetik I für Informatiker\" (3SWS) Seminar \"Genetik I für Informatiker\" (1SWS)"
+        }
+      ],
+      "ziele": "Formale Genetik; Populationsgenetik und Evolution; Struktur und Funktion von\nNukleinsäuren; Chromosomen- und Genomorganisation; Rekombination;\nReplikation; Transkription; Translation; Genstruktur; Regulationsmechanismen der\nGenexpression; Mutationsformen, -ursachen und –folgen; Transposons;\nGeschlechtsdetermination; Cytoplasmatische Vererbung; bakterielle und virale\nGenetik; Genomik; rekombinante DNA-Technologien; transgene Organismen;\nGAL4 / AUS-System",
+      "inhalt": "Kenntnisse und Verständnis der Genetik sowie genetischer Experimente unter\nAnwendung von Methoden der formalen und molekularen Genetik sowie der\nCytogenetik\n\nEinführung in die Analyse genetischer Daten",
+      "lehrformen": "• Vorlesung \"Genetik I für Informatiker\" (3 SWS) = 45 h Präsenzzeit und 45 h\nSelbststudium = 90 h\n• Seminar \"Genetik I für Informatiker\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h"
+    }
+  ]
+}

@@ -1,0 +1,1474 @@
+{
+  "studiengang": "Biologie",
+  "universität": "Universität Leipzig",
+  "typ": "Bachelor of Science",
+  "start": "ab WS 2022/23",
+  "dauer_semester": 6,
+  "ects_gesamt": 180,
+  "module": [
+    {
+      "code": "09-BIO-103",
+      "title_full": "Allgemeine und Anorganische Chemie für Biologen",
+      "title_en": "Basics of Chemistry and Inorganic Chemistry for Biologists",
+      "short_title": "Anorganische Chemie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "1. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Wirkstoffentwicklung, Professur für Pharmazeutische Chemie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Anorganische Chemie für Biologen", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 75 },
+            { "Typ": "Praktikum", "Titel": "Anorganische Chemie für Biologen", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 15 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und Verständnis für wichtige Grundlagen der Allgemeinen und Anorganischen Chemie. Kennenlernen von ausgewählten Methoden des Arbeitens im chemischen Labor: Umgang mit Gefahrstoffen, Methoden zur Identifizierung, Gehaltsbestimmung, Trennung und Bearbeitung anorganischer Verbindungen. Erlernen von Grundlagen der Dokumentation wissenschaftlicher Ergebnisse.",
+      "content": [
+        "Atombau, Struktur der Elektronenhülle, chemische Bindung",
+        "Periodensystem der Elemente sowie wichtige Eigenschaften und Reaktionsweisen der für organisches Leben essentiellen anorganischen Verbindungen von Nichtmetallen und Metallen",
+        "Chemische Gleichgewichte mit Schwerpunkt: Säure-Base-, Redox-, Komplex- und Fällungsgleichgewichte"
+      ],
+      "references": [
+        "H. Follmann, W. Grahn: Chemie für Biologen, Teubner Studienbücher",
+        "E. Riedel: Allgemeine und Anorganische Chemie, Walter de Gruyter Verlag"
+      ]
+    },
+    {
+      "code": "11-BIO-0101",
+      "title_full": "Allgemeine Zoologie",
+      "title_en": "General Zoology",
+      "short_title": "Allgemeine Zoologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "1. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Allgemeine Zoologie und Neurobiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Allgemeine Zoologie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 95 },
+            { "Typ": "Praktikum", "Titel": "Allgemeine Zoologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 85 },
+            { "Typ": "Seminar", "Titel": "Einführung zum Praktikum", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 0 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im Staatsexamen Lehramt Biologie (Gymnasium, Oberschule, Sonderpädagogik)",
+            "Wahlpflichtmodul im M.Sc. Physische Geografie/Geoökologie mit dem Schwerpunkt Geosystemanalyse, Methoden und Management",
+            "Wahlpflichtmodul im M.Sc. Wirtschafts- und Sozialgeografie mit den Schwerpunkten städtische Räume und Mittel- und Osteuropa"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 12 Protokolle zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und Verständnis der allgemeinen Zoologie und Humanbiologie, Beherrschen der theoretischen und praktischen Durchführung zoologischer Experimente mit Methoden der Anatomie, Histologie, Zellbiologie. Erlernen von Datenanalysen und graphischen Dokumentationen. Mikroskopie und Präparation von Vertretern ausgewählter Tierstämme.",
+      "content": [
+        "Struktur und Funktion der Baupläne ausgewählter Tierstämme",
+        "Allgemeine Zellbiologie und Histologie",
+        "Allgemeine Genetik (inkl. Gentechnik und Tierzüchtung)",
+        "Grundlagen der Entwicklungsbiologie (Ontogenese)",
+        "Evolution, Stoff- und Energiewechsel",
+        "Vergleich ausgewählter Funktionssysteme (Immunsystem, Hormonsystem, Sinnes- und Nervensystem, Bewegungssystem, Verhalten)",
+        "Grundlagen der Ökologie"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-0205",
+      "title_full": "Allgemeine Botanik",
+      "title_en": "General Botany",
+      "short_title": "Allgemeine Botanik",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "1. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Professur für Allgemeine und Angewandte Botanik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Allgemeine Botanik", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 100 },
+            { "Typ": "Praktikum", "Titel": "Allgemeine Botanik", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 95 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Lehramt Biologie",
+            "Wahlpflicht im B.Sc. Geographie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 12 Protokolle zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Kenntnissen der Grundlagen der Botanik, Erwerb von Fertigkeiten zu Präparation, Charakterisierung und zeichnerischen Darstellung pflanzlicher Materialien sowie das Nutzen von Fachliteratur zur Botanik.",
+      "content": [
+        "Überblick über die Grundlagen der Botanik: Aufbau und Funktion der Pflanzenzelle, Anatomie, Morphologie, Physiologie und Evolution photosynthetischer Organismen, Grundprinzipien der Entwicklungsbiologie",
+        "Erfassen, Präparieren und Darstellen pflanzlicher Objekte (Gewebe, Zellen, grundlegende physiologische Eigenschaften)"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-101",
+      "title_full": "Quantitative Methoden in den Biowissenschaften",
+      "title_en": "Quantitative Methods in Biological Sciences",
+      "short_title": "Quantitative Methoden",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "1. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Verhaltensökologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Einführung in Quantitative Methoden", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 35 },
+            { "Typ": "Übung", "Titel": "Einführung in Quantitative Methoden", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 70 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Bearbeiten von 80% der Übungsaufgaben"
+          ]
+        }
+      ],
+      "objectives": "Grundlegende Kenntnisse der Versuchsplanung, Datenauswertung und Präsentation sowie deren mathematische und statistische Grundlagen. Elementare Anwendung mathematischer und statistischer Grundkenntnisse auf biowissenschaftliche Daten.",
+      "content": [
+        "Versuchsplanung",
+        "Deskriptive Statistik",
+        "Kombinatorik",
+        "Differential- und Integralrechnung",
+        "Lineare Algebra",
+        "Inferenzstatistik",
+        "Graphische Darstellung",
+        "Einfache statistische Tests in R",
+        "Quantitative Methoden und gute wissenschaftliche Praxis"
+      ],
+      "references": []
+    },
+    {
+      "code": "09-BIO-0207",
+      "title_full": "Organische Chemie für Biologen",
+      "title_en": "Organic Chemistry for Biologists",
+      "short_title": "Organische Chemie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "2. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Pharmazie, Professur für Pharmazeutische Chemie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Organische Chemie für Biologen", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 95 },
+            { "Typ": "Praktikum", "Titel": "Organische Chemie für Biologen", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 100 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 8 Protokolle zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Kenntnisse in Aufbau, Struktur, Reaktionsverhalten, Nomenklatur und Stereochemie organischer Verbindungen. Handhabung einfacher organisch-chemischer Synthesen.",
+      "content": [
+        "Vermittlung von Strukturen organischer Verbindungen",
+        "Reaktionsverhalten (Polymerisation, Addition und Substitution)",
+        "Chemische Gleichgewichte",
+        "Bindungsarten",
+        "Funktionelle Gruppen"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-102",
+      "title_full": "Biodiversität und Evolution der Tiere",
+      "title_en": "Biodiversity and Evolution of Animals",
+      "short_title": "Biodiversität Tiere",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "2. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "7 LP = 210 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Tiere" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Biodiversität und Evolution der Tiere", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 70 },
+            { "Typ": "Übung", "Titel": "Bestimmung von Tieren", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 65 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 3 Testate (jeweils 15 Minuten) zu den Übungen"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Kenntnissen zur Systematik, Evolution und Biodiversität der Tiere; Verständnis der Prinzipien und Theorie der Systematik, Phylogenie und Evolution der Tiere; Klassifikation von tierischen Organismen aufgrund morphologischer Merkmale; Verständnis der Biodiversität von ausgesuchten Tierarten in ihrem natürlichen Kontext; Verständnis von grundlegenden Konzepten der Populationsbiologie und Populationsgenetik von Tieren; Formulierung wissenschaftlicher Fragestellungen und Präsentation wissenschaftlicher Ergebnisse.",
+      "content": [
+        "Grundkonzepte der systematischen Evolutionsforschung von Tieren (Rekonstruktion von Stammbäumen basierend auf unterschiedlichen Kriterien, Konvergenz – parallele Evolution, Zoologische Nomenklatur, Artkonzepte und Artbegriff, Anpassungsprozesse in Populationen)",
+        "Überblick über die Baupläne und Organisationsformen der Tierstämme",
+        "Bestimmung von Arten ausgewählter Tiergruppen unter besonderer Berücksichtigung der heimischen Fauna",
+        "Anpassung und Evolution wichtiger Merkmalskomplexe auf unterschiedlichen Zeitebenen",
+        "Auswahl behandelter Taxa nach ihrer Bedeutung für die Evolutions- und Biodiversitätsforschung sowie dem Naturschutz"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-104",
+      "title_full": "Ökologie (Bachelor)",
+      "title_en": "Ecology (Bachelor)",
+      "short_title": "Ökologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "2. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "6 LP = 180 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Spezielle Botanik und Funktionelle Biodiversität mit Beteiligung der AGs Experimentelle Interaktionsökologie & Molekulare Evolution und Systematik der Tiere" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Ökologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Praktikum", "Titel": "Ökologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 60 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Protokoll zum Geländepraktikum"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Fachwissen zu den Grundlagen der Ökologie der Organismen und Ökosysteme sowie erste Einblicke in die evolutionäre Ökologie; Sensibilisierung dafür, dass ökologische Prozesse auf unterschiedlichen Skalen (Organismus, Population, Biozönose, Ökosystem) wirken und diese komplex ineinandergreifen; Erwerb von Methodenkompetenz zur Untersuchung ökologischer Zusammenhänge im Gelände.",
+      "content": [
+        "Autökologie",
+        "Populationsökologie",
+        "Synökologie",
+        "Interaktionsökologie",
+        "Ökosystemökologie",
+        "Umweltprobleme und globaler Wandel",
+        "Geländepraktikum: methodische Kompetenzen zur Untersuchung des Vorkommens von Pflanzen und Tieren in unterschiedlichen Ökosystemen"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-105",
+      "title_full": "Systematik und Evolution der Pflanzen und Pilze",
+      "title_en": "Systematics and Evolution of Plants and Fungi",
+      "short_title": "Systematik Pflanzen & Pilze",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "2. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "7 LP = 210 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Pflanzen" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Systematik und Evolution der Pflanzen und Pilze", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 70 },
+            { "Typ": "Übung", "Titel": "Bestimmung von Samenpflanzen", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 65 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 2 Testate zu den Übungen"
+          ]
+        }
+      ],
+      "objectives": "Vermittlung von Basiswissen auf den Gebieten der systematischen Botanik und Mykologie sowie der Evolutionsforschung; Erlernen systematisch relevanter Merkmalsanalysen bei Samenpflanzen und Chitinpilzen; Erwerb von Fähigkeiten zur Bestimmung von Samenpflanzen und von Kenntnissen über heimische Biotope; Vermittlung des Basiswissens über Florenwandel und Vegetationsdynamik; Befähigung zur Dokumentation botanischer Untersuchungsergebnisse.",
+      "content": [
+        "Grundprinzipien der Evolution sowie botanischen und mykologischen Systematik",
+        "Überblick über das System der Pflanzen und Pilze in Bezug auf Morphologie, Phylogenie, chemische Merkmale und Ökologie",
+        "Morphologische Untersuchungen an ausgewählten Vertretern heimischer Pflanzenfamilien",
+        "Bestimmung von Samenpflanzen",
+        "Exkursion in repräsentatives Gebiet zur Vorstellung von Pflanzen und Pilzen sowie von Pflanzengesellschaften und Biotoptypen",
+        "Hinweise auf Naturschutzaspekte"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BCH-0312",
+      "title_full": "Grundlagen der Biochemie",
+      "title_en": "Principles of Biochemistry",
+      "short_title": "Biochemie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "3. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biochemie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Grundlagen der Biochemie", "SWS": 5, "Präsenzzeit (h)": 75, "Selbststudium (h)": 50 },
+            { "Typ": "Seminar", "Titel": "Grundlagen der Biochemie", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Grundlagen der Biochemie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 50 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 120 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Fachwissen der Grundlagen der Biochemie. Entwicklung von Methodenkompetenzen in der praktischen Durchführung von biochemischen Reaktionen und Nachweis der Lernkompetenz durch Einstufung der Bedeutung dieser Reaktionen. Protokollarische Abfassung wissenschaftlicher Ergebnisse und kritische Bewertung der Messdaten. Erlernen von Gruppenarbeit beim Experimentieren und Protokollieren. Vermittlung von Fertigkeiten in der Bearbeitung und Präsentation eines Themas des Gebietes.",
+      "content": [
+        "Biologisch relevante Moleküle: Proteine, Aminosäuren, Nukleinsäuren, Lipide, Kohlenhydrate",
+        "Grundlagen der wichtigsten Stoffwechselwege (Glykolyse, Gluconeogenese, Oxidation, Fettsäurebiosynthese, Atmungskette, Aminosäurenauf- und Abbau, Nukleinsäurenauf- und Abbau)",
+        "DNA- und Proteinbiosynthese (Transkription, Translation)",
+        "Einführung in die Biochemie der Kommunikation zwischen Zellen"
+      ],
+      "references": [
+        "www.biochemie.uni-leipzig.de/col"
+      ]
+    },
+    {
+      "code": "11-BIO-106",
+      "title_full": "Genetik I",
+      "title_en": "Genetics I",
+      "short_title": "Genetik I",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "3. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Genetik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Genetik I", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 75 },
+            { "Typ": "Praktikum", "Titel": "Genetik I", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 105 },
+            { "Typ": "Übung", "Titel": "Genetik I", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 15 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Gruppenprotokoll über die im Praktikum durchgeführten Versuche"
+          ]
+        }
+      ],
+      "objectives": "Kenntnisse der Grundlagen der Genetik und Verständnis für die Konstanz und Variabilität genetischer Merkmale sowie für genetische Fragestellungen. Befähigung zur Durchführung genetischer Experimente unter Anwendung von Methoden der formalen und molekularen Genetik. Befähigung zur Analyse genetischer Daten, zur Abfassung wissenschaftlicher Fragestellungen und Ergebnisse.",
+      "content": [
+        "Formale Genetik und Gesichtspunkte der Tierzucht",
+        "Mitose/Meiose aus dem Blickwinkel der Genetik",
+        "Aspekte der Populationsgenetik und Evolution",
+        "Struktur und Funktion von Nukleinsäuren",
+        "Chromosomen- und Genomorganisation",
+        "Rekombination, Replikation, Transkription, Translation",
+        "Genstruktur, Regulationsmechanismen der Genexpression",
+        "Mutationsformen, -ursachen und -folgen",
+        "Transposons, Geschlechtsdetermination, Cytoplasmatische Vererbung",
+        "Bakterielle und virale Genetik",
+        "Genomik, rekombinante DNA-Technologien, transgene Organismen, GAL4/UAS-System"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-107",
+      "title_full": "Tierphysiologie",
+      "title_en": "Animal Physiology",
+      "short_title": "Tierphysiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "3. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Tier- und Verhaltensphysiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Tierphysiologie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 100 },
+            { "Typ": "Praktikum", "Titel": "Tierphysiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 60 },
+            { "Typ": "Übung", "Titel": "Tierphysiologie", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 50 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie",
+            "Lehramt Biologie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "Grundkenntnisse in Allgemeiner Zoologie oder gleichwertige Kenntnisse. Grundkenntnisse in Chemie und Biochemie" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur (Multiple Choice) 60 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und Verständnis der Tier-, Human- und Zellphysiologie, sowie Grundlagen der Ethologie. Beherrschen physiologischer Gesetzmäßigkeiten, einschließlich der Variationen im Tierreich, der pathologischen Relevanz und der verhaltensbiologischen Bedeutung. Beherrschen der theoretischen und praktischen Durchführung tier- und humanphysiologischer Experimente mit Methoden der Anatomie, Elektrophysiologie und Ethologie.",
+      "content": [
+        "Struktur, Funktion und Interaktionen der Organsysteme von Tier und Mensch",
+        "Physiologische Leistungen, Messung funktioneller Parameter, Anpassungen an die Umwelt und pathophysiologische Veränderungen",
+        "Grundlagen der Physiologie und Ethologie, Stoffaufnahme und Verteilung, Homöostase, Informationsverarbeitung und Verhalten, Rezeption von Signalen, Effektorsysteme",
+        "Einfache Grundlagen der Statistik"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-108",
+      "title_full": "Mikrobiologie",
+      "title_en": "Microbiology",
+      "short_title": "Mikrobiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "4. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biochemie, Professur für Mikrobielle Stoffwechselbiochemie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Mikrobiologie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 75 },
+            { "Typ": "Praktikum", "Titel": "Mikrobiologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 120 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 2 Protokolle zum Praktikum; Vortrag 20 Min."
+          ]
+        }
+      ],
+      "objectives": "Beherrschen der theoretischen und praktischen Durchführung mikrobiologischer Experimente an Modellorganismen mit Methoden der Mikroskopie, der Physiologie und der Identifizierung von Mikroorganismen. Dokumentation und kritische Bewertung von Messdaten. Erlernen von Datenanalysen mittels Software Paketen, von Gruppenarbeit beim Experimentieren und Protokollieren, Bearbeitung und Präsentation eines Themas des Gebietes.",
+      "content": [
+        "Funktion und Struktur der prokaryotischen Zelle, mikrobielle Genetik, mikrobielles Wachstum",
+        "Ernährung und Stoffwechsel der Prokaryoten",
+        "Systematik der Mikroorganismen, Überblick über Gruppen der Prokaryoten (Bacteria, Archaea), Viren, Pilze",
+        "Wechselwirkungen zwischen Mikroorganismen und dem Menschen, pathogene Mikroorganismen",
+        "Mikroorganismen im Lebensmittelbereich und in der Biotechnologie",
+        "Praktikum: grundlegende mikrobiologische Arbeitstechniken und Kenntnisse verschiedener Mikroorganismen"
+      ],
+      "references": [
+        "Madigan M. T., Martinko J. M., Stahl D.A., Clark D.P., Brock Mikrobiologie, 13. aktualisierte Auflage, Pearson Deutschland GmbH, 2013",
+        "Fuchs, Georg, Schlegel, Hans G., Allgemeine Mikrobiologie, Thieme Verlag, 10. Auflage, 2017",
+        "Munk, Katharina, Mikrobiologie, Thieme Verlag, 2018",
+        "Bast E, Mikrobiologische Methoden: Eine Einführung in grundlegende Arbeitstechniken, Springer Berlin, 2014",
+        "Süßmuth R, Eberspächer J, Haag R, Springer W, Mikrobiologisch-Biochemisches Praktikum, Georg Thieme Verlag, 1999"
+      ]
+    },
+    {
+      "code": "11-BIO-109",
+      "title_full": "Pflanzenphysiologie",
+      "title_en": "Plant Physiology",
+      "short_title": "Pflanzenphysiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "4. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Pflanzenphysiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Pflanzenphysiologie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 75 },
+            { "Typ": "Praktikum", "Titel": "Pflanzenphysiologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 120 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "Grundkenntnisse in Allgemeiner Botanik oder gleichwertige Kenntnisse. Grundkenntnisse in Chemie und Biochemie" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erlangung breiter theoretischer und praktischer Grundlagen auf dem Gebiet der Pflanzenphysiologie. Erwerb von Fähigkeiten zur Durchführung und Auswertung pflanzenphysiologischer Experimente und Nutzung der Fachliteratur. Einblicke in offene Fragen und aktuelle Forschungsthemen.",
+      "content": [
+        "Physiologische und molekulare Grundlagen des pflanzlichen Stoffwechsels, Modellorganismen",
+        "Besonderheiten pflanzlicher Enzyme, Membranaufbau",
+        "Wahrnehmung von Licht über Photorezeptoren, C3/C4- und CAM-Photosynthese",
+        "Respiration, Gärungen, Speicherstoffe",
+        "Keimung und weitere Phasen der pflanzlichen Entwicklung, Steuerung durch Phytohormone und Umweltfaktoren",
+        "Signalverarbeitung, Wasserhaushalt, stoffliche Grundlagen der Pflanzenernährung",
+        "Bewegung, Stressphysiologie",
+        "Struktur und Funktionen pflanzlicher Naturstoffe, transgene Pflanzen, Geschichte der Nutzpflanzen",
+        "Praktikum: Photosyntheseaktivität, Chromatographie, Absorptionsspektroskopie, Enzymkinetik, Biotests"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-111",
+      "title_full": "Einführung in die Methoden der wissenschaftlichen Arbeit",
+      "title_en": "Introduction to Methods of Scientific Work",
+      "short_title": "Wissenschaftliches Arbeiten",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "4. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Direktor des Instituts für Biologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Einführung in die Methoden der wissenschaftlichen Arbeit", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 45 },
+            { "Typ": "Seminar", "Titel": "Arbeitsgruppenseminar", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 45 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Pflichtmodul im B.Sc. Biologie",
+            "Pflichtmodul im B.Sc. Biochemie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Seminarvortrag 20 Min., mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Erwerb breiter fachlicher und überfachlicher Kompetenzen, welche auf die Bachelorarbeit und praktische Tätigkeit als Biologin oder Biologe vorbereiten.",
+      "content": [
+        "Einführung in die gute wissenschaftliche Praxis",
+        "Auswertung und Interpretation wissenschaftlicher Daten",
+        "Anwendung statistischer Verfahren",
+        "Forschungsdatenmanagement",
+        "Geistiges Eigentum",
+        "Wissenschaftliche Datenbanken und Literatursuche",
+        "Hinweise zum Verfassen einer wissenschaftlichen Arbeit, eines Posters und zum Halten von Vorträgen",
+        "Lösungsorientierung, Kommunikation und Eigeninitiative",
+        "Einblicke in die Berufsfelder von Biologinnen und Biologen"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-126",
+      "title_full": "Grundlagen der Zellbiologie",
+      "title_en": "Principles of Cell Biology",
+      "short_title": "Zellbiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "4. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Arbeitsgruppe der Zell- und Entwicklungsbiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Zelluläre Grundlagen der Immunchemie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Seminar", "Titel": "Aktuelle Fragestellungen der Zellbiologie", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 15 },
+            { "Typ": "Praktikum", "Titel": "Ausgewählte Versuche und aktuelle Fragestellungen der Immun- und Zellbiologie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 15 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Pflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Das Modul vermittelt die Grundlagen der Zell-, Neuro- und Immunbiologie. Es soll Studierende in die Lage versetzen, sich kritisch und selbständig mit aktuellen zellbiologischen Forschungsthemen und Fragestellungen zu beschäftigen. Es werden die Fertigkeiten in Planung, Durchführung, Auswertung, kritischer Diskussion und Präsentation experimenteller Fragestellungen und Daten vermittelt.",
+      "content": [
+        "Grundlagen der Zellbiologie: Zelltheorie, Organellen, Exo/Endozytose, zelluläre Transportvorgänge, Zytoskelett, extrazelluläre Matrix, Signalwege, Mikroskopie",
+        "Grundlagen der Immunbiologie: Aufbau von Immunglobulinen, Vielfalt von Antikörpern, Antikörperreifung, zelluläre und humorale Immunantwort",
+        "Modellsysteme für Biologie und Medizin",
+        "Praktikum: Immunfluoreszenzfärbungen, Immunpräzipitation, Zellkultur, Immunfluoreszenzmikroskopie, Datenbankrecherchen"
+      ],
+      "references": [
+        "Alberts, Molecular Biology of the Cell",
+        "Janeway's Immunobiology"
+      ]
+    },
+    {
+      "code": "10-201-2005-1",
+      "title_full": "Modellierung und Programmierung 1",
+      "title_en": "Modelling and Programming 1",
+      "short_title": "Programmierung 1",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Leitung des Instituts für Informatik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Modellierung und Programmierung I", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 55 },
+            { "Typ": "Übung", "Titel": "Modellierung und Programmierung I", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 35 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "B.Sc. Biologie",
+            "B.Sc. Digital Humanities",
+            "B.Sc. Informatik",
+            "B.Sc. Wirtschaftspädagogik (zweite Fachrichtung Informatik)",
+            "M.Sc. Medizininformatik"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 60 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Übungsschein (6 Übungsblätter, 50% korrekt gelöst, Bearbeitungszeit je 1 Woche)"
+          ]
+        }
+      ],
+      "objectives": "Kenntnis des Programmierparadigmas der Objekt-orientierten Programmierung, der zugehörigen Grundbegriffe (Objekt, Klasse, Instanz) und Fähigkeit diese anhand von Beispielen zu erläutern. Fähigkeit einfache Programme anhand von informellen Beschreibungen zu modellieren und objekt-orientiert zu implementieren.",
+      "content": [
+        "Objektorientierte Softwareentwicklung: Objekte und Relationen zwischen Objekten",
+        "Interfaces und Relationen zwischen Interfaces und Objekten",
+        "Klassen und Instanzen",
+        "Primitive Datentypen und Operationen, Operatoren, Vergleiche",
+        "Bedingte Anweisungen und Schleifen",
+        "Datenstrukturen und ihre Verwendung",
+        "Zeichenketten und ihre Verwendung",
+        "Rekursion",
+        "Fehler- und Ausnahmebehandlung",
+        "Datei-Ein-/Ausgabe",
+        "Nebenläufigkeit"
+      ],
+      "references": [
+        "www.informatik.uni-leipzig.de"
+      ]
+    },
+    {
+      "code": "11-BIO-0520",
+      "title_full": "Evolution",
+      "title_en": "Evolution",
+      "short_title": "Evolution",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Tiere" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Evolution", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Evolution", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 100 },
+            { "Typ": "Seminar", "Titel": "Evolution", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 30 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Seminarvortrag (20 Min.) sowie 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Verständnis evolutionärer Prinzipien und Zusammenhänge, Beherrschen molekularer Methoden zur Rekonstruktion mikro- und makroevolutiver Prozesse, Beherrschen fortgeschrittener Präsentationstechniken und Erstellung wissenschaftlicher Berichte.",
+      "content": [
+        "Genetische Variabilität von Populationen und Arten",
+        "Rekonstruktion von Verwandtschaftsbeziehungen mit molekularen Merkmalen auf unterschiedlichen phylogenetischen Ebenen",
+        "Grundlagen guten mikrobiologischen Arbeitens",
+        "Arbeiten in gentechnischen Anlagen",
+        "Fortgeschrittene molekularbiologische Methoden",
+        "Einsatz von Datenbanken",
+        "Populationsbiologische und phylogenetische Auswertung molekularer Daten"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-0637",
+      "title_full": "Morphologische Vielfalt und Verwandtschaftsforschung",
+      "title_en": "Morphological Diversity and Phylogenetics",
+      "short_title": "Morphologie & Phylogenetik",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Pflanzen" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Morphologische Vielfalt und Verwandtschaftsforschung", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 60 },
+            { "Typ": "Praktikum", "Titel": "Morphologische Vielfalt und Verwandtschaftsforschung", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 90 },
+            { "Typ": "Seminar", "Titel": "Morphologische Vielfalt und Verwandtschaftsforschung", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 45 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Seminarvortrag (20 Min.), 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Kenntnis verschiedener Datentypen von Merkmalen und deren Aussagekraft für die Systematik; Kenntnis von Zusammenhängen zwischen Reproduktionsbiologie bzw. biotischen Interaktionen und Morphologie; Verständnis verwandtschaftlicher Zusammenhänge, Mechanismen und Prozesse der Artbildung; Kenntnis der Rolle von wissenschaftlichen Sammlungen und Datenbanken für die Systematik und Verwandtschaftsforschung; Beherrschen von Methoden zur Untersuchung, Beschreibung und Analyse morphologischer und genetischer Vielfalt und neuer Arten; Befähigung zur fortgeschrittenen Präsentation wissenschaftlicher Ergebnisse.",
+      "content": [
+        "Methoden der Verwandtschaftsforschung, Taxonomie und Nomenklatur bei Pflanzen",
+        "Morphologische und genetische Vielfalt und Variabilität am Beispiel ausgewählter Pflanzengruppen (inkl. Algen)",
+        "Arbeiten mit dem Mikroskop",
+        "Durchflusszytometrie zur Genomgrößenbestimmung",
+        "Wissenschaftliches Zeichnen",
+        "Einsatz von wissenschaftlichen Sammlungen und Datenbanken",
+        "Auswertung morphologischer und genetischer Daten mittels verschiedener Software"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-113",
+      "title_full": "Angewandte Botanik",
+      "title_en": "Applied Botany",
+      "short_title": "Angewandte Botanik",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Allgemeine und angewandte Botanik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Angewandte Botanik", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 80 },
+            { "Typ": "Praktikum", "Titel": "Angewandte Botanik", "SWS": 5, "Präsenzzeit (h)": 75, "Selbststudium (h)": 115 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Allgemeine Botanik\" (11-BIO-0205)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Protokolle zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Kenntnissen zu Grundlagen der Angewandten Botanik, insbesondere zu Pflanzen-Mikroorganismen Interaktionen und Pflanzenernährung, Pflanzenkrankheiten, Pflanzenbiotechnologie.",
+      "content": [
+        "Grundlagen der Pflanzenernährung",
+        "Wichtige Wurzelsymbiosen",
+        "Pathogene Interaktionen",
+        "Stressphysiologie",
+        "Wichtige Entwicklungen in der Pflanzenbiotechnologie"
+      ],
+      "references": [
+        "Strasburger: Lehrbuch der Botanik (Fischer)",
+        "Campbell, Reece: Biologie (Spektrum)"
+      ]
+    },
+    {
+      "code": "11-BIO-114",
+      "title_full": "Humanbiologie",
+      "title_en": "Human Biology",
+      "short_title": "Humanbiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Pflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Arbeitsgruppe Humanbiologie und Primatenkognition" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Humanbiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 60 },
+            { "Typ": "Seminar", "Titel": "Humanbiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Lehramt Biologie",
+            "B.Sc. Biologie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Referat oder 1 Beobachtungsprotokoll"
+          ]
+        }
+      ],
+      "objectives": "Fundierte Kenntnisse zur Anatomie, Physiologie und Verhalten des Menschen und den Menschen als Teil der natürlichen Umwelt und gesellschaftlicher Systeme darzustellen. Fokus auf Vermittlung von Fachwissen, Erkenntnisgewinn durch Beobachten, Vergleichen und Experimentieren und die Bewertung biologischer Sachverhalte in verschiedenen Kontexten. Besonderer Wert auf die kulturelle Variabilität menschlichen Verhaltens und die Diskussion der Frage nach der Einzigartigkeit menschlicher Fähigkeiten.",
+      "content": [
+        "Verdauungssystem",
+        "Stütz- und Bewegungssystem",
+        "Sinnesorgane und Nervensystem (Auswirkungen von Stress, Drogenmissbrauch)",
+        "Hormonsystem und Verhaltenskontrolle",
+        "Biologie des Verhaltens",
+        "Sexualität",
+        "Biologische Probleme der Globalisierung",
+        "Evolution und Stammesgeschichte des Menschen"
+      ],
+      "references": [
+        "Clauss, W. & Clauss, C. (2017). Humanbiologie kompakt. Springer Spektrum",
+        "Baur, A. (2015). Humanbiologie für Lehramtsstudierende: Ein Arbeits- und Studienbuch. Springer Spektrum"
+      ]
+    },
+    {
+      "code": "11-BIO-115",
+      "title_full": "Molekulare Pflanzenphysiologie",
+      "title_en": "Molecular Plant Physiology",
+      "short_title": "Molekulare Pflanzenphysiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Pflanzenphysiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Molekulare Pflanzenphysiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Praktikum", "Titel": "Molekulare Pflanzenphysiologie", "SWS": 5, "Präsenzzeit (h)": 75, "Selbststudium (h)": 90 },
+            { "Typ": "Seminar", "Titel": "Molekulare Pflanzenphysiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 45 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Pflanzenphysiologie\" (11-BIO-109)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 3",
+            "Vortrag 20 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Einblicke in die Forschungsthemen und Methoden der Arbeitsgruppe Pflanzenphysiologie. Erwerb von Fähigkeiten zur Planung, Durchführung und Auswertung physiologischer, biochemischer und biophysikalischer Experimente. Präsentation von wissenschaftlichen Fragestellungen und Ergebnissen. Kritische Nutzung der Fachliteratur.",
+      "content": [
+        "Überblick über ein- und vielzellige Algen, deren ökologische und biotechnologische Bedeutung und wichtige Modellorganismen",
+        "Theorie und Messmethoden der Umwandlung von Licht in Biomasse",
+        "Methoden zur physiologischen und genetischen Charakterisierung von Algen und Pflanzen: PAM-Fluoreszenz, Gaswechselmessungen, HPLC, Gaschromatographie, Massenspektrometrie, Fluoreszenz- und IR-Spektroskopie, Thermolumineszenz",
+        "Gelelektrophorese, Genomsequenzierung und Sequenziermethodik",
+        "Aktuelle molekularbiologische Methoden"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-116",
+      "title_full": "Neuroethologie",
+      "title_en": "Neuroethology",
+      "short_title": "Neuroethologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Tier- und Verhaltensphysiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Neuroethologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Neuroethologie", "SWS": 5, "Präsenzzeit (h)": 75, "Selbststudium (h)": 100 },
+            { "Typ": "Seminar", "Titel": "Neuroethologie", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 30 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Tierphysiologie\" (11-BIO-107)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Seminarvortrag (20 Min.); 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und Verständnis der Neuroethologie. Beherrschen der theoretischen und praktischen Durchführung ethologischer und neurophysiologischer Experimente mit Methoden der Fluoreszenzmikroskopie, Optogenetik und Verhaltensstudien an Drosophila melanogaster. Erlernen von Datenanalysen und graphischer Dokumentationen mittels Softwarepaketen, Präsentation wissenschaftlicher Fragestellungen und Erstellen wissenschaftlicher Berichte.",
+      "content": [
+        "Neuroethologische Grundlagen",
+        "Moderne neurophysiologische Methoden",
+        "Sensorische Verarbeitung",
+        "Neuronale Modulation/Plastizität",
+        "Effektorsysteme"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-117",
+      "title_full": "Ökologie für Fortgeschrittene",
+      "title_en": "Advanced Ecology",
+      "short_title": "Ökologie II",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Professur für Spezielle Botanik und Funktionelle Biodiversität & Experimentelle Interaktionsökologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Ökologie II", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Praktikum", "Titel": "Ökologie II", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 120 },
+            { "Typ": "Seminar", "Titel": "Ökologie II", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 45 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Ökologie\" (11-BIO-104)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Referat (15 Min.) im Seminar, Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erwerb von Fachwissen zu fortgeschrittenen und aktuellen Themen der Ökologie von der Theorie zur Anwendung in Landnutzung und Naturschutz; Nachweis der Lernkompetenz von Strategien, methodisch angemessen mit der großen Variabilität in ökologischen Datensätzen umzugehen; Vermittlung von Fertigkeiten zum kritischen Umgang mit Literatur und Internetressourcen; Entwicklung von Methodenkompetenz im Bereich aktueller Methoden der Feld- und Experimentalökologie.",
+      "content": [
+        "Vertiefung ausgewählter Themen aktueller Forschung aus der Ökologie",
+        "Schwerpunkt auf Biodiversitätsforschung, Global Change inkl. Klimawandel, und angewandter Ökologie",
+        "Autökologie, Populationsökologie, Synökologie, Interaktionsökologie und Ökosystemökologie",
+        "Seminar: Vortrag einer aktuellen Veröffentlichung (15-20 Min.)",
+        "Praktikum: Methodenkompetenz in experimenteller Ökologie und Biodiversitätsforschung im Freiland und Labor"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-119",
+      "title_full": "Einführung in die Verhaltensökologie",
+      "title_en": "Introduction to Behavioural Ecology",
+      "short_title": "Verhaltensökologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Verhaltensökologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Einführung in die Verhaltensökologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Seminar", "Titel": "Statistik mit R", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 30 },
+            { "Typ": "Seminar", "Titel": "Literaturseminar", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 45 },
+            { "Typ": "Praktikum", "Titel": "Verhaltensökologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 60 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erlangen eines sehr guten theoretischen Überblicks über die Verhaltensökologie, Erlernen von hypothesengerichtetem Arbeiten, Befähigung zum wissenschaftlichen Diskurs, Erlernen ausgewählter Methoden der Verhaltensökologie, Erlernen statistischer Methoden in R.",
+      "content": [
+        "Natürliche Selektion und Evolution",
+        "Sozialsysteme und Migrationsverhalten",
+        "Evolution des Sozialverhaltens",
+        "Sexuelle Selektion",
+        "Ökologie",
+        "Räuber-Beute Systeme",
+        "Verhaltensökonomie",
+        "Kommunikation",
+        "Kognition",
+        "Klimawandel",
+        "Naturschutz",
+        "Methoden der Verhaltensökologie",
+        "Literaturseminar: Vortrag auf Englisch (15-20 Min.)",
+        "Statistikseminar: Grundlegende Konzepte in R",
+        "Praktikum: eigenes Forschungsthema mit Posterpräsentation"
+      ],
+      "references": [
+        "Kappeler: Verhaltensbiologie. Springer",
+        "Davies, Krebs and West: An Introduction to Behavioral Ecology. Blackwell"
+      ]
+    },
+    {
+      "code": "11-BIO-125",
+      "title_full": "Doing Ecological Research (DER) - from the Idea to a Product",
+      "title_en": "Doing Ecological Research (DER) - from the Idea to a Product",
+      "short_title": "Doing Ecological Research",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Experimentelle Interaktionsökologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Ökologische Forschung", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 45 },
+            { "Typ": "Blockpraktikum", "Titel": "Ökologische Forschung", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 90 },
+            { "Typ": "Seminar", "Titel": "Ökologische Forschung", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 45 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Abschluss des Moduls Ökologie (Bachelor) (11-BIO-104)" },
+        { "label": "Unterrichtssprache", "value": "Englisch" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Wissenschaftlicher Aufsatz, mit Wichtung: 1",
+            "Seminarvortrag 20 Min., mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Vermittlung der Grundkenntnisse in der Ökologie, die nötig sind, um von einer Forschungsidee oder -hypothese zum finalen Produkt (Publikation, Präsentation, Poster) zu gelangen; Sensibilisierung für verschiedene experimentelle Ansätze; Erlernen systematischer Suche und Interpretation wissenschaftlicher Literatur; Praktische Methoden der Feld- und Experimentalökologie; Datenmanagement und -analyse; Gute wissenschaftliche Praxis; Wissenschaftskommunikation.",
+      "content": [
+        "Definition einer Forschungsfrage und -methode",
+        "Versuchsplanung in der Ökologie",
+        "Management von Forschungsdaten",
+        "Statistische Analyse von Versuchsdaten",
+        "Projektmanagement und Risikoanalyse",
+        "Einsatz von generativer KI und gute wissenschaftliche Praxis",
+        "Einführung in die systematische Literatursuche",
+        "Richtlinien zur Autor:innenschaft",
+        "Entwicklung und Gestaltung wissenschaftlicher Publikationen",
+        "Wissenschaftliches Schreiben",
+        "Verfassen von Anschreiben und Einreichen von Publikationen",
+        "Wissenschaftskommunikation: soziale Medien und Pressemitteilungen"
+      ],
+      "references": []
+    },
+    {
+      "code": "30-BIO-0514",
+      "title_full": "Fachenglisch für Biologen B2",
+      "title_en": "English for Biology B2",
+      "short_title": "Fachenglisch B2",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "5. Semester" },
+        { "label": "Modulturnus", "value": "jedes Wintersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Sprachenzentrum" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Sprachkurs", "Titel": "Fachenglisch für Biologen B2", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 120 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Einstufungstest oder Nachweis von Englischkenntnissen auf dem Niveau B1 des Gemeinsamen Europäischen Referenzrahmens" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Lesekompetenz auf der Stufe B2 des Europäischen Referenzrahmens: Verständnis anspruchsvoller, längerer fachsprachlicher authentischer Texte; Erfassen expliziter und impliziter Informationen; Erfassen des logischen Aufbaus eines Textes; Vertrautheit mit Fachterminologie; Fähigkeit zur selbstständigen Erarbeitung der Terminologie eines Wissensgebietes.",
+      "content": [
+        "Strategien der Fachtextrezeption",
+        "Allgemeinwissenschaftlicher und fachspezifischer Wortschatz",
+        "Einführung in Terminologie und Wortbildung",
+        "Erarbeitung von Textstrukturen anhand unterschiedlicher Fachtextsorten",
+        "Effektive Arbeit mit Wörterbüchern, Nachschlagewerken und Internetressourcen",
+        "Für das Lesen von Fachtexten wichtige grammatische Strukturen",
+        "Arbeit mit Audio- und Video-Hörmaterialien"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-0623",
+      "title_full": "Neurobiologie: Struktur und Funktion des Wirbeltiergehirns",
+      "title_en": "Neurobiology: Structure and Function of the Vertebrate Brain",
+      "short_title": "Neurobiologie Wirbeltiergehirn",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Allgemeine Zoologie und Neurobiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Neurobiologie: Struktur und Funktion des Wirbeltiergehirns", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 90 },
+            { "Typ": "Praktikum", "Titel": "Neurobiologie: Struktur und Funktion des Wirbeltiergehirns", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 120 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Allgemeine Zoologie\" (11-BIO-0101)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: Seminarvortrag (20 Min.) und 2 Praktikumsprotokolle"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und Verständnis von Bau und Funktionen des Wirbeltiergehirns. Beherrschen der theoretischen und praktischen Durchführung neurobiologischer Experimente mit Methoden der Anatomie, Histologie, Histochemie und Tracertechnik. Erlernen von Präsentationen wissenschaftlicher Fragestellungen sowie Abfassen wissenschaftlicher Berichte.",
+      "content": [
+        "Struktur und Funktion des Wirbeltiergehirns von der Nervenzelle zum funktionalen System",
+        "Vergleichende Morphologie ausgewählter Wirbeltiergehirne",
+        "Charakterisierung funktioneller Hirnsysteme der Sensorik und Motorik",
+        "Projektionen zwischen ausgewählten Hirnregionen"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-0630",
+      "title_full": "Umweltmikrobiologie",
+      "title_en": "Environmental Microbiology",
+      "short_title": "Umweltmikrobiologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "UFZ / Umweltmikrobiologie" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Umweltmikrobiologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 50 },
+            { "Typ": "Seminar", "Titel": "Umweltmikrobiologie", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Umweltmikrobiologie", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 50 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Teilnahme am Modul \"Mikrobiologie\" (11-BIO-108)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Seminarvortrag (20 Min.); 2 Protokolle zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Erarbeitung von Kenntnissen und dem Verständnis der Umweltmikrobiologie. Erarbeitung von Kenntnissen der umweltmikrobiologischen Arbeitsmethodik. Erlernen der selbstständigen Erarbeitung und Präsentation aktueller Forschungsliteratur aus dem Gebiet der Umweltmikrobiologie.",
+      "content": [
+        "Mikrobieller Stoffwechsel, Diversität von Stoffwechseltypen",
+        "C, N-Kreislauf, Abbaumechanismen organischer Natur- und Fremdstoffe",
+        "Stoffumsatz in komplexen Umweltsystemen",
+        "Molekulare Diagnostik von Umweltsystemen",
+        "Untersuchung von biogeochemischen Reaktionen und Stoffflüssen",
+        "Physiologische und physikochemische Charakterisierung von Mikroorganismen, Konsortien und Biofilmen"
+      ],
+      "references": [
+        "Madigan, Martinko, Parker, Biologie der Mikroorganismen"
+      ]
+    },
+    {
+      "code": "11-BIO-0803",
+      "title_full": "Biodiversität und Evolution der Arthropoden",
+      "title_en": "Biodiversity and Evolution of Arthropodes",
+      "short_title": "Biodiversität Arthropoden",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Tiere" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Biodiversität und Evolution der Arthropoden", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 60 },
+            { "Typ": "Seminar", "Titel": "Biodiversität und Evolution der Arthropoden", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 35 },
+            { "Typ": "Praktikum", "Titel": "Biodiversität und Evolution der Arthropoden", "SWS": 4, "Präsenzzeit (h)": 60, "Selbststudium (h)": 100 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Wahlpflichtmodul im B.Sc. Biologie",
+            "Wahlpflichtmodul im M.Sc. Biologie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Seminarvortrag (20 Min.)"
+          ]
+        }
+      ],
+      "objectives": "Verständnis evolutionärer Prinzipien und Zusammenhänge der Arthropoden. Fundierte Beherrschung der wissenschaftlichen Bestimmung und Einordnung in die Klassifikation der Arthropoden. Befähigung zur Verknüpfung von Tierarten mit einem ökologischen Kontext. Beherrschung fortgeschrittener Präsentationstechniken und Erstellung wissenschaftlicher Berichte.",
+      "content": [
+        "Arbeitsweisen in der zoologischen Systematik",
+        "Überblick über die Phylogenie und Organisationsformen der Arthropoden",
+        "Fortgeschrittene Determination von Arthropoden",
+        "Ökologie sowie ökologische Bedeutung ausgewählter Taxa",
+        "Ökologische Untersuchungsmethoden und Ansätze im Gelände"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-121",
+      "title_full": "Evolution, Ökologie und Biodiversität aquatischer und terrestrischer Organismen - Prozesse zwischen Wasser und Land",
+      "title_en": "Evolution, Ecology and Diversity of Aquatic and Terrestrial Organisms - Processes at the Transition from Land to Water",
+      "short_title": "Aquatische & Terrestrische Organismen",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Molekulare Evolution und Systematik der Tiere" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Evolution, Ökologie und Biodiversität aquatischer und terrestrischer Organismen", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 50 },
+            { "Typ": "Seminar", "Titel": "Evolution, Ökologie und Biodiversität aquatischer und terrestrischer Organismen", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Evolution, Ökologie und Biodiversität aquatischer und terrestrischer Organismen", "SWS": 6, "Präsenzzeit (h)": 90, "Selbststudium (h)": 50 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Seminarvortrag (20 Min.), 1 Protokoll zum Praktikum"
+          ]
+        }
+      ],
+      "objectives": "Überblick über ökologische Zusammenhänge in aquatischen und terrestrischen Lebensräumen; Anpassungen von Arten in Übergangslebensräumen; Verständnis evolutionärer Prinzipien der Artenvielfalt; Erlernen von Freilandmethoden zur Bestimmung von Biodiversität; Beherrschung wissenschaftlicher Bestimmung ausgewählter taxonomischer Organismengruppen; wissenschaftliche Konzepte zur Biodiversität; Erkennen der Anpassungen von Tieren und Pflanzen in einem ökologischen Kontext.",
+      "content": [
+        "Biologie und Taxonomie der wichtigsten Gruppen aquatischer und terrestrischer Organismen",
+        "Überblick der Biodiversität in aquatischen und terrestrischen Lebensräumen",
+        "Experimente und Freilandbeobachtungen zur Ökologie und Ökophysiologie",
+        "Evolutionäre Trends und ökologische Anpassungen der Organismen zwischen Wasser und Land",
+        "Ökologische Bedeutung ausgewählter taxonomischer Großgruppen",
+        "Methoden des ökologischen Arbeitens im Freiland",
+        "Geländepraktikum (10 Tage) in beispielhaften Regionen Europas"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-122",
+      "title_full": "Bioethik",
+      "title_en": "Ethics in Life Science",
+      "short_title": "Bioethik",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "5 LP = 150 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Biologiedidaktik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Bioethik", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 30 },
+            { "Typ": "Seminar", "Titel": "Bioethik", "SWS": 2, "Präsenzzeit (h)": 30, "Selbststudium (h)": 75 }
+          ]
+        },
+        {
+          "label": "Verwendbarkeit",
+          "value": [
+            "Wahlpflichtmodul im B.Sc. Biochemie",
+            "Wahlpflichtmodul im B.Sc. Biologie",
+            "Staatsexamen Lehramt Biologie"
+          ]
+        },
+        { "label": "Teilnahmevoraussetzungen", "value": "keine" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Hausarbeit (4 Wochen), mit Wichtung: 1"
+          ]
+        }
+      ],
+      "objectives": "Erlernen der Grundlagentheorien ethischer Entscheidungsfindung, Anwendung ethischer Prinzipien auf bioethische Konfliktfälle, Entwickeln von Argumentationsfähigkeit sowie Fähigkeit zum Perspektivwechsel und zur Folgenreflexion im Umgang mit bioethischen Handlungsfeldern, Erlernen der Literaturrecherche zu bioethischen Handlungsfeldern.",
+      "content": [
+        "Grundlagen der Ethik: Wert, Norm, Moral, Konsequenzialismus, Deontologie",
+        "Praktischer Syllogismus, Konstruktion von Argumenten, logische Fehlschlüsse",
+        "Ethische Konfliktfelder in der Biotechnologie",
+        "Ethische Konfliktfelder in der Neurowissenschaft",
+        "Ethische Konfliktfelder in der Zell- und Entwicklungsbiologie",
+        "Sozialethik"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-123",
+      "title_full": "Genetik II",
+      "title_en": "Genetics II",
+      "short_title": "Genetik II",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Institut für Biologie, Professur für Genetik" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Genetik II", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 50 },
+            { "Typ": "Praktikum", "Titel": "Genetik II", "SWS": 5, "Präsenzzeit (h)": 75, "Selbststudium (h)": 85 },
+            { "Typ": "Seminar", "Titel": "Genetik II", "SWS": 1, "Präsenzzeit (h)": 15, "Selbststudium (h)": 30 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Theoretische und praktische Kenntnisse der Grundlagen der Genetik" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Seminarvortrag (30 Min.) sowie 1 Gruppenprotokoll über die im Praktikum durchgeführten Versuche"
+          ]
+        }
+      ],
+      "objectives": "Vertiefte Kenntnisse der Genetik, genetischer Modellorganismen und deren Anwendungsgebiete, insbesondere von Mechanismen der Regulation genetischer Aktivität und der genetischen Kontrolle biologischer Prozesse; Verständnis der Anwendung von Methoden der Transgenität zur Analyse biologischer Prozesse; Befähigung zum experimentellen Design genetischer Experimente und der Analyse genetischer Daten; Fähigkeit zur Abfassung wissenschaftlicher Berichte und zur Präsentation wissenschaftlicher Fragestellungen und Ergebnisse.",
+      "content": [
+        "Mechanismen und Komponenten genetischer Regulation pro- und eukaryotischer Zellaktivitäten",
+        "Zyklusregulation beim Phagen Lambda",
+        "Eukaryotische Transkriptionskontrolle",
+        "Embryonalentwicklung und neuronale Entwicklungssysteme von Drosophila melanogaster",
+        "Regulation des Zellzyklus",
+        "Bedeutung von Tumorsuppressor- und Onkogenen",
+        "Vorstellung verschiedener genetischer Modellorganismen",
+        "Praktische Anwendung genetischer Methodik inkl. CRISPR/Cas9, UAS/GAL4 und weiteren transgenen Techniken"
+      ],
+      "references": []
+    },
+    {
+      "code": "11-BIO-124",
+      "title_full": "Vegetationsökologie und Pflanzengeographie",
+      "title_en": "Ecology of Vegetation and Plant Geography",
+      "short_title": "Vegetationsökologie",
+      "table_fields": [
+        { "label": "Modulform", "value": "Wahlpflicht" },
+        { "label": "Empfohlen für", "value": "6. Semester" },
+        { "label": "Modulturnus", "value": "jedes Sommersemester" },
+        { "label": "Dauer", "value": "1 Semester" },
+        { "label": "Arbeitsaufwand", "value": "10 LP = 300 Arbeitsstunden" },
+        { "label": "Verantwortlich", "value": "Professur für Spezielle Botanik und Funktionelle Biodiversität" },
+        {
+          "label": "Lehrformen",
+          "value": [
+            { "Typ": "Vorlesung", "Titel": "Vegetationsökologie und Pflanzengeographie", "SWS": 3, "Präsenzzeit (h)": 45, "Selbststudium (h)": 45 },
+            { "Typ": "Praktikum", "Titel": "Vegetationsökologie und Pflanzengeographie", "SWS": 6, "Präsenzzeit (h)": 90, "Selbststudium (h)": 120 }
+          ]
+        },
+        { "label": "Verwendbarkeit", "value": ["Wahlpflichtmodul im B.Sc. Biologie"] },
+        { "label": "Teilnahmevoraussetzungen", "value": "Abschluss der Module \"Allgemeine Botanik\" (11-BIO-0205), \"Biodiversität und Evolution der Pflanzen\" (11-BIO-102) sowie \"Ökologie\" (11-BIO-104)" },
+        {
+          "label": "Prüfungsleistungen",
+          "value": [
+            "Modulprüfung: Klausur 90 Min., mit Wichtung: 1",
+            "Prüfungsvorleistung: 1 Protokoll zum Geländepraktikum"
+          ]
+        }
+      ],
+      "objectives": "Vermittlung eines globalen Überblicks über die Bestimmungsfaktoren pflanzlichen Lebens und die daraus resultierenden Vegetationstypen und Ökosysteme; Erwerben von Kenntnissen charakteristischer Pflanzenarten und Lebensformen; Erkennen der historischen Dimension der Vegetationsdecke auf verschiedenen Zeitskalen; Verständnis von Vegetationsprozessen und Stoffkreisläufen auf globaler Skala; Beherrschen von Feldmethoden und Analyseverfahren der beschreibenden und quantitativen Vegetationskunde.",
+      "content": [
+        "Physiogeographische Grundlagen (Klima, Topographie, Boden) der globalen Vegetationsökologie",
+        "Vegetationstypen und Ökosysteme der Erde (und mit höherer Auflösung Mitteleuropas) und deren charakteristische Vertreter",
+        "Demonstrationen im Botanischen Garten und im Geländepraktikum",
+        "Historische Biogeographie und Arealkunde",
+        "Sukzession und Störungsökologie",
+        "Globale Stoffkreisläufe",
+        "Einfluss von Landnutzung und Global Change",
+        "Feldmethoden und Analyseverfahren der Vegetationsökologie"
+      ],
+      "references": []
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Ångström — Grupo Seidel · Plan Futuro</title>
+    <style>
+        :root { --accent: #0d7377; --accent-light: #1abc9c; --accent-bg: rgba(13,115,119,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #fafbfc;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        .nav {
+            background: white;
+            border-bottom: 1px solid #e9ecef;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+        .nav a:hover { text-decoration: underline; }
+        .copy-btn {
+            margin-left: auto;
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .copy-btn:hover { opacity: 0.9; }
+        .hero {
+            background: linear-gradient(135deg, #0d7377 0%, #1abc9c 60%, #7fdbda 100%);
+            color: white;
+            padding: 48px 24px 56px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 2.2em; font-weight: 700; letter-spacing: 0.5px; }
+        .hero p { font-size: 1.1em; opacity: 0.95; margin-top: 8px; font-weight: 300; }
+        .wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 24px 48px;
+        }
+        section {
+            margin-top: 40px;
+            padding-top: 28px;
+            border-top: 1px solid #e9ecef;
+        }
+        section:first-of-type { margin-top: 32px; padding-top: 0; border-top: 0; }
+        h2 {
+            font-size: 1.35em;
+            color: var(--accent);
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+        .meta {
+            display: grid;
+            gap: 6px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .meta strong { color: #333; }
+        p { margin-bottom: 12px; }
+        ul { margin: 12px 0 12px 20px; }
+        li { margin-bottom: 6px; }
+        .semester {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #e9ecef;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+        }
+        .semester-head {
+            background: var(--accent-bg);
+            padding: 12px 18px;
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 1em;
+        }
+        .semester-body { padding: 14px 18px 18px; }
+        .mod {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.92em;
+        }
+        .mod:last-child { border-bottom: 0; }
+        .mod-name { font-weight: 600; color: #2c3e50; }
+        .mod-meta { font-size: 0.85em; color: #666; margin-top: 2px; }
+        .mod-desc { font-size: 0.88em; color: #555; margin-top: 6px; line-height: 1.5; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75em; font-weight: 600; margin-left: 6px; }
+        .badge.obligatorio { background: #e8f5e9; color: #2e7d32; }
+        .badge.wp { background: #e3f2fd; color: #1565c0; }
+        .badge.tesis { background: #fff3e0; color: #e65100; }
+        .badge.nicht { background: #f3e5f5; color: #6a1b9a; }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.7em; }
+            .wrap { padding: 0 16px 32px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="../index.html">← Plan Futuro</a>
+        <a href="../UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Seidel">Planificador BSc</a>
+        <a href="../UniLeipzig/physics-ipsp-master/planificador.html?plan=Seidel">Planificador MSc</a>
+        <button type="button" id="copy-plan-btn" class="copy-btn" onclick="copyPlanToClipboard()">Copiar plan</button>
+    </nav>
+
+    <header class="hero">
+        <h1>Plan Ångström</h1>
+        <p>Grupo Seidel · Molecular Biophysics · PDI Leipzig</p>
+    </header>
+
+    <div class="wrap">
+        <section>
+            <h2>Instituto y grupo</h2>
+            <div class="meta">
+                <p><strong>Instituto:</strong> Peter Debye Institut für Physik der weichen Materie · Linnéstraße 5, 04103 Leipzig</p>
+                <p><strong>Abteilung:</strong> Molecular Biophysics</p>
+                <p><strong>Head:</strong> Prof. Dr. Ralf Seidel</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Enfoque del grupo</h2>
+            <p>El grupo estudia las máquinas moleculares que mantienen y copian nuestro ADN. Específicamente: cómo las proteínas que reparan el ADN roto encuentran el daño y lo arreglan, cómo funciona CRISPR-Cas9 a nivel de molécula individual cuando busca su objetivo en el ADN, y cómo ciertos motores moleculares se desplazan largas distancias a lo largo del ADN para hacer su trabajo. Para estudiar todo esto desarrollan herramientas físicas de altísima precisión: pinzas magnéticas (donde un imán estira y tuerce una molécula de ADN individual), microscopía de fluorescencia de molécula única (donde se ve una sola proteína moverse en tiempo real), y rastreo computacional con resolución de ángstroms — es decir, ven movimientos de una diezmillonésima parte de un milímetro.</p>
+        </section>
+
+        <section>
+            <h2>Qué harías concretamente</h2>
+            <p>La mayor parte del tiempo construirías celdas de flujo microscópicas: pequeñas cámaras donde moléculas individuales de ADN quedan ancladas entre una superficie de vidrio y una pequeña esfera magnética. Controlarías imanes para estirar el ADN y hacerlo girar hasta superenrollarlo (como una goma de borrar torcida). Luego introducirías la proteína que querés estudiar — por ejemplo, un complejo CRISPR — y observarías en tiempo real cómo el ADN cambia de longitud mientras la proteína trabaja, a una resolución tan fina que podés detectar cambios de una sola base de ADN. Esto lo harías con cámaras de alta velocidad y software que corre en GPUs. En la computadora, analizarías terabytes de datos de video, construirías modelos matemáticos de cómo la proteína se mueve (modelos de caminata aleatoria en paisajes de energía), y harías simulaciones para reproducir lo que observaste en el experimento.</p>
+        </section>
+
+        <section>
+            <h2>Futuro</h2>
+            <ul>
+                <li>Doctorado en el grupo Seidel en Leipzig, o en grupos líderes en Europa y EEUU especializados en biofísica de molécula única (por ejemplo grupos en TU Delft, EMBL Heidelberg, o en Berkeley)</li>
+                <li>PostDoc en biofísica experimental o biología estructural computacional</li>
+                <li>Investigador en empresas de biotecnología que desarrollan diagnósticos basados en detección de molécula única, como Oxford Nanopore o Pacific Biosciences — empresas que básicamente leen el ADN molécula por molécula</li>
+                <li>Carrera académica como profesor de biofísica experimental</li>
+                <li>Científico de datos en la industria farmacéutica, analizando datos biofísicos de alta dimensionalidad</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>B.Sc. IPSP Honours — 240 LP — 8 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 1 (WS, 25 LP) — Fundamentos</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP1 — Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Primera asignatura experimental de física: movimiento, leyes de Newton, conservación de energía y momento, oscilaciones y ondas. Las pinzas magnéticas del grupo trabajan con mecánica de fuerzas y movimiento a escala nanométrica.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP1 — Classical Mechanics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Formalismo de Lagrange, órbitas de Kepler, cuerpo rígido. Entrena a describir sistemas físicos con ecuaciones precisas — base para modelos de movimiento de proteínas sobre ADN.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 1</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Álgebra lineal y cálculo de una variable. Infraestructura matemática de todo lo que sigue.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 2 (SS, 30 LP) — Thermo & ED</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP2 — Thermo & Electrodynamics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Termodinámica y electromagnetismo básico. La termodinámica es clave: el grupo modela procesos en energía libre y temperatura; las fluctuaciones térmicas son el ruido de fondo de los experimentos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP2 — Electrodynamics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Ecuaciones de Maxwell. Las pinzas ópticas del grupo funcionan con campos electromagnéticos concentrados (láser enfocado).</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 2</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo multivariable y EDOs. Necesario para modelos dinámicos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Computer-based Modelling</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Python para física: visualización, ajuste, simulación numérica. El grupo genera y analiza terabytes de datos con Python y MATLAB.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 3 (WS, 30 LP) — Ondas EM & Cuántica</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP3 — EM Waves & Quantum</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Ondas electromagnéticas, óptica, introducción experimental a QM. TIRF microscopy usa reflexión total interna — fenómeno óptico de este módulo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP3 — Classical Mechanics 2 & Electrodynamics 2</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Lagrangiano avanzado, Noether, radiación electromagnética.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 3</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo vectorial, Gauß y Stokes, EDPs. Para campos y sistemas continuos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 1</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Diez experimentos; rigor experimental, análisis de errores, documentación.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 4 (SS, 30 LP) — Atómica & QM</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP4 — Atomic & Molecular Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Átomo de hidrógeno, estadística cuántica, espectroscopía. La fluorescencia para etiquetar proteínas es espectroscopía.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP4 — Quantum Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Espacio de Hilbert, operadores, momento angular, spin. Base para modelos proteína-ADN.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 2</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Experimentos de electricidad, óptica y física atómica.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Order of Magnitude Physics</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Estimaciones de Fermi y análisis dimensional. Crítico para saber si una señal es detectable antes del experimento.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Numerical Methods in Physics</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Integración numérica, álgebra lineal numérica. Base de los algoritmos que usa el grupo.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 5 (WS, 40 LP) — Materia blanda, Estadística & Deep Learning ★</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP5 — Soft Matter</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Polímeros, coloides, cristales líquidos, membranas. El ADN es un polímero semiflexible; el modelo Worm-Like Chain (WLC) se introduce aquí.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP5 — Statistical Physics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Mecánica estadística de equilibrio: Boltzmann, función de partición, fluctuaciones. El grupo describe procesos con paisajes de energía libre — este es el módulo central.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Grundlagen der Biochemie (11-BCH-0312)</span> <span class="badge nicht">10 LP · Nichtphysikalisch libre</span>
+                        <div class="mod-desc">Bioquímica completa: proteínas, ADN/ARN, metabolismo, señalización. Sin esto no se entienden helicasas, RPA o CRISPR en los papers.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Photonics I (12-PHY-BW3MO1)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Guías de onda, fibras ópticas. Pinzas ópticas y TIRF requieren entender la física de la luz.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Statistical Mechanics of Deep Learning (12-PHY-MWPSTP2)</span> <span class="badge wp">10 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Por qué el ML/deep learning funciona desde la física estadística. El grupo usa tracking con GPU y ML; entender la base física permite mejorar algoritmos.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 6 (SS, 30 LP) — Sólido & Lab Avanzado</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP6 — Solid State Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Cristales, fonones, bandas, semiconductores. Los detectores y cámaras del grupo son semiconductores.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Advanced Departmental Lab</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Seis experimentos avanzados (NMR, Raman/FTIR, AFM, rayos X, espectroscopía láser). Primer contacto con equipamiento de investigación real.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Soft Matter & Biological Physics (12-PHY-MWPASM)</span> <span class="badge wp">10 LP · EP Avanzada</span>
+                        <div class="mod-desc">Redes de polímeros, membranas, viscoelasticidad, sistemas vivos. La EP Avanzada más relevante para el PDI.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Polymer Physics (12-PHY-BMWMO2)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Física de polímeros: WLC y modelos que el grupo usa para el ADN bajo fuerza.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 7 (WS, 25 LP) — Especialización</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">External Project — grupo Seidel (12-PHY-BIEPP)</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Pasantía de cuatro semanas en el grupo. Entrada estratégica: conocer el laboratorio y demostrar capacidad antes de la tesis.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Single-Molecule Spectroscopy (12-PHY-MWPEMSP)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Pinzas ópticas y magnéticas, AFM, FRET, fluorescencia, microscopía de superresolución. Técnicas centrales del grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Stochastic Processes in Physics, Biology and Earth Sciences (12-PHY-MWPTKS1)</span> <span class="badge wp">10 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Caminatas aleatorias, difusión, Fokker-Planck, cadenas de Markov, procesos de Poisson. El grupo modela búsqueda CRISPR y deslizamiento de proteínas como difusión 1D — módulo clave.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Spec. Topics of Soft Matter Physics (12-PHY-MWPSWM)</span> <span class="badge wp">5 LP · Hauptseminar</span>
+                        <div class="mod-desc">Seminario de investigación actual; formato tipo seminario de doctorado.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 8 (SS, 30 LP) — Tesis BSc</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Bachelor Thesis + Kolloquium</span> <span class="badge tesis">15 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas de primer proyecto de investigación, idealmente en el grupo Seidel. Defensa en coloquio de 45 minutos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Advanced Statistical Physics (12-PHY-MWPT2)</span> <span class="badge wp">10 LP · TP Avanzada</span>
+                        <div class="mod-desc">Fenómenos críticos, grupo de renormalización, no-equilibrio, procesos estocásticos avanzados. Más relevante que Advanced QM para este plan.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Biophysical Methods (12-PHY-BMWEMB)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Panorama de técnicas biofísicas; contextualiza el trabajo del grupo en el campo.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>M.Sc. IPSP — 60 LP — 2 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 9 (WS, 30 LP) — Vertiefung + Forschung</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Research Practice — grupo Seidel (12-PHY-MFS)</span> <span class="badge obligatorio">15 LP · Obligatorio MSc</span>
+                        <div class="mod-desc">Semestre completo en el grupo: literatura, setups experimentales, primeras contribuciones, seminario departamental. Define el tema de la tesis de máster.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Theory of Soft and Bio Matter (12-PHY-MWPTKM3)</span> <span class="badge wp">10 LP · Electivo MSc</span>
+                        <div class="mod-desc">Teorías de densidad funcional, teorías de campo, integrales funcionales; marco teórico que unifica los modelos del grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Practical Course: Complex Systems (12-PHY-MWPTKS3)</span> <span class="badge wp">5 LP · Electivo MSc</span>
+                        <div class="mod-desc">Proyecto computacional en sistemas complejos; simulaciones adaptables al trabajo de tesis.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 10 (SS, 30 LP) — Masterarbeit</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Masterarbeit + Verteidigung</span> <span class="badge tesis">30 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas de investigación original en el grupo Seidel. Resultado: tesis de máster y defensa pública; puerta de entrada al doctorado.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <p style="margin-top: 32px;"><a href="../index.html" style="color: var(--accent); font-weight: 600;">← Volver al hub Plan Futuro</a></p>
+    </div>
+    <script>
+        function copyPlanToClipboard() {
+            var wrap = document.querySelector('.wrap');
+            var text = (wrap ? wrap.innerText : document.body.innerText) || '';
+            var title = document.querySelector('.hero h1');
+            if (title) text = title.textContent + '\n' + (document.querySelector('.hero p') ? document.querySelector('.hero p').textContent + '\n\n' : '') + text;
+            navigator.clipboard.writeText(text).then(function() {
+                var btn = document.getElementById('copy-plan-btn');
+                if (btn) { var t = btn.textContent; btn.textContent = 'Copiado'; setTimeout(function() { btn.textContent = t; }, 2000); }
+            }).catch(function() { alert('No se pudo copiar al portapapeles.'); });
+        }
+    </script>
+</body>
+</html>

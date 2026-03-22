@@ -1,0 +1,37 @@
+# Biologie – Módulos (Bachelor)
+
+| Código | Nombre | LP | Tipo | Semestre recomendado | Oferta (Modulturnus) | WS/SS | Examinations & pre-exam requirements |
+|--------|--------|----|------|----------------------|-----------------------|-------|----------------------------------------|
+| 09-BIO-0207 | Organische Chemie für Biologen | 10 | compulsory | 2. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 8 Protokolle zum Praktikum |
+| 09-BIO-103 | Allgemeine und Anorganische Chemie für Biologen | 5 | compulsory | 1. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 |
+| 10-201-2005-1 | Modellierung und Programmierung 1 | 5 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 60 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Übungsschein (6 Übungsblätter, 50% korrekt gelöst, Bearbeitungszeit je 1 Woche) |
+| 11-BCH-0312 | Grundlagen der Biochemie | 10 | compulsory | 3. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 120 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Protokoll zum Praktikum |
+| 11-BIO-0101 | Allgemeine Zoologie | 10 | compulsory | 1. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 12 Protokolle zum Praktikum |
+| 11-BIO-0205 | Allgemeine Botanik | 10 | compulsory | 1. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 12 Protokolle zum Praktikum |
+| 11-BIO-0520 | Evolution | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Seminarvortrag (20 Min.) sowie 1 Protokoll zum Praktikum |
+| 11-BIO-0623 | Neurobiologie: Struktur und Funktion des Wirbeltiergehirns | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Seminarvortrag (20 Min.) und 2 Praktikumsprotokolle |
+| 11-BIO-0630 | Umweltmikrobiologie | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Seminarvortrag (20 Min.); 2 Protokolle zum Praktikum |
+| 11-BIO-0637 | Morphologische Vielfalt und Verwandtschaftsforschung | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Seminarvortrag (20 Min.), 1 Protokoll zum Praktikum |
+| 11-BIO-0803 | Biodiversität und Evolution der Arthropoden | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Seminarvortrag (20 Min.) |
+| 11-BIO-101 | Quantitative Methoden in den Biowissenschaften | 5 | compulsory | 1. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Bearbeiten von 80% der Übungsaufgaben |
+| 11-BIO-102 | Biodiversität und Evolution der Tiere | 7 | compulsory | 2. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 3 Testate (jeweils 15 Minuten) zu den Übungen |
+| 11-BIO-104 | Ökologie (Bachelor) | 6 | compulsory | 2. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Protokoll zum Geländepraktikum |
+| 11-BIO-105 | Systematik und Evolution der Pflanzen und Pilze | 7 | compulsory | 2. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 2 Testate zu den Übungen |
+| 11-BIO-106 | Genetik I | 10 | compulsory | 3. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Gruppenprotokoll über die im Praktikum durchgeführten Versuche |
+| 11-BIO-107 | Tierphysiologie | 10 | compulsory | 3. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur (Multiple Choice) 60 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Protokoll zum Praktikum |
+| 11-BIO-108 | Mikrobiologie | 10 | compulsory | 4. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 2 Protokolle zum Praktikum; Vortrag 20 Min. |
+| 11-BIO-109 | Pflanzenphysiologie | 10 | compulsory | 4. Semester | jedes Sommersemester | SS | Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Protokoll zum Praktikum |
+| 11-BIO-111 | Einführung in die Methoden der wissenschaftlichen Arbeit | 5 | compulsory | 4. Semester | jedes Sommersemester | SS | Modulprüfung: Seminarvortrag 20 Min., mit Wichtung: 1 |
+| 11-BIO-113 | Angewandte Botanik | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Protokolle zum Praktikum |
+| 11-BIO-114 | Humanbiologie | 5 | compulsory | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Referat oder 1 Beobachtungsprotokoll |
+| 11-BIO-115 | Molekulare Pflanzenphysiologie | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 3 \| Vortrag 20 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Protokoll zum Praktikum |
+| 11-BIO-116 | Neuroethologie | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Seminarvortrag (20 Min.); 1 Protokoll zum Praktikum |
+| 11-BIO-117 | Ökologie für Fortgeschrittene | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Referat (15 Min.) im Seminar, Protokoll zum Praktikum |
+| 11-BIO-119 | Einführung in die Verhaltensökologie | 10 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: Protokoll zum Praktikum |
+| 11-BIO-121 | Evolution, Ökologie und Biodiversität aquatischer und terrestrischer Organismen - Prozesse zwischen Wasser und Land | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Seminarvortrag (20 Min.), 1 Protokoll zum Praktikum |
+| 11-BIO-122 | Bioethik | 5 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Hausarbeit (4 Wochen), mit Wichtung: 1 |
+| 11-BIO-123 | Genetik II | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Seminarvortrag (30 Min.) sowie 1 Gruppenprotokoll über die im Praktikum durchgeführten Versuche |
+| 11-BIO-124 | Vegetationsökologie und Pflanzengeographie | 10 | elective | 6. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 \| Prüfungsvorleistung: 1 Protokoll zum Geländepraktikum |
+| 11-BIO-125 | Doing Ecological Research (DER) - from the Idea to a Product | 10 | elective | 5. Semester | jedes Wintersemester | WS | Wissenschaftlicher Aufsatz, mit Wichtung: 1 \| Seminarvortrag 20 Min., mit Wichtung: 1 |
+| 11-BIO-126 | Grundlagen der Zellbiologie | 5 | compulsory | 4. Semester | jedes Sommersemester | SS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 |
+| 30-BIO-0514 | Fachenglisch für Biologen B2 | 5 | elective | 5. Semester | jedes Wintersemester | WS | Modulprüfung: Klausur 90 Min., mit Wichtung: 1 |

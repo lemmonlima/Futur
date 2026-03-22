@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.Sc. Bioinformatik - Planificador de Semestres</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh; padding: 20px;
+        }
+        .nav-bar {
+            display: flex; gap: 12px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #2c3e50; color: white; padding: 10px 24px; border: none; border-radius: 25px;
+            font-size: 0.95em; font-weight: 600; cursor: pointer; text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: all 0.2s;
+        }
+        .nav-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+        .nav-btn.blue { background: #007bff; }
+        .nav-btn.green { background: #27ae60; }
+
+        .container {
+            max-width: 1400px; margin: 0 auto; background: white;
+            border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white; padding: 30px; text-align: center;
+        }
+        .header h1 { font-size: 2em; font-weight: 300; margin-bottom: 6px; }
+        .header p { font-size: 1em; opacity: 0.85; }
+
+        /* Dashboard */
+        .dashboard {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px; padding: 20px; background: #f8f9fa; border-bottom: 2px solid #e9ecef;
+        }
+        .dash-card {
+            text-align: center; padding: 12px 8px; border-radius: 10px; background: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05); transition: all 0.2s; cursor: pointer;
+        }
+        .dash-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .area-detail-head {
+            display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+        }
+        .area-detail-head h3 { font-size: 1.1em; color: #2c3e50; }
+        .area-detail-head .area-status {
+            font-size: 0.85em; font-weight: 600; padding: 4px 12px; border-radius: 12px;
+        }
+        .area-status.done { background: #d4edda; color: #155724; }
+        .area-status.pending { background: #fff3cd; color: #856404; }
+        .area-detail-desc { font-size: 0.82em; color: #6c757d; margin-bottom: 14px; line-height: 1.4; }
+        .area-detail-section { margin-bottom: 14px; }
+        .area-detail-section h4 { font-size: 0.82em; color: #495057; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .area-detail-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px;
+        }
+        .area-mod {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 8px 12px; border-radius: 8px; background: white; font-size: 0.82em;
+            border-left: 3px solid #e9ecef; cursor: pointer; transition: box-shadow 0.15s;
+        }
+        .area-mod:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .area-mod .am-info { flex: 1; min-width: 0; }
+        .area-mod .am-title { font-weight: 600; color: #2c3e50; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .area-mod .am-sub { font-size: 0.88em; color: #adb5bd; }
+        .area-mod .am-lp { font-weight: 700; margin-left: 8px; white-space: nowrap; }
+        .area-mod.picked { border-left-color: #27ae60; background: #f0faf3; }
+        .area-mod.picked .am-lp { color: #27ae60; }
+        .area-mod.picked .am-title::after { content: ' \2713'; color: #27ae60; }
+        .area-mod.available { border-left-color: #dee2e6; opacity: 0.6; }
+        .area-mod.available .am-lp { color: #adb5bd; }
+        .dash-card .num { font-size: 1.6em; font-weight: bold; }
+        .dash-card .lbl { font-size: 0.72em; color: #6c757d; margin-top: 2px; line-height: 1.2; }
+        .dash-card .sub { font-size: 0.7em; color: #adb5bd; }
+        .c-total .num { color: #2c3e50; }
+        .c-obl .num { color: #6c757d; }
+        .c-ep .num { color: #3498db; }
+        .c-tp .num { color: #9b59b6; }
+        .c-hs .num { color: #e67e22; }
+        .c-wp1 .num { color: #27ae60; }
+        .c-wp2 .num { color: #16a085; }
+        .c-left .num { color: #95a5a6; }
+
+        .help-section { padding: 0 20px 12px; background: #f0f4f8; border-bottom: 1px solid #e0e6ed; }
+        .help-toggle {
+            width: 100%; padding: 10px 14px; text-align: left; font-size: 0.9em; font-weight: 600; color: #2c3e50;
+            background: #e8ecf1; border: 1px solid #d0d7de; border-radius: 8px; cursor: pointer;
+        }
+        .help-toggle:hover { background: #dde3eb; }
+        .help-content {
+            margin-top: 10px; padding: 14px 16px; background: #fff; border-radius: 8px; border: 1px solid #e0e6ed;
+            font-size: 0.88em; line-height: 1.55; color: #374151;
+        }
+        .help-content h3 { font-size: 1em; margin-bottom: 10px; color: #1e293b; }
+        .help-content ul { margin: 8px 0 12px 20px; }
+        .help-content li { margin-bottom: 6px; }
+
+        .progress-wrap { padding: 0 20px 15px; background: #f8f9fa; }
+        .progress-bar {
+            height: 24px; background: #e9ecef; border-radius: 12px; overflow: hidden;
+            display: flex;
+        }
+        .prog-seg {
+            height: 100%; display: flex; align-items: center; justify-content: center;
+            font-size: 0.65em; font-weight: 600; color: white; white-space: nowrap;
+            overflow: hidden; transition: width 0.4s ease;
+        }
+        .prog-obl { background: #6c757d; }
+        .prog-ep { background: #3498db; }
+        .prog-tp { background: #9b59b6; }
+        .prog-hs { background: #e67e22; }
+        .prog-wp1 { background: #27ae60; }
+        .prog-wp2 { background: #16a085; }
+
+        /* Semester grid */
+        .sem-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 12px; padding: 20px;
+        }
+        .sem-card {
+            border: 2px solid #e9ecef; border-radius: 12px; overflow: hidden;
+            display: flex; flex-direction: column; min-height: 280px;
+        }
+        .sem-head {
+            padding: 12px 15px; color: white; font-weight: 600; font-size: 0.9em;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .sem-head .sem-lp {
+            background: rgba(255,255,255,0.25); padding: 3px 10px; border-radius: 12px;
+            font-size: 0.8em;
+        }
+        .s1 .sem-head { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+        .s2 .sem-head { background: linear-gradient(135deg, #e67e22, #d35400); }
+        .s3 .sem-head { background: linear-gradient(135deg, #f1c40f, #f39c12); color: #2c3e50; }
+        .s4 .sem-head { background: linear-gradient(135deg, #27ae60, #229954); }
+        .s5 .sem-head { background: linear-gradient(135deg, #3498db, #2980b9); }
+        .s6 .sem-head { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+
+        .sem-body { padding: 10px; flex: 1; display: flex; flex-direction: column; gap: 6px; background: #fafafa; }
+        .sem-load {
+            height: 4px; background: #e9ecef; border-radius: 2px; margin: 0 0 4px;
+        }
+        .sem-load-fill { height: 100%; border-radius: 2px; transition: width 0.3s; background: #27ae60; }
+        .sem-load-fill.warn { background: #e67e22; }
+        .sem-load-fill.over { background: #e74c3c; }
+
+        .mod-pill {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 8px 10px; border-radius: 8px; font-size: 0.8em;
+            border-left: 3px solid #6c757d; background: white; cursor: pointer;
+            transition: box-shadow 0.15s;
+        }
+        .mod-pill:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .mod-pill .mod-info { flex: 1; min-width: 0; }
+        .mod-pill .mod-title {
+            font-weight: 600; color: #2c3e50; white-space: nowrap;
+            overflow: hidden; text-overflow: ellipsis;
+        }
+        .mod-pill .mod-code { font-size: 0.85em; color: #adb5bd; }
+        .mod-pill .mod-lp {
+            font-weight: 700; font-size: 0.85em; margin-left: 8px; white-space: nowrap;
+        }
+        .mod-pill.fixed { opacity: 0.7; border-left-color: #6c757d; }
+        .mod-pill.fixed .mod-lp { color: #6c757d; }
+        .mod-pill.thesis-mod { border-left-color: #f39c12; }
+        .mod-pill.thesis-mod .mod-lp { color: #f39c12; }
+        .mod-pill.area-kern { border-left-color: #3498db; }
+        .mod-pill.area-kern .mod-lp { color: #3498db; }
+        .mod-pill.area-vertiefung { border-left-color: #9b59b6; }
+        .mod-pill.area-vertiefung .mod-lp { color: #9b59b6; }
+        .mod-pill.area-seminar { border-left-color: #e67e22; }
+        .mod-pill.area-seminar .mod-lp { color: #e67e22; }
+        .mod-pill.area-ergaenzung { border-left-color: #27ae60; }
+        .mod-pill.area-ergaenzung .mod-lp { color: #27ae60; }
+        .mod-pill.area-sq { border-left-color: #16a085; }
+        .mod-pill.area-sq .mod-lp { color: #16a085; }
+        .mod-pill.area-wahlpflicht { border-left-color: #3498db; }
+        .mod-pill.area-wahlpflicht .mod-lp { color: #3498db; }
+        .mod-pill.area-wp_informatik { border-left-color: #3498db; }
+        .mod-pill.area-wp_informatik .mod-lp { color: #3498db; }
+        .mod-pill.area-wp_lifescience { border-left-color: #27ae60; }
+        .mod-pill.area-wp_lifescience .mod-lp { color: #27ae60; }
+        .mod-pill.area-wp_science { border-left-color: #9b59b6; }
+        .mod-pill.area-wp_science .mod-lp { color: #9b59b6; }
+
+        .mod-area-tag {
+            font-size: 0.65em; padding: 1px 5px; border-radius: 4px; color: white;
+            margin-left: 4px; font-weight: 600; vertical-align: middle;
+        }
+        .tag-kern { background: #3498db; }
+        .tag-vertiefung { background: #9b59b6; }
+        .tag-seminar { background: #e67e22; }
+        .tag-ergaenzung { background: #27ae60; }
+        .tag-sq { background: #16a085; }
+        .tag-wahlpflicht { background: #3498db; }
+        .tag-wp_informatik { background: #3498db; }
+        .tag-wp_lifescience { background: #27ae60; }
+        .tag-wp_science { background: #9b59b6; }
+
+        .remove-btn {
+            background: none; border: none; color: #e74c3c; cursor: pointer;
+            font-size: 1.1em; padding: 0 4px; opacity: 0.5; transition: opacity 0.2s;
+        }
+        .remove-btn:hover { opacity: 1; }
+
+        .mod-pill[draggable="true"] { cursor: grab; }
+        .mod-pill[draggable="true"]:active { cursor: grabbing; }
+        .mod-pill.dragging { opacity: 0.3; transform: scale(0.95); transition: opacity 0.15s, transform 0.15s; }
+        .sem-body.drag-over { background: #e3f2fd !important; outline: 2px dashed #1565c0; outline-offset: -2px; border-radius: 0 0 10px 10px; }
+
+        .add-btn {
+            display: flex; align-items: center; justify-content: center; gap: 6px;
+            padding: 8px; border: 2px dashed #ccc; border-radius: 8px; background: transparent;
+            color: #999; font-size: 0.8em; cursor: pointer; transition: all 0.2s; margin-top: auto;
+        }
+        .add-btn:hover { border-color: #007bff; color: #007bff; background: #f0f7ff; }
+
+        /* Validation */
+        .validation { padding: 15px 20px; }
+        .val-msg {
+            padding: 10px 15px; border-radius: 8px; font-size: 0.85em; margin-bottom: 8px;
+        }
+        .val-msg.error { background: #fde8e8; color: #c0392b; border: 1px solid #e74c3c; }
+        .val-msg.warn { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
+        .val-msg.ok { background: #d4edda; color: #155724; border: 1px solid #28a745; }
+        .val-msg.info { background: #d1ecf1; color: #0c5460; border: 1px solid #17a2b8; }
+
+        /* Modal */
+        .modal-overlay {
+            display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+            z-index: 1000; justify-content: center; align-items: flex-start; padding: 40px 20px;
+            overflow-y: auto;
+        }
+        .modal-overlay.open { display: flex; }
+        .modal {
+            background: white; border-radius: 15px; width: 100%; max-width: 750px;
+            max-height: 80vh; display: flex; flex-direction: column; overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .modal-head {
+            padding: 20px 25px; background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white; border-radius: 15px 15px 0 0; flex-shrink: 0;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .modal-head h2 { font-size: 1.2em; font-weight: 400; }
+        .modal-close {
+            background: none; border: none; color: rgba(255,255,255,0.7); font-size: 1.5em;
+            cursor: pointer; padding: 0 5px;
+        }
+        .modal-close:hover { color: white; }
+
+        .modal-tabs {
+            display: flex; border-bottom: 2px solid #e9ecef; background: #f8f9fa;
+            overflow-x: auto; flex-shrink: 0;
+        }
+        .modal-tab {
+            padding: 10px 16px; cursor: pointer; font-weight: 600; font-size: 0.8em;
+            color: #6c757d; border-bottom: 3px solid transparent; transition: all 0.2s;
+            white-space: nowrap;
+        }
+        .modal-tab:hover { color: #2c3e50; background: #eef; }
+        .modal-tab.active { border-bottom-color: #007bff; color: #007bff; }
+        .modal-tab .tab-badge {
+            font-size: 0.8em; padding: 1px 6px; border-radius: 8px; margin-left: 4px;
+            color: white; font-weight: 700;
+        }
+        .modal-tab .tab-badge.bg-kern { background: #3498db; }
+        .modal-tab .tab-badge.bg-vertiefung { background: #9b59b6; }
+        .modal-tab .tab-badge.bg-seminar { background: #e67e22; }
+        .modal-tab .tab-badge.bg-ergaenzung { background: #27ae60; }
+        .modal-tab .tab-badge.bg-sq { background: #16a085; }
+
+        .modal-body {
+            padding: 15px 20px; overflow-y: auto; flex: 1; min-height: 0;
+        }
+        .modal-area-info {
+            padding: 10px 14px; background: #f8f9fa; border-radius: 8px;
+            font-size: 0.82em; color: #495057; margin-bottom: 12px; line-height: 1.4;
+        }
+        .pick-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px;
+        }
+        .pick-card {
+            padding: 10px 12px; border-radius: 8px; border: 2px solid #e9ecef;
+            cursor: pointer; transition: all 0.2s; background: white;
+        }
+        .pick-card:hover { border-color: #007bff; background: #f0f7ff; }
+        .pick-card.selected { border-color: #27ae60; background: #e8f5e9; }
+        .pick-card.unavailable {
+            opacity: 0.4; cursor: not-allowed; border-style: dashed;
+        }
+        .pick-card.unavailable:hover { border-color: #e9ecef; background: white; }
+        .pick-card .pk-title { font-size: 0.85em; font-weight: 600; color: #2c3e50; }
+        .pick-card .pk-code { font-size: 0.72em; color: #adb5bd; }
+        .pick-card .pk-meta {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-top: 6px; font-size: 0.75em;
+        }
+        .pick-card .pk-lp { font-weight: 700; color: #27ae60; }
+        .pick-card .pk-sem { color: #6c757d; }
+        .pick-card .pk-placed { color: #e67e22; font-style: italic; font-size: 0.8em; margin-top: 4px; }
+
+        /* Custom module input */
+        .custom-add {
+            display: flex; gap: 8px; align-items: flex-end; margin-top: 12px;
+            padding: 12px; background: #f8f9fa; border-radius: 8px;
+        }
+        .custom-add label { font-size: 0.78em; color: #495057; display: block; margin-bottom: 3px; }
+        .custom-add input {
+            padding: 6px 10px; border: 1px solid #ced4da; border-radius: 6px;
+            font-size: 0.85em;
+        }
+        .custom-add input[type="text"] { flex: 1; min-width: 120px; }
+        .custom-add input[type="number"] { width: 60px; }
+        .custom-add button {
+            padding: 6px 16px; background: #3498db; color: white; border: none;
+            border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            white-space: nowrap;
+        }
+        .custom-add button:hover { background: #2980b9; }
+
+        /* Module info modal */
+        .mi-section { margin-bottom: 20px; }
+        .mi-section h4 {
+            font-size: 0.85em; color: #495057; text-transform: uppercase; letter-spacing: 0.5px;
+            margin-bottom: 8px; padding-bottom: 4px; border-bottom: 2px solid #e9ecef;
+        }
+        .mi-table {
+            display: grid; grid-template-columns: minmax(140px, auto) 1fr; gap: 1px;
+            background: #e9ecef; border-radius: 8px; overflow: hidden; font-size: 0.85em;
+        }
+        .mi-table .mi-label {
+            background: #f8f9fa; padding: 8px 12px; font-weight: 600; color: #495057;
+        }
+        .mi-table .mi-value {
+            background: white; padding: 8px 12px; color: #2c3e50;
+        }
+        .mi-units {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px; margin-top: 8px;
+        }
+        .mi-unit {
+            background: #f8f9fa; border-radius: 8px; padding: 10px; font-size: 0.85em;
+        }
+        .mi-unit .mu-type { font-weight: 600; color: #007bff; font-size: 0.82em; }
+        .mi-unit .mu-title { color: #2c3e50; margin: 2px 0; }
+        .mi-unit .mu-meta { color: #adb5bd; font-size: 0.88em; }
+        .mi-list { list-style: none; padding: 0; }
+        .mi-list li {
+            padding: 6px 0; border-bottom: 1px solid #f1f1f1; font-size: 0.88em;
+            color: #2c3e50; line-height: 1.4;
+        }
+        .mi-list li:last-child { border-bottom: none; }
+        .mi-list li::before { content: '\2022'; color: #007bff; margin-right: 8px; font-weight: bold; }
+        .mi-text { font-size: 0.88em; color: #2c3e50; line-height: 1.5; }
+        .mi-refs li { color: #6c757d; font-style: italic; }
+        .mi-refs li::before { content: '\1F4D6 '; }
+        .mi-empty {
+            text-align: center; padding: 40px; color: #adb5bd; font-size: 0.9em;
+        }
+
+        .footer {
+            background: #2c3e50; color: white; padding: 15px; text-align: center;
+            font-size: 0.85em; opacity: 0.8;
+        }
+        .copy-plan-btn {
+            background: none; border: none; color: rgba(255,255,255,0.65); cursor: pointer;
+            font-size: 0.8em; margin-left: 12px; padding: 0; text-decoration: underline;
+        }
+        .copy-plan-btn:hover { color: rgba(255,255,255,0.9); }
+        .preset-btn {
+            background: #16a085; color: white; border: none; padding: 8px 20px;
+            border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            margin-right: 8px; transition: all 0.2s;
+        }
+        .preset-btn:hover { background: #1abc9c; }
+        .preset-btn.active { box-shadow: 0 0 0 2px #fff; font-weight: 700; }
+        .reset-all {
+            background: #e74c3c; color: white; border: none; padding: 8px 20px;
+            border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            transition: all 0.2s; margin-left: 10px;
+        }
+        .reset-all:hover { background: #c0392b; }
+
+        @media (max-width: 1100px) { .sem-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) {
+            .sem-grid { grid-template-columns: 1fr; }
+            .dashboard { grid-template-columns: repeat(3, 1fr); }
+            .header h1 { font-size: 1.5em; }
+            .pick-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        <a href="../../index.html" class="nav-btn">Inicio</a>
+        <a href="modulos.html" class="nav-btn blue">Todos los Modulos</a>
+        <a href="https://www.mathcs.uni-leipzig.de/en/computer-science/study/bioinformatics" target="_blank" class="nav-btn green">Pagina Oficial</a>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>M.Sc. Bioinformatik &mdash; Planificador de Semestres</h1>
+            <p>M.Sc. Bioinformatik | 120 LP | 4 Semestres
+                <button class="preset-btn" data-preset="BI" onclick="loadPreset('BI')">Plan BI</button>
+                <button class="reset-all" onclick="resetAll()">Resetear plan</button>
+            </p>
+        </div>
+
+        <div class="help-section">
+            <button type="button" class="help-toggle" id="help-toggle" onclick="toggleHelp()" aria-expanded="false">¿Cómo funciona la elección de módulos?</button>
+            <div class="help-content" id="help-content" hidden>
+                <h3>Estructura del M.Sc. Bioinformatik (120 LP)</h3>
+                <p><strong>Obligatorios (Pflicht)</strong> — No se eligen; van fijos por semestre:</p>
+                <ul>
+                    <li><strong>Sem 1 (WS):</strong> Sequenzanalyse und Genomik (10 LP), Statistisches Lernen (10 LP), Einführungsmodul Biowissenschaften o Informatik (10 LP) según tu formación previa.</li>
+                    <li><strong>Sem 2 (SS):</strong> Bioinformatik von RNA- und Proteinstrukturen (10 LP).</li>
+                    <li><strong>Sem 3 (WS):</strong> Graphen und biologische Netze (10 LP).</li>
+                    <li><strong>Sem 4 (SS):</strong> Theoretische Biologie (5 LP) + Masterarbeit + Abschlussmodul (25 LP).</li>
+                </ul>
+                <p><strong>Wahlpflicht (elección libre dentro de reglas)</strong> — 40 LP en total, repartidos en tres bloques:</p>
+                <ul>
+                    <li><strong>Wahlpflicht Informatik (20 LP):</strong> típicamente 10 LP en Sem 2 y 10 LP en Sem 3; catálogo Facultad de Matemáticas e Informática (p. ej. 10-202-*, 10-201-*).</li>
+                    <li><strong>Wahlpflicht Life Science (10 LP):</strong> Biowissenschaften (Biologie, Biochemie, etc., p. ej. 11-*); típicamente Sem 2 y/o 3.</li>
+                    <li><strong>Wahlpflicht Science (10 LP):</strong> Matemáticas, Física, Química o Medizin (p. ej. 10-MAT-*, 12-PHY-*, 13-*, 09-202-2413); puede ser Sem 1 o 3.</li>
+                </ul>
+                <p>Los obligatorios ya aparecen fijos. Añade módulos de Wahlpflicht hasta completar 20 + 10 + 10 LP. El botón <strong>Plan BI</strong> carga un plan optimizado para genómica evolutiva / MPI-EVA (Sem 1: 45 LP; Sem 2: 30; Sem 3: 35; Sem 4: 30).</p>
+            </div>
+        </div>
+        <div class="dashboard" id="dashboard"></div>
+        <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+        <div class="sem-grid" id="sem-grid"></div>
+        <div class="validation" id="validation"></div>
+
+        <div class="footer">M.Sc. Bioinformatik Semester Planner &mdash; Universitat Leipzig <button type="button" class="copy-plan-btn" id="copy-plan-btn" onclick="copyPlanToClipboard()">Copiar plan</button></div>
+    </div>
+
+    <div class="modal-overlay" id="info-modal-overlay" style="z-index:1200">
+        <div class="modal">
+            <div class="modal-head" id="info-modal-head">
+                <h2 id="info-modal-title">Module</h2>
+                <button class="modal-close" onclick="closeInfoModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="info-modal-body"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="area-modal-overlay" style="z-index:1050">
+        <div class="modal">
+            <div class="modal-head" id="area-modal-head">
+                <h2 id="area-modal-title">Area</h2>
+                <button class="modal-close" onclick="closeAreaModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="area-modal-body"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay" style="z-index:1100">
+        <div class="modal">
+            <div class="modal-head">
+                <h2 id="modal-title">Agregar modulo</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-tabs" id="modal-tabs"></div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────
+
+const TOTAL_LP = 120;
+const NUM_SEMESTERS = 4;
+
+// Pflichtmodule (Info.md + modulos.md): Kern + Basis Sem 1 + Masterarbeit
+const COMPULSORY = {
+    1: [
+        { code: '10-202-2207', title: 'Sequenzanalyse und Genomik', lp: 10 },
+        { code: '10-INF-BI01', title: 'Statistisches Lernen', lp: 10 },
+        { code: '10-INF-BI02', title: 'Einführungsmodul Biowissenschaften', lp: 10 },
+    ],
+    2: [
+        { code: '10-202-2208', title: 'Bioinformatik von RNA- und Proteinstrukturen', lp: 10 },
+    ],
+    3: [
+        { code: '10-202-2205', title: 'Graphen und biologische Netze', lp: 10 },
+    ],
+    4: [
+        { code: '10-INF-BI03', title: 'Theoretische Biologie', lp: 5 },
+        { code: 'MA-THESIS', title: 'Masterarbeit + Abschlussmodul', lp: 25, thesis: true },
+    ],
+};
+
+const SEM_LABELS = {
+    1: 'Semester 1 (WS)',
+    2: 'Semester 2 (SS)',
+    3: 'Semester 3 (WS)',
+    4: 'Abschluss (SS)',
+};
+
+// Wahlpflicht: 20 LP Informatik (Sem 2+3), 10 LP Life Science (Sem 2), 10 LP Science (Sem 3)
+const AREAS = [
+    { id: 'wp_informatik', name: 'Wahlpflicht Informatik', short: 'WP Inf', color: '#3498db', required: 20, description: '20 LP en total (p. ej. 10 en Sem 2 + 10 en Sem 3); catálogo Facultad de Matemáticas e Informática.' },
+    { id: 'wp_lifescience', name: 'Wahlpflicht Life Science', short: 'WP Life', color: '#27ae60', required: 10, description: '10 LP en total; Biowissenschaften (Biologie, Biochemie, etc.), típicamente Sem 2 y/o 3.' },
+    { id: 'wp_science', name: 'Wahlpflicht Science', short: 'WP Science', color: '#9b59b6', required: 10, description: '10 LP en total; Matemáticas, Física, Química o Medizin, p. ej. Sem 1 o 3.' },
+];
+
+// Populated from bioinformatik-parsed.json on load (only elective modules)
+let ELECTIVES = [];
+
+// ── STATE ─────────────────────────────────────────────────────────
+
+let selected = [];
+let currentPresetName = null;
+let modalSemester = null;
+let activeModalTab = null;
+
+const COMPULSORY_LP = Object.values(COMPULSORY).flat().reduce((s, m) => s + m.lp, 0); // 80
+
+const COMPULSORY_CODES = new Set(Object.values(COMPULSORY).flat().map(m => m.code));
+
+function inferWahlpflichtArea(code, recommendedSem) {
+    if (!code) return 'wp_informatik';
+    // Life Science: Biologie, Biochemie (11-*)
+    if (code.startsWith('11-')) return 'wp_lifescience';
+    // Science: Mathematik (10-MAT-*), Physik (12-*), Chemie (13-*)
+    if (code.startsWith('10-MAT-') || code.startsWith('12-') || code.startsWith('13-')) return 'wp_science';
+    // Informatik: 10-201-*, 10-202-*, 10-INF-* (except compulsory), 09-*
+    return 'wp_informatik';
+}
+
+function findElective(code) {
+    return ELECTIVES.find(e => e.code === code);
+}
+
+function getAssignedArea(entry) {
+    const validAreas = ['wp_informatik', 'wp_lifescience', 'wp_science'];
+    if (entry.area && validAreas.includes(entry.area)) return entry.area;
+    const el = findElective(entry.code);
+    if (!el) return entry.area || 'wp_informatik';
+    return el.area;
+}
+
+function getAreaTotals() {
+    const totals = { wp_informatik: 0, wp_lifescience: 0, wp_science: 0 };
+    selected.forEach(s => {
+        const assigned = getAssignedArea(s);
+        if (totals[assigned] !== undefined) totals[assigned] += s.lp;
+    });
+    return totals;
+}
+
+function getSemesterLP(sem) {
+    const fixedLP = (COMPULSORY[sem] || []).reduce((s, m) => s + m.lp, 0);
+    const elecLP = selected.filter(s => s.semester === sem).reduce((s, m) => s + m.lp, 0);
+    return fixedLP + elecLP;
+}
+
+// ── RENDERING ─────────────────────────────────────────────────────
+
+function render() {
+    renderDashboard();
+    renderProgress();
+    renderSemesters();
+    renderValidation();
+    saveState();
+    updatePresetButtonsHighlight();
+}
+
+function renderDashboard() {
+    const t = getAreaTotals();
+    const wpTotal = (t.wp_informatik || 0) + (t.wp_lifescience || 0) + (t.wp_science || 0);
+    const total = COMPULSORY_LP + wpTotal;
+    const left = Math.max(0, TOTAL_LP - total);
+
+    const cards = [
+        { cls: 'c-total', num: total, lbl: 'LP Total', sub: '/ ' + TOTAL_LP, area: 'total' },
+        { cls: 'c-obl', num: COMPULSORY_LP, lbl: 'Obligatorios', sub: 'Kern + Thesis', area: 'obl' },
+        { cls: 'c-ep', num: t.wp_informatik || 0, lbl: 'WP Informatik', sub: '/ 20', area: 'wp_informatik' },
+        { cls: 'c-tp', num: t.wp_lifescience || 0, lbl: 'WP Life Science', sub: '/ 10', area: 'wp_lifescience' },
+        { cls: 'c-hs', num: t.wp_science || 0, lbl: 'WP Science', sub: '/ 10', area: 'wp_science' },
+        { cls: 'c-left', num: left, lbl: 'Faltan', sub: '', area: null },
+    ];
+
+    document.getElementById('dashboard').innerHTML = cards.map(c =>
+        '<div class="dash-card ' + c.cls + '" ' + (c.area ? 'onclick="toggleAreaDetail(\'' + c.area + '\')"' : '') + '>' +
+            '<div class="num">' + c.num + '</div>' +
+            '<div class="lbl">' + c.lbl + '</div>' +
+            '<div class="sub">' + c.sub + '</div>' +
+        '</div>'
+    ).join('');
+}
+
+let activeDetail = null;
+
+const AREA_MODAL_COLORS = {
+    total: '#2c3e50', obl: '#6c757d',
+    wp_informatik: '#3498db', wp_lifescience: '#27ae60', wp_science: '#9b59b6',
+};
+
+function toggleAreaDetail(areaId) {
+    activeDetail = areaId;
+    renderAreaDetail(areaId);
+    document.getElementById('area-modal-overlay').classList.add('open');
+}
+
+function closeAreaModal() {
+    document.getElementById('area-modal-overlay').classList.remove('open');
+    activeDetail = null;
+    renderDashboard();
+}
+
+function renderAreaDetail(areaId) {
+    const color = AREA_MODAL_COLORS[areaId] || '#2c3e50';
+    const head = document.getElementById('area-modal-head');
+    head.style.background = 'linear-gradient(135deg, ' + color + ', ' + color + 'dd)';
+
+    let html = '';
+    if (areaId === 'obl') {
+        document.getElementById('area-modal-title').textContent = 'Modulos Obligatorios — ' + COMPULSORY_LP + ' LP';
+        html = renderDetailCompulsory();
+    } else if (areaId === 'total') {
+        document.getElementById('area-modal-title').textContent = 'Resumen del Plan';
+        html = renderDetailTotal();
+    } else {
+        const area = AREAS.find(a => a.id === areaId);
+        document.getElementById('area-modal-title').textContent = area.short + ' — ' + area.name;
+        html = renderDetailElective(areaId);
+    }
+
+    document.getElementById('area-modal-body').innerHTML = html;
+}
+
+function renderDetailCompulsory() {
+    let html = '<div class="area-detail-head">' +
+        '<h3>Modulos Obligatorios</h3>' +
+        '<span class="area-status done">' + COMPULSORY_LP + ' LP fijo</span>' +
+        '</div>' +
+        '<div class="area-detail-desc">Estos modulos son fijos en cada semestre. No se pueden cambiar.</div>';
+
+    for (let sem = 1; sem <= NUM_SEMESTERS; sem++) {
+        const mods = (COMPULSORY[sem] || []).filter(m => !m.thesis);
+        if (mods.length === 0) continue;
+        html += '<div class="area-detail-section"><h4>Semestre ' + sem + ' — ' + SEM_LABELS[sem] + '</h4><div class="area-detail-grid">';
+        mods.forEach(m => {
+            html += '<div class="area-mod picked" onclick="showModuleInfo(\'' + m.code + '\')">' +
+                '<div class="am-info"><div class="am-title">' + m.title + '</div><div class="am-sub">' + m.code + '</div></div>' +
+                '<div class="am-lp">' + m.lp + ' LP</div>' +
+                '</div>';
+        });
+        html += '</div></div>';
+    }
+
+    const thesisMods = (COMPULSORY[4] || []).filter(m => m.thesis);
+    if (thesisMods.length > 0) {
+        html += '<div class="area-detail-section"><h4>Masterarbeit (Semestre 4)</h4><div class="area-detail-grid">';
+        thesisMods.forEach(m => {
+            html += '<div class="area-mod picked" onclick="showModuleInfo(\'' + m.code + '\')">' +
+                '<div class="am-info"><div class="am-title">' + m.title + '</div><div class="am-sub">' + m.code + '</div></div>' +
+                '<div class="am-lp">' + m.lp + ' LP</div>' +
+                '</div>';
+        });
+        html += '</div></div>';
+    }
+    return html;
+}
+
+function renderDetailTotal() {
+    const t = getAreaTotals();
+    const wpTotal = (t.wp_informatik || 0) + (t.wp_lifescience || 0) + (t.wp_science || 0);
+    const total = COMPULSORY_LP + wpTotal;
+    const isDone = total >= TOTAL_LP;
+    const areas = [
+        { name: 'Obligatorios (Kern + Thesis)', lp: COMPULSORY_LP, req: COMPULSORY_LP, color: '#6c757d' },
+        { name: 'Wahlpflicht Informatik', lp: t.wp_informatik || 0, req: 20, color: '#3498db' },
+        { name: 'Wahlpflicht Life Science', lp: t.wp_lifescience || 0, req: 10, color: '#27ae60' },
+        { name: 'Wahlpflicht Science', lp: t.wp_science || 0, req: 10, color: '#9b59b6' },
+    ];
+    let html = '<div class="area-detail-head">' +
+        '<h3>Resumen del Plan</h3>' +
+        '<span class="area-status ' + (isDone ? 'done' : 'pending') + '">' + total + ' / ' + TOTAL_LP + ' LP</span>' +
+        '</div><div class="area-detail-grid">';
+    areas.forEach(a => {
+        const ok = a.lp >= a.req;
+        html += '<div class="area-mod ' + (ok ? 'picked' : 'available') + '">' +
+            '<div class="am-info">' +
+            '<div class="am-title" style="color:' + a.color + '">' + a.name + '</div>' +
+            '</div>' +
+            '<div class="am-lp" style="color:' + (ok ? '#27ae60' : '#e74c3c') + '">' + a.lp + ' / ' + a.req + ' LP</div>' +
+            '</div>';
+    });
+    return html + '</div>';
+}
+
+function renderDetailElective(areaId) {
+    const area = AREAS.find(a => a.id === areaId);
+    const t = getAreaTotals();
+    const current = t[areaId] || 0;
+    const isDone = current >= area.required;
+
+    const nativeMods = ELECTIVES.filter(e => e.area === areaId);
+    const pickedCodes = new Set(selected.map(s => s.code));
+
+    let html = '<div class="area-detail-head">' +
+        '<h3>' + area.short + ' — ' + area.name + '</h3>' +
+        '<span class="area-status ' + (isDone ? 'done' : 'pending') + '">' + current + ' / ' + area.required + ' LP</span>' +
+        '</div>' +
+        '<div class="area-detail-desc">' + area.description + '</div>';
+
+    const pickedInArea = selected.filter(s => getAssignedArea(s) === areaId);
+    if (pickedInArea.length > 0) {
+        html += '<div class="area-detail-section"><h4>Seleccionados</h4><div class="area-detail-grid">';
+        pickedInArea.forEach(s => {
+            html += '<div class="area-mod picked" onclick="showModuleInfo(\'' + s.code + '\')">' +
+                '<div class="am-info">' +
+                '<div class="am-title">' + s.title + '</div>' +
+                '<div class="am-sub">' + s.code + ' · Sem. ' + s.semester + '</div>' +
+                '</div>' +
+                '<div class="am-lp">' + s.lp + ' LP</div>' +
+                '</div>';
+        });
+        html += '</div></div>';
+    }
+
+    const availableMods = nativeMods.filter(e => !pickedCodes.has(e.code));
+
+    if (availableMods.length > 0) {
+        html += '<div class="area-detail-section"><h4>Disponibles</h4><div class="area-detail-grid">';
+        availableMods.forEach(m => {
+            html += '<div class="area-mod available" onclick="showModuleInfo(\'' + m.code + '\')">' +
+                '<div class="am-info"><div class="am-title">' + m.title + '</div><div class="am-sub">' + m.code + ' · Sem. ' + (m.semesters ? m.semesters.join(', ') : '') + '</div></div>' +
+                '<div class="am-lp">' + m.lp + ' LP</div>' +
+                '</div>';
+        });
+        html += '</div></div>';
+    }
+
+    return html;
+}
+
+function renderProgress() {
+    const t = getAreaTotals();
+    const inf = t.wp_informatik || 0, life = t.wp_lifescience || 0, sci = t.wp_science || 0;
+    const segs = [
+        { cls: 'prog-obl', w: COMPULSORY_LP, label: COMPULSORY_LP + ' Oblig.' },
+        { cls: 'prog-ep', w: inf, label: inf ? inf + ' WP Inf' : '' },
+        { cls: 'prog-wp1', w: life, label: life ? life + ' WP Life' : '' },
+        { cls: 'prog-tp', w: sci, label: sci ? sci + ' WP Sci' : '' },
+    ];
+    document.getElementById('progress-bar').innerHTML = segs.map(s =>
+        '<div class="prog-seg ' + s.cls + '" style="width:' + (s.w / TOTAL_LP * 100).toFixed(1) + '%">' + s.label + '</div>'
+    ).join('');
+}
+
+function renderSemesters() {
+    let html = '';
+    for (let sem = 1; sem <= NUM_SEMESTERS; sem++) {
+        const compMods = COMPULSORY[sem] || [];
+        const elecMods = selected.filter(s => s.semester === sem);
+        const totalLP = getSemesterLP(sem);
+        const loadPct = Math.min(100, totalLP / 30 * 100);
+        const loadCls = totalLP > 35 ? 'over' : totalLP > 30 ? 'warn' : '';
+
+        html += '<div class="sem-card s' + sem + '">' +
+            '<div class="sem-head">' +
+            '<span>Sem. ' + sem + ' — ' + SEM_LABELS[sem] + '</span>' +
+            '<span class="sem-lp">' + totalLP + ' LP</span>' +
+            '</div>' +
+            '<div class="sem-body" ondragover="onDragOver(event,' + sem + ')" ondragleave="onDragLeave(event)" ondrop="onDrop(event,' + sem + ')">' +
+            '<div class="sem-load"><div class="sem-load-fill ' + loadCls + '" style="width:' + loadPct + '%"></div></div>';
+
+        compMods.forEach(m => {
+            const cls = m.thesis ? 'thesis-mod' : 'fixed';
+            html += '<div class="mod-pill ' + cls + '" onclick="showModuleInfo(\'' + m.code + '\')">' +
+                '<div class="mod-info">' +
+                '<div class="mod-title">' + m.title + '</div>' +
+                '</div>' +
+                '<div class="mod-lp">' + m.lp + ' LP</div>' +
+                '</div>';
+        });
+
+        elecMods.forEach(s => {
+            const assigned = getAssignedArea(s);
+            const areaInfo = AREAS.find(a => a.id === assigned);
+            const tagLabel = areaInfo ? areaInfo.short : assigned.toUpperCase();
+            const tagCls = 'tag-' + assigned;
+            html += '<div class="mod-pill area-' + assigned + '" draggable="true" ondragstart="onDragStart(event,\'' + s.code + '\')" ondragend="onDragEnd(event)" onclick="showModuleInfo(\'' + s.code + '\')">' +
+                '<div class="mod-info">' +
+                '<div class="mod-title">' + s.title + ' <span class="mod-area-tag ' + tagCls + '">' + tagLabel + '</span></div>' +
+                '<div class="mod-code">' + s.code + '</div>' +
+                '</div>' +
+                '<div class="mod-lp">' + s.lp + ' LP</div>' +
+                '<button class="remove-btn" onclick="event.stopPropagation(); removeElective(\'' + s.code + '\')" title="Quitar">&times;</button>' +
+                '</div>';
+        });
+
+        html += '<button class="add-btn" onclick="openModal(' + sem + ')">+ Agregar electiva</button>' +
+            '</div></div>';
+    }
+    document.getElementById('sem-grid').innerHTML = html;
+}
+
+function renderValidation() {
+    const t = getAreaTotals();
+    const inf = t.wp_informatik || 0, life = t.wp_lifescience || 0, sci = t.wp_science || 0;
+    const total = COMPULSORY_LP + inf + life + sci;
+    const msgs = [];
+
+    if (inf < 20) msgs.push({ type: 'error', text: 'Wahlpflicht Informatik: Faltan ' + (20 - inf) + ' LP (20 LP en total).' });
+    if (life < 10) msgs.push({ type: 'error', text: 'Wahlpflicht Life Science: Faltan ' + (10 - life) + ' LP (10 LP en total).' });
+    if (sci < 10) msgs.push({ type: 'error', text: 'Wahlpflicht Science: Faltan ' + (10 - sci) + ' LP (10 LP en total).' });
+
+    for (let sem = 1; sem <= NUM_SEMESTERS; sem++) {
+        const lp = getSemesterLP(sem);
+        if (lp > 35) msgs.push({ type: 'warn', text: 'Semestre ' + sem + ': ' + lp + ' LP — carga elevada.' });
+    }
+
+    selected.forEach(s => {
+        const el = findElective(s.code);
+        if (el && el.semesters && el.semesters.length && !el.semesters.includes(s.semester)) {
+            msgs.push({ type: 'warn', text: '"' + s.title + '" no se ofrece normalmente en semestre ' + s.semester + ' (disponible: ' + el.semesters.join(', ') + ').' });
+        }
+    });
+
+    if (total >= TOTAL_LP && inf >= 20 && life >= 10 && sci >= 10) {
+        msgs.push({ type: 'ok', text: 'Plan erfullt los 120 LP y las exigencias del M.Sc. Bioinformatik.' });
+    }
+
+    if (msgs.length === 0) {
+        msgs.push({ type: 'info', text: 'Agrega modulos de Wahlpflicht (Informatik, Life Science, Science) a los semestres 2 y 3.' });
+    }
+
+    document.getElementById('validation').innerHTML = msgs.map(m =>
+        '<div class="val-msg ' + m.type + '">' + m.text + '</div>'
+    ).join('');
+}
+
+// ── MODAL ─────────────────────────────────────────────────────────
+
+function openModal(sem) {
+    modalSemester = sem;
+    document.getElementById('modal-title').textContent = 'Agregar electiva — Semestre ' + sem;
+
+    const tabs = AREAS.map((a, i) =>
+        '<div class="modal-tab ' + (i === 0 ? 'active' : '') + '" data-area="' + a.id + '" onclick="switchModalTab(\'' + a.id + '\')">' +
+        a.short + ' <span class="tab-badge bg-' + a.id + '">' + a.required + '</span>' +
+        '</div>'
+    ).join('');
+    document.getElementById('modal-tabs').innerHTML = tabs;
+
+    activeModalTab = AREAS[0].id;
+    renderModalBody();
+    document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() {
+    document.getElementById('modal-overlay').classList.remove('open');
+    modalSemester = null;
+}
+
+function switchModalTab(areaId) {
+    activeModalTab = areaId;
+    document.querySelectorAll('.modal-tab').forEach(t => t.classList.toggle('active', t.dataset.area === areaId));
+    renderModalBody();
+}
+
+function renderModalBody() {
+    const area = AREAS.find(a => a.id === activeModalTab);
+    const sem = modalSemester;
+    const mods = ELECTIVES.filter(e => e.area === activeModalTab);
+
+    let html = '<div class="modal-area-info">' + (area ? area.description : '') + '</div>';
+    html += '<div class="pick-grid">';
+    mods.forEach(m => {
+        const isSelected = selected.some(s => s.code === m.code);
+        const sems = m.semesters || [1, 2, 3];
+        const available = sems.includes(sem);
+        const placedIn = selected.find(s => s.code === m.code);
+        let cls = 'pick-card';
+        if (isSelected) cls += ' selected';
+        if (!available && !isSelected) cls += ' unavailable';
+
+        html += '<div class="' + cls + '" onclick="' + (!available && !isSelected ? '' : 'togglePick(\'' + m.code + '\')') + '" title="' + m.code + '">' +
+            '<div class="pk-title">' + m.title + ' <span style="cursor:pointer;opacity:0.5;font-size:0.85em;" onclick="event.stopPropagation(); showModuleInfo(\'' + m.code + '\')" title="Ver info">&#9432;</span></div>' +
+            '<div class="pk-code">' + m.code + '</div>' +
+            '<div class="pk-meta">' +
+            '<span class="pk-lp">' + m.lp + ' LP</span>' +
+            '<span class="pk-sem">Sem. ' + sems.join(', ') + (available ? '' : ' (no este sem.)') + '</span>' +
+            '</div>' +
+            (placedIn ? '<div class="pk-placed">En semestre ' + placedIn.semester + '</div>' : '') +
+            '</div>';
+    });
+    html += '</div>';
+
+    document.getElementById('modal-body').innerHTML = html;
+}
+
+function togglePick(code) {
+    const existing = selected.findIndex(s => s.code === code);
+    if (existing >= 0) {
+        selected.splice(existing, 1);
+    } else {
+        const el = findElective(code);
+        if (el) {
+            selected.push({
+                code: el.code,
+                title: el.title,
+                lp: el.lp,
+                semester: modalSemester,
+                area: el.area,
+            });
+        }
+    }
+    render();
+    renderModalBody();
+}
+
+function addCustom(areaId) {
+    const nameEl = document.getElementById('custom-name');
+    const lpEl = document.getElementById('custom-lp');
+    const name = nameEl.value.trim();
+    const lp = parseInt(lpEl.value) || 5;
+    if (!name) return;
+
+    const code = 'CUSTOM-' + Date.now();
+    selected.push({
+        code,
+        title: name,
+        lp,
+        semester: modalSemester,
+        area: areaId || 'sq',
+        custom: true,
+    });
+    nameEl.value = '';
+    render();
+    renderModalBody();
+}
+
+function removeElective(code) {
+    selected = selected.filter(s => s.code !== code);
+    render();
+}
+
+// ── DRAG & DROP ───────────────────────────────────────────────────
+
+let draggedCode = null;
+
+function onDragStart(e, code) {
+    draggedCode = code;
+    e.dataTransfer.effectAllowed = 'move';
+    setTimeout(() => { const el = e.target.closest('.mod-pill'); if (el) el.classList.add('dragging'); }, 0);
+}
+
+function onDragEnd() {
+    draggedCode = null;
+    document.querySelectorAll('.mod-pill.dragging').forEach(el => el.classList.remove('dragging'));
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+}
+
+function onDragOver(e, sem) {
+    if (!draggedCode) return;
+    e.preventDefault();
+    e.currentTarget.classList.add('drag-over');
+}
+
+function onDragLeave(e) {
+    if (e.currentTarget.contains(e.relatedTarget)) return;
+    e.currentTarget.classList.remove('drag-over');
+}
+
+function onDrop(e, sem) {
+    e.preventDefault();
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+    if (!draggedCode) return;
+    const idx = selected.findIndex(s => s.code === draggedCode);
+    if (idx >= 0) { selected[idx].semester = sem; render(); }
+    draggedCode = null;
+}
+
+// Plan BI: 120 LP — Pflicht 80 + WP Inf 20 + WP Life 10 + WP Science 10. Optimizado genómica evolutiva / MPI-EVA.
+const PRESETS = {
+    BI: [
+        { code: '13-111-0411-X', title: 'Physikalische Chemie I – Einführung in die Quantenchemie', lp: 5, semester: 1, area: 'wp_science' },
+        { code: '10-202-2133', title: 'Künstliche Neuronale Netze / Deep Learning', lp: 10, semester: 1, area: 'wp_informatik' },
+        { code: '10-INF-BI04', title: 'Fortgeschrittene Methoden in der Bioinformatik', lp: 10, semester: 2, area: 'wp_informatik' },
+        { code: '11-111-1163-N', title: 'Einführung in die Proteinchemie und Enzymologie', lp: 5, semester: 2, area: 'wp_lifescience' },
+        { code: '13-121-0324', title: 'Chemische Biologie', lp: 5, semester: 2, area: 'wp_science' },
+        { code: '09-202-2410', title: 'Modellierung biologischer und molekularer Systeme', lp: 10, semester: 3, area: 'wp_informatik' },
+        { code: '10-202-2201', title: 'Wissenschaftliche Visualisierung', lp: 10, semester: 3, area: 'wp_informatik' },
+        { code: '13-121-1120', title: 'Proteinkristallographie', lp: 5, semester: 3, area: 'wp_lifescience' },
+    ],
+};
+
+function loadPreset(name) {
+    const preset = PRESETS[name];
+    if (!preset) return;
+    if (selected.length > 0 && !confirm('Cargar Plan ' + name + '? Esto reemplaza tus electivas actuales.')) return;
+    selected = preset.map(p => ({ ...p }));
+    currentPresetName = name;
+    render();
+}
+
+function resetAll() {
+    if (!confirm('Resetear todo el plan?')) return;
+    selected = [];
+    currentPresetName = null;
+    render();
+}
+
+function updatePresetButtonsHighlight() {
+    document.querySelectorAll('.preset-btn').forEach(btn => {
+        btn.classList.toggle('active', (btn.dataset.preset || '') === (currentPresetName || ''));
+    });
+}
+
+function getModuleDataForExport(code) {
+    return jsonModules && jsonModules[code] ? jsonModules[code] : null;
+}
+
+async function copyPlanToClipboard() {
+    if (!jsonLoaded && jsonLoadPromise) await jsonLoadPromise;
+    if (!jsonLoaded) await loadJSON();
+    const lines = [];
+    lines.push('M.Sc. Bioinformatik — Plan de estudios (exportado ' + new Date().toLocaleString('es') + ')');
+    lines.push('Total: ' + TOTAL_LP + ' LP | Obligatorios: ' + COMPULSORY_LP + ' LP');
+    lines.push('');
+    const allCodes = new Set();
+    for (let sem = 1; sem <= NUM_SEMESTERS; sem++) {
+        lines.push('——— Semestre ' + sem + ' (' + (SEM_LABELS[sem] || '') + ') ———');
+        (COMPULSORY[sem] || []).forEach(m => {
+            allCodes.add(m.code);
+            lines.push('  [Pflicht] ' + m.code + ' — ' + (m.title || '') + ' — ' + m.lp + ' LP');
+        });
+        selected.filter(s => s.semester === sem).forEach(s => {
+            allCodes.add(s.code);
+            lines.push('  [Wahlpflicht] ' + s.code + ' — ' + (s.title || '') + ' — ' + s.lp + ' LP');
+        });
+        lines.push('');
+    }
+    lines.push('========== DETALLE POR MÓDULO (información del catálogo JSON) ==========');
+    lines.push('');
+    Array.from(allCodes).sort().forEach(code => {
+        const mod = getModuleDataForExport(code);
+        const title = mod && (mod.title_full || mod.short_title) || selected.find(s => s.code === code)?.title || Object.values(COMPULSORY).flat().find(m => m.code === code)?.title || code;
+        lines.push('——— ' + code + ' — ' + title + ' ———');
+        if (mod) {
+            try { lines.push(JSON.stringify(mod, null, 2)); } catch (e) { lines.push(String(mod)); }
+        } else {
+            lines.push('(Sin datos detallados en catálogo para este módulo)');
+        }
+        lines.push('');
+    });
+    const text = lines.join('\n');
+    try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.getElementById('copy-plan-btn');
+        if (btn) { const t = btn.textContent; btn.textContent = 'Copiado'; setTimeout(() => { btn.textContent = t; }, 2000); }
+    } catch (e) { alert('No se pudo copiar al portapapeles.'); }
+}
+
+function toggleHelp() {
+    const content = document.getElementById('help-content');
+    const btn = document.getElementById('help-toggle');
+    const open = !content.hidden;
+    content.hidden = open;
+    btn.setAttribute('aria-expanded', String(!open));
+}
+
+// ── MODULE INFO ───────────────────────────────────────────────────
+
+let jsonModules = null;
+let jsonLoaded = false;
+let jsonLoadPromise = null;
+
+function parseRecommendedSemesters(value) {
+    if (!value || typeof value !== 'string') return [1, 2, 3];
+    const v = value.trim();
+    if (v.includes('1./3.') || v.includes('1./3')) return [1, 3];
+    if (v.includes('1. Semester') || v.startsWith('1.')) return [1];
+    if (v.includes('2. Semester') || v.startsWith('2.')) return [2];
+    if (v.includes('3. Semester') || v.startsWith('3.')) return [3];
+    if (v.includes('4. Semester') || v.startsWith('4.')) return [4];
+    return [1, 2, 3];
+}
+
+function buildElectivesFromModules(data) {
+    const mods = data.module || data.modules || [];
+    const compulsory = (m) => COMPULSORY_CODES.has(m.code || m.Modulnummer || m.moduleNo || '');
+    ELECTIVES = mods.filter(m => !compulsory(m)).map(m => {
+        const code = m.code || m.Modulnummer || m.moduleNo || '';
+        const rec = (m.table_fields || []).find(f => f.label === 'Recommended for');
+        const semesters = parseRecommendedSemesters(rec && rec.value);
+        const sems = Array.isArray(semesters) ? semesters : [1, 2, 3];
+        return {
+            code,
+            title: m.title_full || m.short_title || code,
+            lp: m.lp != null ? m.lp : 10,
+            semesters: sems,
+            area: inferWahlpflichtArea(code, sems),
+        };
+    }).filter(m => m.code);
+}
+
+function parseModuleJSON(data) {
+    jsonModules = {};
+    const mods = data.module || data.modules || [];
+    mods.forEach(m => {
+        const key = m.code || m.Modulnummer || m.moduleNo;
+        if (key) jsonModules[key] = m;
+    });
+    buildElectivesFromModules(data);
+    jsonLoaded = true;
+}
+
+async function loadJSON() {
+    try {
+        const resp = await fetch('bioinformatik-parsed.json');
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        const data = await resp.json();
+        parseModuleJSON(data);
+    } catch (e1) {
+        try {
+            const data = await new Promise((resolve, reject) => {
+                const xhr = new XMLHttpRequest();
+                xhr.open('GET', 'bioinformatik-parsed.json');
+                xhr.onload = () => { try { resolve(JSON.parse(xhr.responseText)); } catch (pe) { reject(pe); } };
+                xhr.onerror = reject;
+                xhr.send();
+            });
+            parseModuleJSON(data);
+        } catch (e2) {
+            console.error('Could not load module JSON:', e1, e2);
+            jsonModules = {};
+            jsonLoaded = true;
+        }
+    }
+}
+
+function showModuleInfo(code) {
+    if (!jsonLoaded) {
+        if (!jsonLoadPromise) jsonLoadPromise = loadJSON();
+        jsonLoadPromise.then(() => { jsonLoaded = true; showModuleInfo(code); });
+        return;
+    }
+
+    const mod = jsonModules[code];
+    const overlay = document.getElementById('info-modal-overlay');
+    const title = document.getElementById('info-modal-title');
+    const body = document.getElementById('info-modal-body');
+
+    if (!mod) {
+        title.textContent = code;
+        body.innerHTML = '<div class="mi-empty">No hay informacion detallada para este modulo en el JSON.</div>';
+        overlay.classList.add('open');
+        return;
+    }
+
+    title.textContent = mod.title_full || mod.short_title || code;
+    let html = '';
+
+    const SKIP_LABELS = new Set(['Teaching units (SWS / tutorial hours / private study hours)',
+        'Objectives', 'Ziele', 'Content', 'Inhalt', 'Literature', 'Literaturangabe']);
+    if (mod.table_fields && mod.table_fields.length > 0) {
+        html += '<div class="mi-section"><h4>Informacion General</h4><div class="mi-table">';
+        mod.table_fields.forEach(f => {
+            if (SKIP_LABELS.has(f.label)) return;
+            html += '<div class="mi-label">' + f.label + '</div>';
+            if (Array.isArray(f.value)) {
+                html += '<div class="mi-value">' + f.value.map(v => typeof v === 'object' ? JSON.stringify(v) : v).join('<br>') + '</div>';
+            } else {
+                html += '<div class="mi-value">' + f.value + '</div>';
+            }
+        });
+        html += '</div>';
+
+        const tuField = mod.table_fields.find(f => f.label && (f.label.startsWith('Teaching units') || f.label === 'Lehrformen' || f.label === 'Lehr- und Lernformen'));
+        if (tuField && Array.isArray(tuField.value)) {
+            html += '<div style="margin-top:12px"><h4 style="font-size:0.82em;color:#495057;margin-bottom:8px;">Unidades Didacticas</h4><div class="mi-units">';
+            tuField.value.forEach(u => {
+                if (typeof u === 'object' && u.Typ) {
+                    const presenz = u['Praesenzzeit (h)'] || u['Präsenzzeit (h)'] || '?';
+                    const meta = u['Studentische Arbeitszeit in Stunden']
+                        ? (u.SWS || '?') + ' SWS · ' + u['Studentische Arbeitszeit in Stunden'] + 'h total'
+                        : (u.SWS || '?') + ' SWS · ' + presenz + 'h presencial · ' + (u['Selbststudium (h)'] || '?') + 'h autoestudio';
+                    html += '<div class="mi-unit">' +
+                        '<div class="mu-type">' + u.Typ + '</div>' +
+                        '<div class="mu-title">' + (u.Titel || '') + '</div>' +
+                        '<div class="mu-meta">' + meta + '</div>' +
+                        '</div>';
+                }
+            });
+            html += '</div></div>';
+        }
+        html += '</div>';
+    }
+
+    if (mod.ziele) {
+        html += '<div class="mi-section"><h4>Lernziele</h4><div class="mi-text" style="white-space:pre-line;line-height:1.6">' + mod.ziele + '</div></div>';
+    }
+
+    if (mod.inhalt) {
+        html += '<div class="mi-section"><h4>Inhalt</h4><div class="mi-text" style="white-space:pre-line;line-height:1.6">' + mod.inhalt + '</div></div>';
+    }
+
+    if (mod.lehrformen) {
+        html += '<div class="mi-section"><h4>Lehrformen</h4><div class="mi-text" style="white-space:pre-line">' + mod.lehrformen + '</div></div>';
+    }
+
+    const refField = mod.table_fields && mod.table_fields.find(f => f.label === 'Literature' || f.label === 'Literaturangabe');
+    const refVal = (mod.references && mod.references.length) ? mod.references : (refField || {}).value;
+    if (refVal) {
+        const refs = Array.isArray(refVal) ? refVal : String(refVal).split('\n').filter(Boolean);
+        html += '<div class="mi-section"><h4>Referencias</h4><ul class="mi-list mi-refs">';
+        refs.forEach(r => { html += '<li>' + r + '</li>'; });
+        html += '</ul></div>';
+    }
+
+    body.innerHTML = html;
+    overlay.classList.add('open');
+}
+
+function closeInfoModal() {
+    document.getElementById('info-modal-overlay').classList.remove('open');
+}
+
+// ── PERSISTENCE ───────────────────────────────────────────────────
+
+const STORAGE_KEY = 'bioinformatik-planner-v1';
+
+function saveState() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(selected));
+}
+
+function loadState() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (Array.isArray(saved)) selected = saved;
+    } catch (e) {}
+}
+
+// ── INIT ──────────────────────────────────────────────────────────
+
+document.getElementById('modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('modal-overlay')) closeModal();
+});
+
+document.getElementById('area-modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('area-modal-overlay')) closeAreaModal();
+});
+
+document.getElementById('info-modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('info-modal-overlay')) closeInfoModal();
+});
+
+document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const infoOpen = document.getElementById('info-modal-overlay').classList.contains('open');
+    const pickerOpen = document.getElementById('modal-overlay').classList.contains('open');
+    const areaOpen = document.getElementById('area-modal-overlay').classList.contains('open');
+    if (infoOpen) { closeInfoModal(); return; }
+    if (pickerOpen) { closeModal(); return; }
+    if (areaOpen) { closeAreaModal(); }
+});
+
+loadState();
+loadJSON().then(() => render());
+render();
+</script>
+</body>
+</html>

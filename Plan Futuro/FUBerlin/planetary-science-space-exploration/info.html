@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info – Planetary Sciences & Space Exploration</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root { --accent: #e74c3c; --accent-light: rgba(231,76,60,0.08); --accent-dark: #c0392b; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(160deg, #fdf2f2 0%, #f9ebeb 40%, #f0f2f5 100%);
+            min-height: 100vh;
+            color: #2c3e50;
+        }
+
+        nav {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.85em;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.15);
+            transition: background 0.2s;
+        }
+
+        nav a:hover { background: rgba(255,255,255,0.3); }
+
+        nav .title {
+            color: white;
+            font-weight: 600;
+            font-size: 0.95em;
+            flex: 1;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 40px 48px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+            line-height: 1.7;
+        }
+
+        .content h1 {
+            font-size: 1.8em;
+            color: var(--accent-dark);
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 12px;
+            margin-bottom: 24px;
+        }
+
+        .content h2 {
+            font-size: 1.35em;
+            color: var(--accent-dark);
+            margin-top: 36px;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--accent-light);
+        }
+
+        .content h3 {
+            font-size: 1.1em;
+            color: #34495e;
+            margin-top: 24px;
+            margin-bottom: 10px;
+        }
+
+        .content h4 {
+            font-size: 1em;
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        .content p { margin-bottom: 12px; }
+
+        .content ul, .content ol {
+            margin: 10px 0 16px 24px;
+        }
+
+        .content li { margin-bottom: 4px; }
+
+        .content strong { color: #2c3e50; }
+
+        .content blockquote {
+            border-left: 4px solid var(--accent);
+            background: var(--accent-light);
+            padding: 12px 18px;
+            margin: 14px 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.92em;
+        }
+
+        .content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.88em;
+        }
+
+        .content th {
+            background: var(--accent);
+            color: white;
+            padding: 10px 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .content td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content tr:hover td { background: var(--accent-light); }
+
+        .content hr {
+            border: none;
+            border-top: 2px solid #eee;
+            margin: 28px 0;
+        }
+
+        .content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .content a:hover { border-bottom-color: var(--accent); }
+
+        .content code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.88em;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px;
+            color: #999;
+            font-size: 1.1em;
+        }
+
+        @media (max-width: 700px) {
+            .content { margin: 16px; padding: 24px 20px; }
+            .content h1 { font-size: 1.4em; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="../../index.html">&larr; Inicio</a>
+        <a href="modulos.html">Módulos</a>
+        <a href="planificador.html">Planificador</a>
+        <span class="title">Freie Universität Berlin</span>
+    </nav>
+
+    <div class="content" id="content">
+        <div class="loading">Cargando información...</div>
+    </div>
+
+    <script>
+        fetch('Info.md')
+            .then(r => r.text())
+            .then(md => {
+                document.getElementById('content').innerHTML = marked.parse(md);
+            })
+            .catch(() => {
+                document.getElementById('content').innerHTML = '<p style="color:#e74c3c">No se pudo cargar Info.md</p>';
+            });
+    </script>
+</body>
+</html>

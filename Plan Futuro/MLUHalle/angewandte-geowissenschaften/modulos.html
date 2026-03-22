@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applied Geosciences - Module Overview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .filters {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .filter-section {
+            margin-bottom: 15px;
+        }
+
+        .filter-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .filter-section h4 {
+            margin-bottom: 10px;
+            color: #495057;
+            font-size: 0.9em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 0.85em;
+            transition: all 0.3s ease;
+            background: #e9ecef;
+            color: #495057;
+        }
+
+        .filter-btn.active {
+            background: #007bff;
+            color: white;
+        }
+
+        .filter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .filter-btn.semester {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .filter-btn.semester.active {
+            background: #1976d2;
+            color: white;
+        }
+
+        .filter-btn.type {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+
+        .filter-btn.type.active {
+            background: #7b1fa2;
+            color: white;
+        }
+
+        .filter-btn.category {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .filter-btn.category.active {
+            background: #ffc107;
+            color: #212529;
+        }
+
+        .modules-grid {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 15px;
+            min-height: 400px;
+        }
+
+        .module-box {
+            aspect-ratio: 1;
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .module-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border-color: #007bff;
+        }
+
+        .module-box.compulsory {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .module-box.elective {
+            background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+            color: white;
+            border-color: #4ecdc4;
+        }
+
+        .module-box.elective-sq {
+            background: linear-gradient(135deg, #a8e6cf 0%, #7fcdcd 100%);
+            color: #2c3e50;
+            border-color: #a8e6cf;
+        }
+
+        /* Category-specific styles */
+        .module-box.geology {
+            border-left: 4px solid #8e44ad;
+        }
+
+        .module-box.mineralogy {
+            border-left: 4px solid #e67e22;
+        }
+
+        .module-box.geophysics {
+            border-left: 4px solid #3498db;
+        }
+
+        .module-box.geochemistry {
+            border-left: 4px solid #e74c3c;
+        }
+
+        .module-box.laboratory {
+            border-left: 4px solid #27ae60;
+        }
+
+        .module-box.fieldwork {
+            border-left: 4px solid #f39c12;
+        }
+
+        .module-box.mathematics {
+            border-left: 4px solid #9b59b6;
+        }
+
+        .module-box.other {
+            border-left: 4px solid #95a5a6;
+        }
+
+        .module-code {
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-bottom: 5px;
+            opacity: 0.9;
+        }
+
+        .module-title {
+            font-size: 0.9em;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        .module-ects {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: rgba(255,255,255,0.2);
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+
+        .module-semester {
+            position: absolute;
+            bottom: 5px;
+            left: 5px;
+            background: rgba(255,255,255,0.2);
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 0.7em;
+            font-weight: bold;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 0;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px 15px 0 0;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            flex-shrink: 0;
+        }
+
+        .modal-header h2 {
+            margin-bottom: 5px;
+        }
+
+        .modal-header .module-code {
+            opacity: 0.8;
+            font-size: 1em;
+        }
+
+        .modal-body {
+            padding: 30px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .modal-section {
+            margin-bottom: 25px;
+        }
+
+        .modal-section h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .table-fields {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .table-field {
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        .table-field-label {
+            font-weight: bold;
+            color: #495057;
+        }
+
+        .table-field-value {
+            color: #6c757d;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            right: 20px;
+            top: 15px;
+        }
+
+        .close:hover {
+            color: white;
+        }
+
+        .content-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .content-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #f1f1f1;
+        }
+
+        .content-list li:last-child {
+            border-bottom: none;
+        }
+
+        .references-list {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        .references-list li {
+            margin-bottom: 5px;
+            color: #6c757d;
+        }
+
+        .teaching-forms {
+            margin-top: 15px;
+        }
+
+        .teaching-form {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .teaching-form h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .teaching-form-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            font-size: 0.9em;
+        }
+
+        .teaching-form-details div {
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 5px;
+            border-left: 3px solid #007bff;
+        }
+
+        .teaching-form-details strong {
+            color: #495057;
+        }
+
+        .examination-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .examination-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f1f1;
+            color: #495057;
+        }
+
+        .examination-list li:last-child {
+            border-bottom: none;
+        }
+
+        .examination-list li:first-child {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .field-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .field-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f1f1;
+            color: #495057;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+
+        .field-list li:last-child {
+            border-bottom: none;
+        }
+
+        .field-list li:hover {
+            background-color: #f8f9fa;
+            padding-left: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .semester-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .semester-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #f1f1f1;
+            color: #495057;
+            font-size: 0.9em;
+        }
+
+        .semester-list li:last-child {
+            border-bottom: none;
+        }
+
+        .semester-list li:hover {
+            background-color: #f8f9fa;
+            padding-left: 5px;
+            transition: all 0.2s ease;
+        }
+
+        @media (max-width: 768px) {
+            .modules-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 10px;
+                padding: 15px;
+            }
+
+            .module-title {
+                font-size: 0.8em;
+            }
+
+            .table-fields {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .modules-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div style="display:flex; gap:16px; justify-content:center; margin:32px 0 16px 0;">
+        <a href="../../index.html" style="background:#2c3e50;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">Inicio</a>
+        <a href="https://www.fu-berlin.de/studium/studienangebot/master/planetary-sciences-space-exploration/index.html" target="_blank" style="background:#007bff;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(0,123,255,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">Página Oficial</a>
+        <a href="MH_13448_aktuell.pdf" target="_blank" style="background:#e67e22;color:white;padding:12px 28px;border:none;border-radius:25px;font-size:1em;font-weight:600;cursor:pointer;box-shadow:0 4px 12px rgba(230,126,34,0.10);transition:all 0.2s;display:inline-block;text-decoration:none;">PDF</a>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>Angewandte Geowissenschaften</h1>
+            <p>Martin-Luther-Universität Halle-Wittenberg - Bachelor-Programm</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="total-modules">0</div>
+                <div class="stat-label">Module gesamt</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="compulsory-modules">0</div>
+                <div class="stat-label">Pflichtmodule</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="elective-modules">0</div>
+                <div class="stat-label">Wahlmodule</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="total-ects">0</div>
+                <div class="stat-label">ECTS gesamt</div>
+            </div>
+        </div>
+
+        <div class="filters">
+            <div class="filter-section">
+                <h4>Modulart</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" data-category="type">Alle Module</button>
+                    <button class="filter-btn" data-filter="compulsory" data-category="type">Pflichtmodule</button>
+                    <button class="filter-btn" data-filter="elective" data-category="type">Wahlpflichtmodule</button>
+                    <button class="filter-btn" data-filter="elective-sq" data-category="type">Wahlmodule (SQ)</button>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h4>Semester</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn semester active" data-filter="all" data-category="semester">All Semesters</button>
+                    <button class="filter-btn semester" data-filter="1st" data-category="semester">1st Semester</button>
+                    <button class="filter-btn semester" data-filter="2nd" data-category="semester">2nd Semester</button>
+                    <button class="filter-btn semester" data-filter="3rd" data-category="semester">3rd Semester</button>
+                    <button class="filter-btn semester" data-filter="4th" data-category="semester">4th Semester</button>
+                    <button class="filter-btn semester" data-filter="5th" data-category="semester">5th Semester</button>
+                    <button class="filter-btn semester" data-filter="6th" data-category="semester">6th Semester</button>
+                    <button class="filter-btn semester" data-filter="multiple" data-category="semester">Multiple Semesters</button>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h4>Modulkategorie</h4>
+                <div class="filter-buttons">
+                    <button class="filter-btn category active" data-filter="all" data-category="category">Alle Kategorien</button>
+                    <button class="filter-btn category" data-filter="geology" data-category="category">Geologie</button>
+                    <button class="filter-btn category" data-filter="mineralogy" data-category="category">Mineralogie</button>
+                    <button class="filter-btn category" data-filter="geophysics" data-category="category">Geophysik</button>
+                    <button class="filter-btn category" data-filter="geochemistry" data-category="category">Geochemie</button>
+                    <button class="filter-btn category" data-filter="laboratory" data-category="category">Labor</button>
+                    <button class="filter-btn category" data-filter="fieldwork" data-category="category">Gelände</button>
+                    <button class="filter-btn category" data-filter="mathematics" data-category="category">Mathematik</button>
+                    <button class="filter-btn category" data-filter="other" data-category="category">Sonstige</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modules-grid" id="modules-grid">
+            <!-- Modules will be loaded here -->
+        </div>
+    </div>
+
+    <!-- Modal for module details -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2 id="modal-title"></h2>
+                <div class="module-code" id="modal-code"></div>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let modulesData = [];
+        let currentFilters = {
+            type: 'all',
+            semester: 'all',
+            category: 'all'
+        };
+        let currentModalIndex = null;
+        let currentSection = null;
+
+        // Load modules data
+        async function loadModules() {
+            try {
+                const response = await fetch('angewandte-geowissenschaften-bachelor.json');
+                const data = await response.json();
+                modulesData = data.module || [];
+                displayModules();
+                updateStats();
+            } catch (error) {
+                console.error('Error loading modules:', error);
+                document.getElementById('modules-grid').innerHTML = 
+                    '<div style="grid-column: 1/-1; text-align: center; padding: 50px; color: #6c757d;">No modules data available yet</div>';
+            }
+        }
+
+        function updateStats() {
+            const total = modulesData.length;
+            const compulsory = modulesData.filter(m => getModuleType(m) === 'compulsory').length;
+            const elective = modulesData.filter(m => getModuleType(m) === 'elective').length;
+            const electiveSQ = modulesData.filter(m => getModuleType(m) === 'elective-sq').length;
+            
+            const totalECTS = modulesData.reduce((sum, module) => {
+                const ectsField = module.table_fields?.find(field => field.label === "Leistungspunkte");
+                if (ectsField && ectsField.value) {
+                    const ectsMatch = String(ectsField.value).match(/(\d+)/);
+                    return sum + (ectsMatch ? parseInt(ectsMatch[1]) : 0);
+                }
+                return sum;
+            }, 0);
+
+            document.getElementById('total-modules').textContent = total;
+            document.getElementById('compulsory-modules').textContent = compulsory;
+            document.getElementById('elective-modules').textContent = elective + electiveSQ;
+            document.getElementById('total-ects').textContent = totalECTS;
+        }
+
+        function getModuleType(module) {
+            const typeField = module.table_fields?.find(field => field.label === "Modulart");
+            if (!typeField || !typeField.value) return 'elective';
+            
+            const type = String(typeField.value).toLowerCase();
+            if (type.includes('pflicht') && !type.includes('wahl')) return 'compulsory';
+            if (type.includes('wahlpflicht')) return 'elective';
+            if (type.includes('sq')) return 'elective-sq';
+            return 'elective';
+        }
+
+        function getModuleSemester(module) {
+            const semesterField = module.table_fields?.find(field => field.label === "empf. Studien-semester");
+            if (!semesterField || !semesterField.value) return 'unknown';
+            
+            // If it's already an array, it's multiple
+            if (Array.isArray(semesterField.value)) {
+                return 'multiple';
+            }
+            
+            const semester = String(semesterField.value).toLowerCase();
+            
+            // Check for multiple programs (contains parentheses)
+            if (semester.includes('(') && semester.includes(')')) {
+                return 'multiple';
+            }
+            
+            // Check for ranges like "3. bis 4."
+            if (semester.includes('bis') || semester.includes('oder')) {
+                return 'multiple';
+            }
+            
+            // Check for multiple semesters separated by commas
+            if (semester.includes(',')) {
+                return 'multiple';
+            }
+            
+            // Extract semester number
+            const match = semester.match(/(\d+)/);
+            if (match) {
+                const num = parseInt(match[1]);
+                if (num >= 1 && num <= 6) {
+                    return num + (num === 1 ? 'st' : num === 2 ? 'nd' : num === 3 ? 'rd' : 'th');
+                }
+            }
+            return 'unknown';
+        }
+
+        function getModuleCategory(module) {
+            const title = (module.title_full || '').toLowerCase();
+            const shortTitle = (module.short_title || '').toLowerCase();
+            
+            if (title.includes('geologie') || title.includes('geology')) {
+                return 'geology';
+            }
+            if (title.includes('mineralogie') || title.includes('mineralogy')) {
+                return 'mineralogy';
+            }
+            if (title.includes('geophysik') || title.includes('geophysics')) {
+                return 'geophysics';
+            }
+            if (title.includes('geochemie') || title.includes('geochemistry')) {
+                return 'geochemistry';
+            }
+            if (title.includes('labor') || title.includes('lab') || title.includes('praktikum')) {
+                return 'laboratory';
+            }
+            if (title.includes('feld') || title.includes('field') || title.includes('exkursion')) {
+                return 'fieldwork';
+            }
+            if (title.includes('mathematik') || title.includes('math') || title.includes('analysis')) {
+                return 'mathematics';
+            }
+            return 'other';
+        }
+
+        function getModuleECTS(module) {
+            const ectsField = module.table_fields?.find(field => field.label === "Leistungspunkte");
+            if (ectsField && ectsField.value) {
+                return ectsField.value;
+            }
+            return '';
+        }
+
+        function displayModules() {
+            const grid = document.getElementById('modules-grid');
+            grid.innerHTML = '';
+
+            if (modulesData.length === 0) {
+                grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 50px; color: #6c757d;">No modules available yet</div>';
+                return;
+            }
+
+            const filteredModules = modulesData.filter(module => {
+                // Check type filter
+                if (currentFilters.type !== 'all' && getModuleType(module) !== currentFilters.type) {
+                    return false;
+                }
+                
+                // Check semester filter
+                if (currentFilters.semester !== 'all' && getModuleSemester(module) !== currentFilters.semester) {
+                    return false;
+                }
+                
+                // Check category filter
+                if (currentFilters.category !== 'all' && getModuleCategory(module) !== currentFilters.category) {
+                    return false;
+                }
+                
+                return true;
+            });
+
+            filteredModules.forEach((module, index) => {
+                const moduleBox = document.createElement('div');
+                const moduleType = getModuleType(module);
+                const moduleCategory = getModuleCategory(module);
+                moduleBox.className = `module-box ${moduleType} ${moduleCategory}`;
+                moduleBox.onclick = () => showModuleDetails(module, index, filteredModules);
+
+                const ects = getModuleECTS(module);
+                const shortTitle = module.short_title || (module.title_full ? module.title_full.substring(0, 30) + '...' : 'Untitled Module');
+                const semester = getModuleSemester(module);
+
+                moduleBox.innerHTML = `
+                    <div class="module-ects">${ects}</div>
+                    <div class="module-code">${module.code || 'Module ' + (index + 1)}</div>
+                    <div class="module-title">${shortTitle}</div>
+                    <div class="module-semester">${semester}</div>
+                `;
+
+                grid.appendChild(moduleBox);
+            });
+        }
+
+        function showModuleDetails(module, index = null, filteredModules = null) {
+            const modal = document.getElementById('moduleModal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalCode = document.getElementById('modal-code');
+            const modalBody = document.getElementById('modal-body');
+
+            // Guardar el array filtrado y el índice actual para navegación
+            if (filteredModules) {
+                showModuleDetails.filteredModules = filteredModules;
+            }
+            if (index !== null) {
+                window.currentModalIndex = index;
+            }
+
+            modalTitle.textContent = module.title_full || 'Untitled Module';
+            modalCode.textContent = module.code || 'Module ' + (modulesData.indexOf(module) + 1);
+
+            let bodyHTML = '';
+
+            // Unified function to get field value regardless of structure
+            function getFieldValue(module, possibleLabels) {
+                // First check table_fields
+                if (module.table_fields) {
+                    for (let label of possibleLabels) {
+                        const field = module.table_fields.find(f => f.label === label);
+                        if (field) return field.value;
+                    }
+                }
+                
+                // Then check direct fields
+                for (let label of possibleLabels) {
+                    const directField = label.toLowerCase().replace(/[^a-z0-9]/g, '_');
+                    if (module[directField]) return module[directField];
+                }
+                
+                return null;
+            }
+
+            // Table fields (standard structure)
+            if (module.table_fields && module.table_fields.length > 0) {
+                bodyHTML += '<div class="modal-section" data-section="info"><h3>Modulinformationen</h3><div class="table-fields">';
+                module.table_fields.forEach(field => {
+                    if (field.label === "Lehr- und Lernformen" && Array.isArray(field.value) && field.value.length > 0 && typeof field.value[0] === 'object') {
+                        // Skip teaching units here - they'll be handled separately
+                        return;
+                    } else if (field.label === "Modulleistung" && Array.isArray(field.value)) {
+                        // Skip examinations here - they'll be handled separately
+                        return;
+                    } else if (field.label === "Termine für die Modulleistung" && Array.isArray(field.value)) {
+                        // Skip examination dates here - they'll be handled separately
+                        return;
+                    } else if (field.label === "Modulteilleistungen" && Array.isArray(field.value)) {
+                        // Skip module partial performances here - they'll be handled separately
+                        return;
+                    } else if (field.label.startsWith("Termine für Modulteilleistung Nr.") && Array.isArray(field.value)) {
+                        // Skip specific examination dates here - they'll be handled separately
+                        return;
+                    } else {
+                        let value = Array.isArray(field.value) ? field.value.join(' - ') : field.value;
+                        
+                        // General handling for any field with multiple items
+                        if (Array.isArray(field.value)) {
+                            // Already an array - create list directly
+                            value = '<ul class="field-list">' + 
+                                   field.value.map(item => `<li>${item}</li>`).join('') + 
+                                   '</ul>';
+                        } else if (value.includes(',') && (value.includes('(') || value.length > 80)) {
+                            // String with multiple items separated by commas - split and create list
+                            const items = value.split(',').map(item => item.trim()).filter(item => item.length > 0);
+                            if (items.length > 1) {
+                                value = '<ul class="field-list">' + 
+                                       items.map(item => `<li>${item}</li>`).join('') + 
+                                       '</ul>';
+                            }
+                        }
+                        
+                        bodyHTML += `
+                            <div class="table-field table-field-label">${field.label}</div>
+                            <div class="table-field table-field-value">${value}</div>
+                        `;
+                    }
+                });
+                bodyHTML += '</div></div>';
+            }
+
+            // Teaching Units - Separate section (handles both table_fields and direct fields)
+            let teachingUnits = getFieldValue(module, ["Lehr- und Lernformen", "components"]);
+            if (teachingUnits && Array.isArray(teachingUnits) && teachingUnits.length > 0 && typeof teachingUnits[0] === 'object') {
+                bodyHTML += '<div class="modal-section" data-section="teaching"><h3>Lehr- und Lernformen</h3><div class="teaching-forms">';
+                teachingUnits.forEach(unit => {
+                    bodyHTML += `
+                        <div class="teaching-form">
+                            <h4>${unit.Typ}: ${unit.Titel || ''}</h4>
+                            <div class="teaching-form-details">
+                                <div><strong>SWS:</strong> ${unit.SWS}</div>
+                                <div><strong>Studentische Arbeitszeit:</strong> ${unit['Studentische Arbeitszeit in Stunden']} Stunden</div>
+                                <div><strong>Semester:</strong> ${unit.Semester}</div>
+                            </div>
+                        </div>
+                    `;
+                });
+                bodyHTML += '</div></div>';
+            }
+
+            // Examinations - Separate section (handles both table_fields and direct fields)
+            let examinations = getFieldValue(module, ["Modulleistung", "modulleistung"]);
+            if (examinations && Array.isArray(examinations)) {
+                bodyHTML += '<div class="modal-section" data-section="exams"><h3>Modulleistung</h3><ul class="examination-list">';
+                examinations.forEach(item => {
+                    bodyHTML += `<li>${item}</li>`;
+                });
+                bodyHTML += '</ul></div>';
+            }
+
+            // Examination dates - Separate section (handles both table_fields and direct fields)
+            let examinationDates = getFieldValue(module, ["Termine für die Modulleistung", "termine_modulleistung"]);
+            if (examinationDates && Array.isArray(examinationDates)) {
+                bodyHTML += '<div class="modal-section" data-section="dates"><h3>Termine für die Modulleistung</h3><ul class="examination-list">';
+                examinationDates.forEach(item => {
+                    bodyHTML += `<li>${item}</li>`;
+                });
+                bodyHTML += '</ul></div>';
+            }
+
+            // Module partial performances - Separate section (handles both table_fields and direct fields)
+            let modulePartials = getFieldValue(module, ["Modulteilleistungen", "modulteilleistungen"]);
+            if (modulePartials && Array.isArray(modulePartials)) {
+                bodyHTML += '<div class="modal-section" data-section="partials"><h3>Modulteilleistungen</h3><ul class="examination-list">';
+                modulePartials.forEach(item => {
+                    if (typeof item === 'string') {
+                        bodyHTML += `<li>${item}</li>`;
+                    } else if (typeof item === 'object' && item.Bezeichnung) {
+                        // Handle complex structure with Bezeichnung, Anteil, Termine
+                        bodyHTML += `<li><strong>${item.Bezeichnung}</strong> (${item['Anteil an Modulnote']})`;
+                        if (item.Termine && Array.isArray(item.Termine)) {
+                            bodyHTML += '<ul>';
+                            item.Termine.forEach(termin => {
+                                bodyHTML += `<li>${termin}</li>`;
+                            });
+                            bodyHTML += '</ul>';
+                        }
+                        bodyHTML += '</li>';
+                    }
+                });
+                bodyHTML += '</ul></div>';
+            }
+
+            // Specific examination dates - Separate section
+            const specificDatesFields = module.table_fields?.filter(field => field.label.startsWith("Termine für Modulteilleistung Nr."));
+            if (specificDatesFields && specificDatesFields.length > 0) {
+                specificDatesFields.forEach(field => {
+                    if (Array.isArray(field.value)) {
+                        bodyHTML += `<div class="modal-section" data-section="specific-dates"><h3>${field.label}</h3><ul class="examination-list">`;
+                        field.value.forEach(item => {
+                            bodyHTML += `<li>${item}</li>`;
+                        });
+                        bodyHTML += '</ul></div>';
+                    }
+                });
+            }
+
+            // Objectives
+            if (module.objectives) {
+                bodyHTML += `
+                    <div class="modal-section" data-section="objectives">
+                        <h3>Lernziele</h3>
+                        ${Array.isArray(module.objectives) ? 
+                            `<ul class="content-list">${module.objectives.map(obj => `<li>${obj}</li>`).join('')}</ul>` :
+                            `<p>${module.objectives}</p>`
+                        }
+                    </div>
+                `;
+            }
+
+            // Content
+            if (module.content && module.content.length > 0) {
+                bodyHTML += `
+                    <div class="modal-section" data-section="content">
+                        <h3>Inhalte</h3>
+                        <ul class="content-list">
+                            ${module.content.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            // Additional fields from direct structure (if not already handled in table_fields)
+            if (!module.table_fields || module.table_fields.length === 0) {
+                bodyHTML += '<div class="modal-section" data-section="info"><h3>Modulinformationen</h3><div class="table-fields">';
+                
+                // Handle direct fields that might exist
+                const directFields = [
+                    { key: 'studienleistungen', label: 'Studienleistungen' },
+                    { key: 'modulvorleistungen', label: 'Modulvorleistungen' }
+                ];
+                
+                directFields.forEach(field => {
+                    if (module[field.key]) {
+                        let value = Array.isArray(module[field.key]) ? module[field.key].join(' - ') : module[field.key];
+                        
+                        if (Array.isArray(module[field.key])) {
+                            value = '<ul class="field-list">' + 
+                                   module[field.key].map(item => `<li>${item}</li>`).join('') + 
+                                   '</ul>';
+                        }
+                        
+                        bodyHTML += `
+                            <div class="table-field table-field-label">${field.label}</div>
+                            <div class="table-field table-field-value">${value}</div>
+                        `;
+                    }
+                });
+                
+                bodyHTML += '</div></div>';
+            }
+
+            // References
+            if (module.references && module.references.length > 0) {
+                bodyHTML += `
+                    <div class="modal-section" data-section="references">
+                        <h3>Literaturangaben</h3>
+                        <ul class="references-list">
+                            ${module.references.map(ref => `<li>${ref}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            modalBody.innerHTML = bodyHTML;
+            modal.style.display = 'block';
+
+            // Restore section if set
+            if (currentSection) {
+                const section = modalBody.querySelector(`.modal-section[data-section="${currentSection}"]`);
+                if (section) section.scrollIntoView({behavior: 'smooth', block: 'start'});
+            }
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            loadModules();
+
+            // Filter buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    const filter = this.dataset.filter;
+                    
+                    // Remove active class from all buttons in the same category
+                    document.querySelectorAll(`[data-category="${category}"]`).forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Update current filters
+                    currentFilters[category] = filter;
+                    displayModules();
+                });
+            });
+
+            // Modal close
+            document.querySelector('.close').addEventListener('click', function() {
+                document.getElementById('moduleModal').style.display = 'none';
+            });
+
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                const modal = document.getElementById('moduleModal');
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+
+            document.addEventListener('keydown', function(event) {
+                const modal = document.getElementById('moduleModal');
+                if (modal.style.display === 'block' && showModuleDetails.filteredModules && currentModalIndex !== null) {
+                    // Save current section in view
+                    const modalBody = document.getElementById('modal-body');
+                    let foundSection = null;
+                    let minDist = Infinity;
+                    const sections = Array.from(modalBody.querySelectorAll('.modal-section'));
+                    for (const section of sections) {
+                        const rect = section.getBoundingClientRect();
+                        const dist = Math.abs(rect.top - 100);
+                        if (dist < minDist) {
+                            minDist = dist;
+                            foundSection = section.getAttribute('data-section');
+                        }
+                    }
+                    if (foundSection) currentSection = foundSection;
+                    if (event.key === 'ArrowRight') {
+                        if (currentModalIndex < showModuleDetails.filteredModules.length - 1) {
+                            showModuleDetails(showModuleDetails.filteredModules[currentModalIndex + 1], currentModalIndex + 1, showModuleDetails.filteredModules);
+                        }
+                    } else if (event.key === 'ArrowLeft') {
+                        if (currentModalIndex > 0) {
+                            showModuleDetails(showModuleDetails.filteredModules[currentModalIndex - 1], currentModalIndex - 1, showModuleDetails.filteredModules);
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

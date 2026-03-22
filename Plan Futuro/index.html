@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Futuro</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(160deg, #e8eaf6 0%, #f3e5f5 30%, #e0f2f1 60%, #fff8e1 100%);
+            min-height: 100vh;
+        }
+
+        .top-bar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            color: white;
+            padding: 36px 20px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .top-bar::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle at 30% 70%, rgba(255,255,255,0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 30%, rgba(255,255,255,0.06) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .top-bar h1 {
+            font-size: 2.2em;
+            font-weight: 300;
+            letter-spacing: 2px;
+            position: relative;
+        }
+
+        .top-bar p {
+            font-size: 0.9em;
+            opacity: 0.85;
+            margin-top: 6px;
+            position: relative;
+            font-weight: 300;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            padding: 18px 20px;
+            background: white;
+            border-bottom: 1px solid #e9ecef;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .stat-item { text-align: center; }
+
+        .stat-number {
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        .stat-label {
+            color: #999;
+            font-size: 0.7em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .stat-item:nth-child(1) .stat-number { color: #667eea; }
+        .stat-item:nth-child(2) .stat-number { color: #764ba2; }
+        .stat-item:nth-child(3) .stat-number { color: #f093fb; }
+
+        .grid {
+            padding: 24px;
+            columns: 3;
+            column-gap: 18px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            transition: box-shadow 0.3s, transform 0.3s;
+            break-inside: avoid;
+            margin-bottom: 18px;
+            border: 1px solid rgba(0,0,0,0.04);
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+        }
+
+        .card-head {
+            padding: 16px 18px 12px;
+            position: relative;
+        }
+
+        .card-head h3 {
+            font-size: 1em;
+            font-weight: 700;
+        }
+
+        .card-head p {
+            font-size: 0.72em;
+            margin-top: 3px;
+            opacity: 0.6;
+        }
+
+        .card-body { padding: 0 18px 16px; }
+
+        .prog {
+            padding: 12px 14px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            border-left: 4px solid;
+            position: relative;
+        }
+
+        .prog:last-child { margin-bottom: 0; }
+
+        .prog h4 {
+            font-size: 0.84em;
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .prog p {
+            font-size: 0.7em;
+            color: #999;
+            margin-bottom: 8px;
+        }
+
+        .links { display: flex; gap: 6px; flex-wrap: wrap; }
+
+        .links a {
+            color: white;
+            padding: 4px 11px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 0.68em;
+            font-weight: 600;
+            transition: all 0.2s;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .links a:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,0.15); }
+
+        .links a.green { background: #27ae60; }
+        .links a.green:hover { background: #1e8449; }
+        .links a.orange { background: #e67e22; }
+        .links a.orange:hover { background: #d35400; }
+        .links a.purple { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .links a.purple:hover { background: linear-gradient(135deg, #5a6fd6, #6a4292); }
+
+        /* ── FU Berlin ── */
+        .card.fub .card-head {
+            background: linear-gradient(135deg, rgba(231,76,60,0.08) 0%, rgba(231,76,60,0.02) 100%);
+        }
+        .card.fub .card-head h3 { color: #c0392b; }
+        .card.fub .prog { border-left-color: #e74c3c; background: linear-gradient(90deg, rgba(231,76,60,0.04), transparent); }
+        .card.fub .links a:not(.green):not(.orange) { background: #e74c3c; }
+
+        /* ── Weitere Programme ── */
+        .card.weitere .card-head {
+            background: linear-gradient(135deg, rgba(100,116,139,0.12) 0%, rgba(100,116,139,0.03) 100%);
+        }
+        .card.weitere .card-head h3 { color: #475569; }
+        .card.weitere .prog { border-left-color: #64748b; background: linear-gradient(90deg, rgba(100,116,139,0.06), transparent); }
+        .card.weitere .links a:not(.green):not(.orange) { background: #64748b; }
+
+        /* ── Uni Leipzig ── */
+        .card.uni-leipzig .card-head {
+            background: linear-gradient(135deg, rgba(155,89,182,0.08) 0%, rgba(155,89,182,0.02) 100%);
+        }
+        .card.uni-leipzig .card-head h3 { color: #7d3c98; }
+        .card.uni-leipzig .prog { border-left-color: #9b59b6; background: linear-gradient(90deg, rgba(155,89,182,0.04), transparent); }
+        .card.uni-leipzig .links a:not(.green):not(.orange) { background: #9b59b6; }
+
+        /* ── LMU München ── */
+        .card.lmu .card-head {
+            background: linear-gradient(135deg, rgba(243,156,18,0.08) 0%, rgba(243,156,18,0.02) 100%);
+        }
+        .card.lmu .card-head h3 { color: #d68910; }
+        .card.lmu .prog { border-left-color: #f39c12; background: linear-gradient(90deg, rgba(243,156,18,0.04), transparent); }
+        .card.lmu .links a:not(.green):not(.orange) { background: #f39c12; }
+
+        /* ── Uni Bonn ── */
+        .card.uni-bonn .card-head {
+            background: linear-gradient(135deg, rgba(230,126,34,0.08) 0%, rgba(230,126,34,0.02) 100%);
+        }
+        .card.uni-bonn .card-head h3 { color: #ca6f1e; }
+        .card.uni-bonn .prog { border-left-color: #e67e22; background: linear-gradient(90deg, rgba(230,126,34,0.04), transparent); }
+        .card.uni-bonn .links a:not(.green):not(.orange) { background: #e67e22; }
+
+        /* ── Planes (PDI Leipzig) ── */
+        .card.planes .card-head {
+            background: linear-gradient(135deg, rgba(22,160,133,0.12) 0%, rgba(26,188,156,0.04) 100%);
+        }
+        .card.planes .card-head h3 { color: #0d7377; }
+        .card.planes .prog { border-left-color: #16a085; background: linear-gradient(90deg, rgba(22,160,133,0.06), transparent); }
+        .card.planes .links a:not(.green):not(.orange) { background: linear-gradient(135deg, #16a085, #1abc9c); }
+
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.75em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin-top: 8px;
+        }
+
+        /* ── Instituciones asociadas ── */
+        .institutions {
+            max-width: 1100px;
+            margin: 0 auto 12px;
+            padding: 10px 24px 4px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            font-size: 0.8em;
+            color: #555;
+        }
+
+        .institutions-label {
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #666;
+            margin-right: 4px;
+        }
+
+        .institutions a {
+            text-decoration: none;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.78em;
+            font-weight: 600;
+            color: #fff;
+            background: #9b59b6;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+            transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+        }
+
+        .institutions a:hover {
+            background: #8e44ad;
+            transform: translateY(-1px);
+            box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+        }
+
+        @media (max-width: 800px) {
+            .grid { columns: 2; }
+        }
+
+        @media (max-width: 520px) {
+            .grid { columns: 1; }
+            .stats { gap: 20px; }
+            .top-bar h1 { font-size: 1.6em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <h1>Plan Futuro</h1>
+        <p>Hub de Programas Universitarios en Alemania</p>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-number" id="total-universities">0</div>
+            <div class="stat-label">Universidades</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" id="total-programs">0</div>
+            <div class="stat-label">Programas</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" id="total-pages">0</div>
+            <div class="stat-label">Páginas</div>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card fub">
+            <div class="card-head">
+                <h3>Freie Universität Berlin</h3>
+                <p>Universidad pública de investigación</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>Planetary Sciences and Space Exploration</h4>
+                    <p>Maestría en ciencias planetarias</p>
+                    <div class="links">
+                        <a href="FUBerlin/planetary-science-space-exploration/info.html" class="purple">Info</a>
+                        <a href="FUBerlin/planetary-science-space-exploration/modulos.html">Módulos</a>
+                        <a href="https://www.fu-berlin.de/studium/studienangebot/master/planetary-sciences-space-exploration/index.html" target="_blank">Oficial</a>
+                        <a href="FUBerlin/planetary-science-space-exploration/ab312022.pdf" target="_blank">PDF</a>
+                        <a href="FUBerlin/planetary-science-space-exploration/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card weitere">
+            <div class="card-head">
+                <h3>Weitere Programme</h3>
+                <p>Sonstige Bachelor- und Masterstudiengänge</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>B.Sc. Biologie</h4>
+                    <p>Biología - Bachelor of Science (Universität Leipzig)</p>
+                    <div class="links">
+                        <a href="UniLeipzig/biologie-bachelor/modulos.html">Módulos</a>
+                        <a href="https://www.uni-leipzig.de/studium/vor-dem-studium/studienangebot/studiengang/course/show/biologie-b-sc" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/biologie-bachelor/Bs. Biologie.pdf" target="_blank">PDF</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>Angewandte Geowissenschaften</h4>
+                    <p>Ciencias Geológicas Aplicadas - Bachelor (MLU Halle)</p>
+                    <div class="links">
+                        <a href="MLUHalle/angewandte-geowissenschaften/modulos.html">Módulos</a>
+                        <a href="https://studienangebot.uni-halle.de/angewandte-geowissenschaften-bachelor-180" target="_blank">Oficial</a>
+                        <a href="MLUHalle/angewandte-geowissenschaften/MH_13448_aktuell.pdf" target="_blank">PDF</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>B.Sc. Mathematik</h4>
+                    <p>Matemáticas - Bachelor of Science (Universität Leipzig)</p>
+                    <div class="links">
+                        <a href="UniLeipzig/Mathematik%20bachelor/modulos.html">Módulos</a>
+                        <a href="https://www.uni-leipzig.de/math/institut/studium/studiengaenge/bachelor-mathematik" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/Mathematik%20bachelor/10_bsc_mathematik_Modulbeschreibung.pdf" target="_blank">PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card uni-leipzig">
+            <div class="card-head">
+                <h3>Universität Leipzig</h3>
+                <p>Universidad de Leipzig</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>Physics IPSP Honours</h4>
+                    <p>Física - Bachelor (8 semestres)</p>
+                    <div class="links">
+                        <a href="UniLeipzig/physics-ipsp-honorous/info.html" class="purple">Info</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/modulos.html">Módulos</a>
+                        <a href="https://www.physes.uni-leipzig.de/studium/studienangebot/bachelor-international-physics-studies-program-honours" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/220915_BSc-IPSP_Honours-4years_module-descriptions.pdf" target="_blank">PDF</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>Physics IPSP Master</h4>
+                    <p>Física IPSP - Master</p>
+                    <div class="links">
+                        <a href="UniLeipzig/physics-ipsp-master/info.html" class="purple">Info</a>
+                        <a href="UniLeipzig/physics-ipsp-master/modulos.html">Módulos</a>
+                        <a href="https://www.physes.uni-leipzig.de/studium/studienangebot/master-international-physics-studies-program" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/physics-ipsp-master/IPSP Modulbeschreibung 1 Jahr.pdf" target="_blank">PDF</a>
+                        <a href="UniLeipzig/physics-ipsp-master/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>B.Sc. Informatik</h4>
+                    <p>Informática - Bachelor of Science (6 semestres)</p>
+                    <div class="links">
+                        <a href="UniLeipzig/informatik-bachelor/info.html" class="purple">Info</a>
+                        <a href="UniLeipzig/informatik-bachelor/modulos.html">Módulos</a>
+                        <a href="https://www.mathcs.uni-leipzig.de/en/computer-science/study/bachelor-computer-science" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/informatik-bachelor/BsInfoMod.pdf" target="_blank">PDF</a>
+                        <a href="UniLeipzig/informatik-bachelor/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>M.Sc. Bioinformatik</h4>
+                    <p>Bioinformática - Master of Science (4 semestres)</p>
+                    <div class="links">
+                        <a href="UniLeipzig/bioinformatik-master/info.html" class="purple">Info</a>
+                        <a href="UniLeipzig/bioinformatik-master/modulos.html">Módulos</a>
+                        <a href="https://www.mathcs.uni-leipzig.de/en/computer-science/study/bioinformatics" target="_blank">Oficial</a>
+                        <a href="UniLeipzig/bioinformatik-master/MsBioinfomod.pdf" target="_blank">PDF</a>
+                        <a href="UniLeipzig/bioinformatik-master/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card lmu">
+            <div class="card-head">
+                <h3>LMU München</h3>
+                <p>Ludwig-Maximilians-Universität München</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>MSc Astrophysik</h4>
+                    <p>Master of Science in Astrophysics</p>
+                    <div class="links">
+                        <a href="LMU/Master Astrophysics/info.html" class="purple">Info</a>
+                        <a href="LMU/Master Astrophysics/modulos.html">Módulos</a>
+                        <a href="https://www.physik.lmu.de/en/studies/study-programs/msc-astrophysics/" target="_blank">Oficial</a>
+                        <a href="https://cms-cdn.lmu.de/media/17-physik/17_mhdb_msc_astrophysics_120_ects_psto_22_06_2023.pdf" target="_blank" class="orange">PDF</a>
+                        <a href="LMU/Master Astrophysics/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card uni-bonn">
+            <div class="card-head">
+                <h3>Universität Bonn</h3>
+                <p>Rheinische Friedrich-Wilhelms-Universität</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>MSc Astrophysik</h4>
+                    <p>Master of Science in Astrophysics</p>
+                    <div class="links">
+                        <a href="Universität Bonn/MSc Astrophysik/info.html" class="purple">Info</a>
+                        <a href="Universität Bonn/MSc Astrophysik/modulos.html">Módulos</a>
+                        <a href="https://www.physik-astro.uni-bonn.de/en/studying/degree-programs/master-of-science-in-astrophysics" target="_blank">Oficial</a>
+                        <a href="https://web3.physik.uni-bonn.de/mhb/mhb.php?stg=MSASTRO2" target="_blank" class="orange">PDF</a>
+                        <a href="Universität Bonn/MSc Astrophysik/planificador.html" class="green">Planificador</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card planes">
+            <div class="card-head">
+                <h3>Planes</h3>
+                <p>Rutas IPSP · PDI Leipzig (Biofísica)</p>
+            </div>
+            <div class="card-body">
+                <div class="prog">
+                    <h4>Plan Ångström</h4>
+                    <p>Grupo Seidel — Biofísica molecular, pinzas magnéticas, CRISPR</p>
+                    <div class="links">
+                        <a href="planes/plan-angstrom.html">Ver plan</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Seidel" class="green">Planificador BSc</a>
+                        <a href="UniLeipzig/physics-ipsp-master/planificador.html?plan=Seidel" class="green">Planificador MSc</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>Plan Metastasis</h4>
+                    <p>Grupo Mierke — Física del cáncer, AFM, mechanobiology</p>
+                    <div class="links">
+                        <a href="planes/plan-metastasis.html">Ver plan</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Mierke" class="green">Planificador BSc</a>
+                        <a href="UniLeipzig/physics-ipsp-master/planificador.html?plan=Mierke" class="green">Planificador MSc</a>
+                    </div>
+                </div>
+                <div class="prog">
+                    <h4>Plan Quimio</h4>
+                    <p>Grupo Taute — Quimiotaxis bacteriana, sistemas complejos</p>
+                    <div class="links">
+                        <a href="planes/plan-quimio.html">Ver plan</a>
+                        <a href="UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Taute" class="green">Planificador BSc</a>
+                        <a href="UniLeipzig/physics-ipsp-master/planificador.html?plan=Taute" class="green">Planificador MSc</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="institutions">
+        <span class="institutions-label">Instituciones asociadas:</span>
+        <a href="https://www.physes.uni-leipzig.de/pdi#c282098" target="_blank">PDI · Universität Leipzig</a>
+        <a href="https://www.mis.mpg.de/career/imprs/research/theoretical-physics" target="_blank">MPI MiS · Theoretical Physics (IMPRS)</a>
+        <a href="https://www.eva.mpg.de/de/index/" target="_blank">MPI Evolutionäre Anthropologie</a>
+    </div>
+
+    <div class="footer">Plan Futuro &middot; Programas Universitarios en Alemania</div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('total-universities').textContent = document.querySelectorAll('.card').length;
+            document.getElementById('total-programs').textContent = document.querySelectorAll('.prog').length;
+            document.getElementById('total-pages').textContent = document.querySelectorAll('.links a').length;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "program_info": {
+    "title": "",
+    "degree": "",
+    "university": ""
+  },
+  "modules": [
+    {
+      "code": "",
+      "title_full": "",
+      "short_title": "",
+      "table_fields": [
+        { "label": "Module type", "value": "" },
+        { "label": "Recommended for", "value": "" },
+        { "label": "Module availability", "value": "" },
+        { "label": "Module number and ECTS", "value": ["", ""] },
+        { "label": "Workload", "value": "" },
+        { "label": "Duration", "value": "" },
+        { "label": "Responsibility", "value": "" },
+        {
+          "label": "Teaching units (SWS / tutorial hours / private study hours)",
+          "value": [
+            {
+              "Typ": "",
+              "Titel": "",
+              "SWS": 0,
+              "Präsenzzeit (h)": 0,
+              "Selbststudium (h)": 0
+            }
+          ]
+        },
+        { "label": "Participation requirements", "value": "" },
+        { "label": "Usability of the module in other programmes", "value": "" },
+        { "label": "Elective guidelines", "value": "" },
+        { "label": "Entry requirements", "value": "" },
+        { "label": "Type of assessment", "value": "" },
+        { "label": "Language(s)", "value": "" },
+        { "label": "Additional information", "value": "" },
+        {
+          "label": "Examinations (duration; weighting) and pre-examination requirements",
+          "value": [
+            "",
+            ""
+          ]
+        }
+      ],
+      "objectives": [
+        ""
+      ],
+      "content": [
+        ""
+      ],
+      "references": [
+        ""
+      ]
+    }
+  ]
+} 

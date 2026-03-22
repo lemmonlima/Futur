@@ -1,0 +1,1652 @@
+{
+  "studiengang": "Master of Science Bioinformatik",
+  "universität": "Universität Leipzig",
+  "typ": "Master of Science",
+  "dauer_semester": 4,
+  "ects_gesamt": 120,
+  "module": [
+    {
+      "code": "09-202-2410",
+      "title_full": "Modellierung biologischer und molekularer Systeme",
+      "title_en": "Modelling Biological and Molecular Systems",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "09-202-2410",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (30 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Hausarbeit (4 Wochen), mit Wichtung: 2 Vorlesung \"Modellierung biologischer und molekularer Systeme\" (4SWS) Praktikum \"Modellierung biologischer und molekularer Systeme\" (2SWS) Seminar \"Modellierung biologischer und molekularer Systeme\" (1SWS)"
+        }
+      ],
+      "inhalt": "Studium verschiedener grundlegender und fortgeschrittener\nModellierungstechniken (Vorlesung). Erwerb der Fähigkeit zur Beschreibung\nbiologischer Prozesse mittels mathematischer Modelle, deren Umsetzung in\nComputeralgorithmen und Simulation.\n\nVorlesung:\nVermittlung der Grundlagen der mathematischen Behandlung dynamischer\nSysteme:\n- Lineare und nichtlineare Differenzengleichungssysteme\n- Lineare und nichtlineare gewöhnliche Differentialgleichungssysteme\n- Stochastische dynamische Modelle\n- Langzeitverhalten\n- Anpassungsprobleme\n- Simulationsmethoden\nVermittlung wesentlicher Modellierungstechniken anhand von\nAnwendungsbeispielen aus den Gebieten:\n- Populationsdynamik\n- Zellwachstum und –differenzierung\n- Pharmakokinetik und –dynamik\n- Genregulation\n- Enzymkinetik\n- Ökologische Modelle (Räuber-Beute-Systeme)\n\nSeminar und Praktikum:\n- Anwendung auf aktuelle Forschungsfragen\n\n18.September 2025\nUNIVERSITÄT LEIPZIG\n\n- Umsetzung eines Modells als praktische Übung am Computer: Erweiterung,\nImplementation und Analyse eines mathematischen Modells zu einem\nvorgegebenen biologischen System. Darstellung der Ergebnisse und Diskussion\nim Rahmen einer schriftlichen Arbeit",
+      "lehrformen": "• Vorlesung \"Modellierung biologischer und molekularer Systeme\" (4 SWS) = 60 h\nPräsenzzeit und 100 h Selbststudium = 160 h\n• Praktikum \"Modellierung biologischer und molekularer Systeme\" (2 SWS) = 30 h\nPräsenzzeit und 50 h Selbststudium = 80 h\n• Seminar \"Modellierung biologischer und molekularer Systeme\" (1 SWS) = 15 h\nPräsenzzeit und 45 h Selbststudium = 60 h"
+    },
+    {
+      "code": "09-202-2413",
+      "title_full": "Statistische Aspekte der Analyse molekularbiologischer und genetischer Daten",
+      "title_en": "Statistical Aspects of the Analysis of Molecular Biological and Genetic Data",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "09-202-2413",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 2 Referat (30 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Vorlesung \"Genetische Statistik und molekulare Datenanalyse\" (4SWS) Seminar \"Aktuelle Probleme der genetischen Statistik\" (1SWS) Übung \"Praktische Analyse hochdimensionaler Daten\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach erfolgreichem Abschluss des Moduls können die Teilnehmenden\ngrundlegende Konzepte und Prinzipien der Genetischen Statistik richtig\nanwenden. Sie verstehen Probleme molekularer Studienplanung, -durchführung,\nDatenanalyse und Interpretation. Die Teilnehmenden kennen wichtige Software-\nund Datenbankressourcen zur Analyse und Interpretation genetischer Daten und\nkönnen diese anwenden.\nDie Teilnehmenden haben sich darüber hinaus mit aktuellen Problemen im\nBereich der Analyse molekularer Daten selbstständig auseinandergesetzt.\n\n- Biologische Grundlagen\n- Statistische Grundlagen\n- Statistische Konzepte in der Genetik\n- Populationsgenetik\n- Genetische Studiendesigns und -planung\n- SNP (Single nucleotide polymorphism)-Array Technologie, Prozessierung,\nQualitätsanalyse, Analyse von Variationen der Kopienzahl (Copy-number\nvariations)\n- Genomweite Assoziationsstudien (GWAS) und weitergehende Analysen (z.B. X-\nChromosom, Seltene Varianten, Scoring-Methoden, Imputation, Berücksichtigung\nvon Populationsstrukturen, Metaanalysen, Interaktionsanalyse)\n- Genomische Annotation\n- Analysewerkzeuge\n- Online-Ressourcen\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- Genexpressions-Array: Technologie, Prozessierung, Qualitätsanalyse\n- Genexpressionsassoziationsanalysen, Genset-Anreicherung\n- Metabolische Daten (Prozessierung, Analysen)\n- Quantitative Merkmalsanalysen (QTLs) mit Schwerpunkt auf Expressions- und\nMetabolom-QTLs\n- Integrative Analysen, Modelle",
+      "lehrformen": "• Vorlesung \"Genetische Statistik und molekulare Datenanalyse\" (4 SWS) = 60 h\nPräsenzzeit und 90 h Selbststudium = 150 h\n• Seminar \"Aktuelle Probleme der genetischen Statistik\" (1 SWS) = 15 h\nPräsenzzeit und 60 h Selbststudium = 75 h\n• Übung \"Praktische Analyse hochdimensionaler Daten\" (1 SWS) = 15 h\nPräsenzzeit und 60 h Selbststudium = 75 h"
+    },
+    {
+      "code": "09-INF-BI201",
+      "title_full": "Computergestützte Wirkstoffentwicklung - großes Modul",
+      "title_en": "Computer-Aided Drug Discovery",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "09-INF-BI201",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Präsentation mit schriftlicher Ausarbeitung (Praktikumsbericht), Bearbeitungszeit: 3 Wochen Vorlesung \"Computergestützte Wirkstoffentwicklung\" (2SWS) Seminar \"Computergestützte Wirkstoffentwicklung\" (1SWS) Praktikum \"Computergestützte Wirkstoffentwicklung\" (6SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage\n- grundlegende Begriffe aus der Vorlesung zu definieren und zu erklären\n- ausgewählte Verfahren und Algorithmen des virtuellen Wirkstoff-Screenings und\nWirkstoff-Designs zu beschreiben und zu analysieren\n- algorithmische Lösungsansätze zu erklären und diese selbstständig auf\nProblemstellungen anzuwenden\n- Aufgabenstellungen praktisch in Form eines Software-basierten Verfahrens zu\nlösen.\n\nArten von virtuellen Wirkstoffbibliotheken (Fragment-basiert, Reaktions-basiert\nu.a.). Kodierung von chemischen Molekülen und Reaktionen. Molekül-\nDeskriptoren und ihre Verwendung für die Modellierung von Struktur-Aktivitäts-\nBeziehungen (QSAR). Algorithmen des Liganden- und Rezeptor-basierten\nvirtuellen Screenings (Methoden des Maschinellen Lernens, Liganden-Docking\nu.a.). Bedeutung und Anwendung von Pharmakophormodellen im virtuellen\nScreening. Modellierung von Rezeptor-Ligand-Interaktionen (Scoring Funktionen,\nMoleküldynamik, u.a.). Die Vorlesungsinhalte werden durch das Seminar, in dem\naktuelle Forschungsarbeiten aus der computergestützten Wirkstoffentwicklung\ndiskutiert werden, und durch das Praktikum, in dem praktische Fähigkeiten mit\nSoftware-basierten Verfahren der Wirkstoffentwicklung erprobt werden, vertieft.",
+      "lehrformen": "• Vorlesung \"Computergestützte Wirkstoffentwicklung\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h\n• Seminar \"Computergestützte Wirkstoffentwicklung\" (1 SWS) = 15 h Präsenzzeit\nund 30 h Selbststudium = 45 h\n• Praktikum \"Computergestützte Wirkstoffentwicklung\" (6 SWS) = 90 h Präsenzzeit\nund 90 h Selbststudium = 180 h"
+    },
+    {
+      "code": "10-201-2106",
+      "title_full": "Internetanwendungen",
+      "title_en": "Internet Applications",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2106",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Internetanwendungen\" (2SWS) Übung \"Internetanwendungen\" (1SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "• Kernmodul der Technischen, Angewandten oder Praktischen Informatik im B.Sc.\nInformatik\n• Lehramt Informatiknities\n• M.Sc. Bioinformatik\n• M.Sc. Wirtschaftsinformatik\n\nNach der aktiven Teilnahme am Modul \"Internetanwendungen\" sind die\nStudierenden in der Lage, die Funktionsweise von Anwendungen und Protokollen,\nmit denen sie teilweise täglich umgehen (HTTP, SMTP, DNS, FTP, P2P\nNetzwerken), zu erklären. Sie können Anforderungen der Anwendungen an die\nProtokolle der Anwendungs- und Transportschicht des TCP/IP Protokoll-Stacks\nidentifizieren (z.B. Bandbreite, Fehlerkorrektur) und diese begründen. Die\nStudierenden sind weiterhin in der Lage, Verfahren sozialer Netzwerke sowie\nderen technischen Herausforderungen umfassend zu erläutern. Die Studierenden\nkönnen Fragestellungen und Rechenaufgaben zu den in der Vorlesung und Übung\nbehandelten mathematischen Formeln und Verfahren selbstständig beantworten\nbzw. lösen.\n\nWesentliche Inhalte sind:\n- Einführung in Internetanwendungen\n- Anwendungsschicht\n- Sicherheit in Rechnernetzen\n- Grundlagen Sozialer Netzwerke\n- Marketingstrategien, Konsumenten und Communities sowie Metriken und\nBewertung für Soziale Netzwerke",
+      "lehrformen": "• Vorlesung \"Internetanwendungen\" (2 SWS) = 30 h Präsenzzeit und 75 h\nSelbststudium = 105 h\n• Übung \"Internetanwendungen\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h"
+    },
+    {
+      "code": "10-201-2107",
+      "title_full": "Rechnernetze",
+      "title_en": "Computer Networks",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2107",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Rechnernetze\" (2SWS) Übung \"Rechnernetze\" (1SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "• Kernmodul der Technischen, Angewandten oder Praktischen Informatik im B.Sc.\nInformatik\n• Lehramt Informatik\n• M.Sc. Bioinformatik\n• M.Sc. Wirtschaftsinformatik\n\nNach der aktiven Teilnahme am Modul \"Rechnernetze\" sind die Studierenden in\nder Lage, die Aufgaben der einzelnen Schichten des TCP / IP Protokoll-Stacks zu\nerläutern und die wichtigsten Protokolle detailliert zu erklären. Sie können die\nabstrakten Mechanismen (z.B. Überlastkontrolle, Flusskontrolle, sicherer\nDatentransport in Netzen mit Datenverlust) praktisch an Anwendungsbeispielen\nnachvollziehen. Die Studierenden sind in der Lage, Fragestellungen und\nRechenaufgaben zu den in der Vorlesung und Übung behandelten\nmathematischen Formeln und Verfahren selbstständig zu beantworten bzw. zu\nlösen.\n\nWesentliche Inhalte sind:\n- Transportschicht\n- Internetschicht\n- Sicherungsschicht\n- Drahtlose und mobile Netze\n- Multimedia-Kommunikation",
+      "lehrformen": "• Vorlesung \"Rechnernetze\" (2 SWS) = 30 h Präsenzzeit und 75 h Selbststudium =\n105 h\n• Übung \"Rechnernetze\" (1 SWS) = 15 h Präsenzzeit und 30 h Selbststudium = 45\nh"
+    },
+    {
+      "code": "10-201-2219S",
+      "title_full": "Grundlagen der Parallelverarbeitung (S)",
+      "title_en": "Foundations of Parallel Processing (S)",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2219S",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Referat (45 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Vorlesung \"Grundlagen der Parallelverarbeitung\" (2SWS) Seminar \"Grundlagen der Parallelverarbeitung\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Grundlagen der Parallelverarbeitung (V)\"\nsind die Studierenden in Lage:\n- grundlegende Begriffe und Konzepte der Parallelverarbeitung zu formulieren und\n zu erklären,\n- grundlegende parallele algorithmische Verfahren und Rechnermodelle (u.a.\nSortieralgorithmen, Hardware- Addition) zu analysieren und zu vergleichen und\n- für grundlegende algorithmische Probleme selbständig parallele\nLösungsverfahren zu entwerfen.\n\nStudierende wählen die grundlegende Vorlesung \"Parallele Algorithmen\" und eine\n weiterführende Vorlesung.\n- Vorlesung \"Parallele Algorithmen\": Grundlegende Konzepte und\nBewertungskriterien für parallele Algorithmen, PRAM-Modell, Parallele\nAlgorithmen für grundlegende Probleme wie Sortieren oder Mergen, Grundlagen\nvon Hardware Algorithmen.\nWeiterführende Vorlesungen\n- Vorlesung \"Parallele Berechnungsmodelle\": Grundlegender Aufbau von\nParallelrechnern, Einführung in realistische Parallelrechnermodelle, Varianten des\n BSP-Modells, Varianten des LogP-Modells ́, Auswirkungen der Modelle auf den\nEntwurf von Algorithmen, Algorithmische Lösung von Beispielproblemen.\n- Vorlesung \"Rekonfigurierbare Rechensysteme\": Einsatzbereiche\nrekonfigurierbarer Rechensysteme, Typen rekonfigurierbarer Rechensysteme,\nAufbau von Field Programmable Gate Arrays (FPGAs), Theoretische Konzepte der\n Rekonfigurierbarkeit, Grundlegende Algorithmen zu dynamischer Rekonfiguration\nIn unregelmäßigen Abständen wird die grundlegende Vorlesung durch die\nfolgende Vorlesung ersetzt:\n- \"Entwurf und Implementierung paralleler Algorithmen\": Parallele Plattformen,\nEntwurfsprinzipien, Analytische Modellierung, Parallele Programmierung für\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nnachrichtengekoppelte und speichergekoppelte Parallelrechner,\nMatrixmultiplikation, Sortieren, Graphenalgorithmen, Diskrete Optimierung,\nDynamische Programmierung.",
+      "lehrformen": "• Vorlesung \"Grundlagen der Parallelverarbeitung\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h\n• Vorlesung mit seminaristischem Anteil \"Grundlagen der Parallelverarbeitung 2\" (2\nSWS) = 30 h Präsenzzeit und 45 h Selbststudium = 75 h"
+    },
+    {
+      "code": "10-201-2219V",
+      "title_full": "Grundlagen der Parallelverarbeitung (V)",
+      "title_en": "Foundations of Parallel Processing (V)",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-201-2219V",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Vorlesung \"Grundlagen der Parallelverarbeitung\" (2SWS) Vorlesung mit seminaristischem Anteil \"Grundlagen der Parallelverarbeitung 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Grundlagen der Parallelverarbeitung (V)\"\nsind die Studierenden in Lage:\n- grundlegende Begriffe und Konzepte der Parallelverarbeitung zu formulieren und\n zu erklären,\n- grundlegende parallele algorithmische Verfahren und Rechnermodelle (u.a.\nSortieralgorithmen, Hardware- Addition) zu analysieren und zu vergleichen und\n- für grundlegende algorithmische Probleme selbständig parallele\nLösungsverfahren zu entwerfen.\n\nStudierende wählen die grundlegende Vorlesung \"Parallele Algorithmen\" und eine\n weiterführende Vorlesung.\n- Vorlesung \"Parallele Algorithmen\": Grundlegende Konzepte und\nBewertungskriterien für parallele Algorithmen, PRAM-Modell, Parallele\nAlgorithmen für grundlegende Probleme wie Sortieren oder Mergen, Grundlagen\nvon Hardware Algorithmen.\nWeiterführende Vorlesungen\n- Vorlesung \"Parallele Berechnungsmodelle\": Grundlegender Aufbau von\nParallelrechnern, Einführung in realistische Parallelrechnermodelle, Varianten des\n BSP-Modells, Varianten des LogP-Modells ́, Auswirkungen der Modelle auf den\nEntwurf von Algorithmen, Algorithmische Lösung von Beispielproblemen.\n- Vorlesung \"Rekonfigurierbare Rechensysteme\": Einsatzbereiche\nrekonfigurierbarer Rechensysteme, Typen rekonfigurierbarer Rechensysteme,\nAufbau von Field Programmable Gate Arrays (FPGAs), Theoretische Konzepte der\n Rekonfigurierbarkeit, Grundlegende Algorithmen zu dynamischer Rekonfiguration\nIn unregelmäßigen Abständen wird die grundlegende Vorlesung durch die\nfolgende Vorlesung ersetzt:\n- \"Entwurf und Implementierung paralleler Algorithmen\": Parallele Plattformen,\nEntwurfsprinzipien, Analytische Modellierung, Parallele Programmierung für\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nnachrichtengekoppelte und speichergekoppelte Parallelrechner,\nMatrixmultiplikation, Sortieren, Graphenalgorithmen, Diskrete Optimierung,\nDynamische Programmierung.",
+      "lehrformen": "• Vorlesung \"Grundlagen der Parallelverarbeitung\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h\n• Vorlesung mit seminaristischem Anteil \"Grundlagen der Parallelverarbeitung 2\" (2\nSWS) = 30 h Präsenzzeit und 45 h Selbststudium = 75 h"
+    },
+    {
+      "code": "10-202-2104",
+      "title_full": "Neuromorphe Informationsverarbeitung",
+      "title_en": "Neuromorphic Information Processing",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2104",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 25 Min., mit Wichtung: 1 Prüfungsvorleistung: Posterpräsentation (5 Min. Präsentation) mit schriftlicher Ausarbeitung (8 Wochen) im Seminar Vorlesung \"Neuronal Computing\" (2SWS) Vorlesung \"Neurobionische Systeme\" (2SWS) Seminar \"Spikende Neuronale Netze\" (2SWS)"
+        }
+      ],
+      "inhalt": "• Vertiefungsmodul im M.Sc. Informatik\n• Wahlpflichtmodul (Kerninformatik) im M.Sc. Bioinformatik\n• Vertiefungsmodul (Kernfach Informatik) im LA Informatik\n• Wahl-/ Wahlpflichtmodul Informatik im M.Sc. Digital Humanities\n\nNach der aktiven Teilnahme am Modul „Maschinelles Lernen mit empirischen\nDaten“ können die Studierenden\n- die Prinzipien, nach denen empirische Wissenschaften arbeiten, sowie deren\nMethoden und Arbeitsweisen nachvollziehen;\n- relevante Primärliteratur im Bereich Maschinelles Lernen sowie aus einer\nempirischen Wissenschaft finden und einordnen;\n- ein Projektexposé nach sachlichen Kriterien bewerten;\n- ein eigenes Projektexposé entwickeln und die Relevanz von Forschungsliteratur\nfür ein gegebenes Thema einschätzen:\n- einen wissenschaftlichen Vortrag nach sachlichen Kriterien bewerten;\n- eine wissenschaftliche Fragestellung im Bereich Maschinelles Lernen in\ngegebener Zeit und mit Betreuung durch einen Lehrenden selbstständig\nbearbeiten und dokumentieren.\n\nVorlesung \"Empirie und Automatisierung\"\n- Erkenntnis durch Lernen\n- Erkenntnis durch Modellbildung\n- Planung und Durchführung empirischer Studien\n- Intersubjektivität\n- Clusteranalyse und Dimensionsreduktion\n- Regression und Klassifikation\n- Statistisch motiviertes vs. neuroinspiriertes Lernen\n- Paradigmen intelligenter Systeme\n- Konstruktivistisches maschinelles Lernen\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- Algorithmische und gesellschaftliche Herausforderungen\n\nSeminar \"Forschung mit maschinellem Lernen\"\n- Recherche und Bewertung wissenschaftlicher Literatur\n- Planung von Forschungsprojekten\n- Projektbewertung mittels Peer Review\n- Entwurf eines eigenen Projektexposés\n- Präsentation eines eigenen Forschungsplans\n\nPraktikum \"Maschinelles Lernen mit empirischen Daten\"\n- Selbstständige Entwicklung und Anwendung einer Analysemethodik für einen\nempirischen Datensatz\n- Dokumentation von Analysemethodik und -ergebnissen nach wissenschaftlichen\nStandards\n- Selbstständige Bewertung der erzielten Ergebnisse\n- Wissenschaftliche Präsentation des Projekts",
+      "lehrformen": "• Vorlesung \"Empirie und Automatisierung\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Seminar \"Forschung mit maschinellem Lernen\" (2 SWS) = 30 h Präsenzzeit und\n60 h Selbststudium = 90 h\n• Praktikum \"Blockpraktikum Maschinelles Lernen mit empirischen Daten\" (2 SWS)\n= 30 h Präsenzzeit und 90 h Selbststudium = 120 h"
+    },
+    {
+      "code": "10-202-2133",
+      "title_full": "Künstliche Neuronale Netze, Deep Learning, Maschinelles Lernen und Signalverarbeitung",
+      "title_en": "Artifical Neural Networks, Deep Learning, Machine Learning and Signal Processing",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2133",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 25 Min., mit Wichtung: 1 Prüfungsvorleistung: Posterpräsentation (5 Min.) mit schriftlicher Ausarbeitung (8 Wochen) im Seminar Vorlesung \"Künstliche neuronale Netze und Maschinelles Lernen\" (2SWS) Vorlesung \"Signalverarbeitung und Deep Learning\" (2SWS) Seminar \"KI\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage\n- Aktuelle wissenschaftliche Arbeiten im Bereich des Computational Modelings in\nder Mensch-Maschine Interaktion (HCI) systematisch aufzuarbeiten und zu\nanalysieren\n- Eigene KI-basierte Modelle zur Evaluation von Nutzerschnittstellen oder zur\nModellierung des menschlichen Interaktionsverhaltens zu entwickeln\n- Eine wissenschaftliche Veröffentlichung zu verfassen, die den formellen\nAnforderungen einer internationalen Konferenz entspricht.\n\nDieses Modul bietet eine Einführung für Studierende, die ein grundlegendes, aber\nanwendbares Verständnis von computergestützten Ansätzen im Gebiet der\nMensch-Maschine Interaktion (HCI) suchen und selbst ein eigenständiges\nForschungsprojekt im Bereich der computergestützten Nutzermodellierung\ndurchführen wollen. Die initialen Vorlesungen geben einen kompakten Überblick\nüber den Forschungsbereich der Mensch-Maschine Interaktion und stellen aktuelle\n Forschungshighlights vor. Weiterhin wird den Studierenden ein Basiswissen des\nwissenschaftlichen Schreibens vermittelt. Basierend auf diesen Grundlagen\nwerden die Studierenden in Gruppen eigenständige Forschungsarbeiten\nverfassen.\nDas Modul wird mit 4-5 Vorlesungen zu den folgenden Themen eingeleitet:\n- Introduction to HCI\n- Computational Interaction and User Modeling\n- Current Research Trends in Computational Interaction\n- Scientific Writing\n\nMit diesen Vorlesungen wird den Studierenden ein grundlegendes Verständnis\nvermittelt, welche Bedeutung die Nutzermodellierung für den Bereich der\nMensch-Maschine Interaktion hat, wo die Potenziale von computergestützten\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nModellen liegen und wie wissenschaftliche Arbeiten verfasst werden.\n\n- Lehrsprache: Englisch oder Deutsch\n- Prüfungssprache: Englisch\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Vorlesung \"Computational Interaction and User Modeling\" (1 SWS) = 15 h\nPräsenzzeit und 30 h Selbststudium = 45 h\n• Seminar \"Computational Interaction and User Modeling\" (1 SWS) = 15 h\nPräsenzzeit und 90 h Selbststudium = 105 h"
+    },
+    {
+      "code": "10-202-2135",
+      "title_full": "Maschinelles Lernen mit empirischen Daten",
+      "title_en": "Machine Learning with Empirical Data",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2135",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Projektarbeit: Präsentation (30 Min.) mit schriftlicher Ausarbeitung (2 Wochen), mit Wichtung: 1 Vorlesung \"Empirie und Automatisierung\" (2SWS) Seminar \"Forschung mit maschinellem Lernen\" (2SWS) Praktikum \"Blockpraktikum Maschinelles Lernen mit empirischen Daten\" (2SWS)"
+        }
+      ],
+      "inhalt": "• Vertiefungsmodul im M.Sc. Informatik\n• Wahlpflichtmodul (Kerninformatik) im M.Sc. Bioinformatik\n• Vertiefungsmodul (Kernfach Informatik) im LA Informatik\n• Wahl-/ Wahlpflichtmodul Informatik im M.Sc. Digital Humanities\n\nNach der aktiven Teilnahme am Modul „Maschinelles Lernen mit empirischen\nDaten“ können die Studierenden\n- die Prinzipien, nach denen empirische Wissenschaften arbeiten, sowie deren\nMethoden und Arbeitsweisen nachvollziehen;\n- relevante Primärliteratur im Bereich Maschinelles Lernen sowie aus einer\nempirischen Wissenschaft finden und einordnen;\n- ein Projektexposé nach sachlichen Kriterien bewerten;\n- ein eigenes Projektexposé entwickeln und die Relevanz von Forschungsliteratur\nfür ein gegebenes Thema einschätzen:\n- einen wissenschaftlichen Vortrag nach sachlichen Kriterien bewerten;\n- eine wissenschaftliche Fragestellung im Bereich Maschinelles Lernen in\ngegebener Zeit und mit Betreuung durch einen Lehrenden selbstständig\nbearbeiten und dokumentieren.\n\nVorlesung \"Empirie und Automatisierung\"\n- Erkenntnis durch Lernen\n- Erkenntnis durch Modellbildung\n- Planung und Durchführung empirischer Studien\n- Intersubjektivität\n- Clusteranalyse und Dimensionsreduktion\n- Regression und Klassifikation\n- Statistisch motiviertes vs. neuroinspiriertes Lernen\n- Paradigmen intelligenter Systeme\n- Konstruktivistisches maschinelles Lernen\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- Algorithmische und gesellschaftliche Herausforderungen\n\nSeminar \"Forschung mit maschinellem Lernen\"\n- Recherche und Bewertung wissenschaftlicher Literatur\n- Planung von Forschungsprojekten\n- Projektbewertung mittels Peer Review\n- Entwurf eines eigenen Projektexposés\n- Präsentation eines eigenen Forschungsplans\n\nPraktikum \"Maschinelles Lernen mit empirischen Daten\"\n- Selbstständige Entwicklung und Anwendung einer Analysemethodik für einen\nempirischen Datensatz\n- Dokumentation von Analysemethodik und -ergebnissen nach wissenschaftlichen\nStandards\n- Selbstständige Bewertung der erzielten Ergebnisse\n- Wissenschaftliche Präsentation des Projekts",
+      "lehrformen": "• Vorlesung \"Empirie und Automatisierung\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Seminar \"Forschung mit maschinellem Lernen\" (2 SWS) = 30 h Präsenzzeit und\n60 h Selbststudium = 90 h\n• Praktikum \"Blockpraktikum Maschinelles Lernen mit empirischen Daten\" (2 SWS)\n= 30 h Präsenzzeit und 90 h Selbststudium = 120 h"
+    },
+    {
+      "code": "10-202-2137",
+      "title_full": "KI und Ethik",
+      "title_en": "AI and Ethics",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2137",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Referat (25 Min.) mit schriftlicher Ausarbeitung (8 Wochen), mit Wichtung: 1 Seminar \"AI and Ethics\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "ziele": "• M.Sc. Informatik: Seminarmodul\n• M.Sc. Bioinformatik\n• M.Sc. Medizininformatik\n• M.Sc. Data Science: Ergänzungsbereich\n\nNach der aktiven Teilnahme am Modul sind die Studierenden in der Lage\n- Einen wissenschaftlichen Text zur KI und Ethik zu analysieren, in eigenen\nWorten darstellen,\n- Inhalte aus solchen Texten geeignet aufbereitet darstellen\n- Fragestellung zu bearbeiten und zu diskutieren,\n- Eine wissenschaftliche Veröffentlichung zu verfassen, die den formellen\nAnforderungen einer Konferenz entspricht.",
+      "inhalt": "Selbständige Bearbeitung einer aktuellen Forschungsarbeit zur KI und Ethik und\nVortrag darüber.\n\n- Lehrsprache: English oder Deutsch\n- Prüfungssprache: English oder Deutsch\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n(Vorlesungsverzeichnis) oder zu Beginn der Veranstaltung durch den\nDozenten/die Dozentin.",
+      "lehrformen": "• Seminar \"AI and Ethics\" (2 SWS) = 30 h Präsenzzeit und 120 h Selbststudium =\n150 h"
+    },
+    {
+      "code": "10-202-2141",
+      "title_full": "Funktionale Modellierung natürlicher und künstlicher neuronaler Netzwerke",
+      "title_en": "Functional Modelling of Natural and Artificial Neural Networks",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2141",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Projektarbeit, mit Wichtung: 1 Seminar \"Funktionale Modellierung natürlicher und künstlicher neuronaler Netzwerke\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage:\n- selbstständig Literatur zum Thema zu recherchieren, zu interpretieren und zu\nbewerten,\n- fachübergreifende Begriffe zum Thema „natürliche und künstliche neuronale\nNetzwerke“ aus verschiedenen Forschungsbereichen in Beziehung zu setzten,\n- in interdisziplinären Studierenden-Gruppen eine gemeinsame wissenschaftliche\nFragestellung zu bearbeiten sowie\n- Fachvorträge halten zu können.\n\n(1) Neurobiologische und neurokognitive Modelle\n(2) natürliche und künstliche Neuronale Netzwerke\n(3) Algorithmen und Frameworks zur Modellierung und Analyse von Netzwerken",
+      "lehrformen": "• Seminar \"Funktionale Modellierung natürlicher und künstlicher neuronaler\nNetzwerke\" (2 SWS) = 30 h Präsenzzeit und 120 h Selbststudium = 150 h"
+    },
+    {
+      "code": "10-202-2201",
+      "title_full": "Wissenschaftliche Visualisierung",
+      "title_en": "Scientific Visualization",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2201",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (Präsentation (30 Min) mit schriftlicher Ausarbeitung) im Praktikum, Bearbeitungszeit (8 Wochen) Vorlesung \"Wissenschaftliche Visualisierung\" (4SWS) Praktikum \"Wissenschaftliche Visualisierung\" (4SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Vertiefungsmodul Wissenschaftliche\nVisualisierung können die Studierenden alle Grundkonzepte der\nwissenschaftlichen Visualisierung skizzieren. Die Studierenden können beurteilen,\nwelches wissenschaftliche Visualisierungsverfahren der für eine bestimmte\nAufgabe am besten geeignete Ansatz ist. Die Studierenden können grundlegende\nVerfahren der wissenschaftlichen Visualisierung in Programmen selbständig\nimplementieren.\n\nDas Modul umfasst eine Vorlesung und ein Praktikum, die beide zu belegen sind.\nDie wissenschaftliche Visualisierung beschäftigt sich mit der Nutzung der\nComputergrafik zur Generierung von Bildern und Animationen, die einer\nverbesserten Auswertung von Experimenten und Simulationen durch den\nMenschen dienen. Sie gehört in vielen Disziplinen zu den grundlegenden\nTechniken der Datenauswertung. Die Vorlesung behandelt vor allem Prinzipien,\nMethoden und erfolgreiche Beispiele zur Visualisierung von Felddaten, wie sie bei\nSimulationen und Messungen in Physik, Chemie, Meteorologie und den\nIngenieurwissenschaften, aber auch der Medizin auftreten. Ferner werden Aspekte\ndes Entwurfs von Visualisierungssystemen behandelt. Themen sind u. a.\nDatenpräsentation, Grundlagen aus Theorie und Anwendungsdomänen, direkte\nVisualisierung, geometrische Visualisierung, Direct Volume Rendering,\ntopologische Visualisierung, struktur- und merkmalsorientierte Visualisierung,\nVisualisierungssysteme.\nDas Praktikum dient der eigenständigen Umsetzung von Verfahren aus der\nVorlesung und aktuellen Publikationen, wobei auch Erfahrungen zur Entwicklung\nganzer Visualisierungssysteme gewonnen werden.\n\n18. September 2025\nUNIVERSITÄT LEIPZIG",
+      "lehrformen": "• Vorlesung \"Wissenschaftliche Visualisierung\" (4 SWS) = 60 h Präsenzzeit und\n120 h Selbststudium = 180 h\n• Praktikum \"Wissenschaftliche Visualisierung\" (4 SWS) = 60 h Präsenzzeit und 60\nh Selbststudium = 120 h"
+    },
+    {
+      "code": "10-202-2205",
+      "title_full": "Graphen und biologische Netze",
+      "title_en": "Graphs and Biological Nets",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2205",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: • Referat (30 Min.) im Seminar, • Praktikumsleistung als schriftliche Ausarbeitung im Praktikum, Bearbeitungszeit 8 Wochen Vorlesung \"Einführungsvorlesung Graphentheorie\" (2SWS) Vorlesung \"Aktuelle Forschungsthemen aus dem Bereich Graphen und biologische Netze\" (1SWS) Seminar \"Seminar zur Spezialvorlesung\" (1SWS) Praktikum \"Praktikum\" (3SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Graphen und Biologische Netze\" sind die\nStudierenden in der Lage:\n- grundlegende Begriffe und Konzepte der Graphentheorie zu formulieren und zu\nerklären,\n- biologische Fragestellungen als graphentheoretische Probleme zu modellieren\nund mithilfe geeigneter algorithmischer Ansätze zu lösen und\n- die Ergebnisse im Kontext der biologischen Fragestellung zu interpretieren und\nkritisch zu diskutieren.\n\nGrundvorlesung:\n- Grundlegende Eigenschaften von Graphen: Zusammenhang, Planarität, Kreise,\nFärbungen\n- Zufallsgraphen\n\nSpezialvorlesung/ Seminar: aktuelle Forschungsthemen, z.B.\n- Metabolische Netzwerke: Flussanalyse, Organisationen, Netzwerk-Evolution\n- Genregulationsnetzwerke: Dynamik, Stabilität,\n- Modelle komplexer biologischer Netzwerke: Wachsende Netwerke,\nSkalenfreiheit, Selbstähnlichkeit\n\n- Lehrsprache: englisch oder deutsch\n- Prüfungssprache: englisch oder deutsch\n\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n(Vorlesungsverzeichnis) oder zu Beginn der Veranstaltung durch den Dozenten/\ndie Dozentin.",
+      "lehrformen": "• Vorlesung \"Einführungsvorlesung Graphentheorie\" (2 SWS) = 30 h Präsenzzeit\nund 56 h Selbststudium = 86 h\n• Vorlesung \"Aktuelle Forschungsthemen aus dem Bereich Graphen und\nbiologische Netze\" (1 SWS) = 15 h Präsenzzeit und 28 h Selbststudium = 43 h\n• Seminar \"Seminar zur Spezialvorlesung\" (1 SWS) = 15 h Präsenzzeit und 28 h\nSelbststudium = 43 h\n• Praktikum \"Praktikum\" (3 SWS) = 45 h Präsenzzeit und 83 h Selbststudium =\n128 h"
+    },
+    {
+      "code": "10-202-2207",
+      "title_full": "Sequenzanalyse und Genomik",
+      "title_en": "Sequence Analysis and Genomics",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2207",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Referat (15 Min.) Vorlesung mit integrierter Übung \"Vorlesung Sequenzanalyse und Genomik\" (3SWS) Vorlesung \"Spezialvorlesung Sequenzanalyse und Genomik\" (1SWS) Praktikum \"Sequenzanalyse und Genomik\" (4SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Fortgeschrittene Methoden in der\nBioinformatik\" sind die Studierenden in der Lage:\n- eine Klasse moderner Algorithmen für spezielle Fragestellungen aus den\nBereichen Alignments, Strukturvorhersage und biologische Netzwerke in\nhinreichender Tiefe zu verstehen, um diese zu modifizieren und auf konkrete\nProblemstellungen anzupassen,\n- diese Algorithmen zu implementieren und\n- geeignete Testbeispiele zu entwerfen um die Korrektheit der Implementation zu\ntesten und die Performanz zu evaluieren.\n\n- Exakte und approximative Algorithmen fuer spezielle Fragestellungen aus den\nBereichen Alignments, Strukturvorhersage, biologische Netzwerke\n- Fortgeschrittene statistische Verfahren\n- Spezielle Omics Anwendungen\n- Term und Graph Ersetzsysteme\n- Design von praktischen Bioinformatik Anwendungen",
+      "lehrformen": "• Vorlesung \"Fortgeschrittene Methoden in der Bioinformatik\" (2 SWS) = 30 h\nPräsenzzeit und 60 h Selbststudium = 90 h\n• Praktikum \"Fortgeschrittene Methoden in der Bioinformatik\" (8 SWS) = 120 h\nPräsenzzeit und 90 h Selbststudium = 210 h"
+    },
+    {
+      "code": "10-202-2208",
+      "title_full": "Bioinformatik von RNA- und Proteinstrukturen",
+      "title_en": "Bioinformatics of RNA- and Protein-Structures",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2208",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Referat im Praktikum (15 Min.) Vorlesung mit integrierter Übung \"Bioinformatik der RNA- und Protein-Strukturen\" (3SWS) Vorlesung \"Spezialvorlesung Bioinformatik der RNA- und Protein- Strukturen\" (1SWS) Praktikum \"Bioinformatik der RNA- und Protein-Strukturen\" (4SWS)"
+        }
+      ],
+      "ziele": "• Vertiefungsmodul im M.Sc. Informatik\n• Wahlpflichtmodul im M.Sc. Biochemie\n• Wahlpflichtmodul im M.Sc. Biologie\n• Wahlpflichtmodul im Lehramt Informatik\n\nNach der aktiven Teilnahme am Modul \"Bioinformatik von RNA und\nProteinstrukturen\" sind die Studierenden in der Lage:\n- RNA und Proteinfaltung durch die zugrundeliegenden physikalischen und\nchemischen Prozess und Gesetzmäßigkeiten zu beschreiben,\n- die zugehörigen Standard-Algorithmen anzuwenden und in einfacher Weise zu\nmodifizieren,\n- biologischen Fragestellung aus dem Bereich der Strukturbiologie eigenständig zu\nbearbeiten und dazu geeignete Workflows zu entwickeln und\n- die Ergebnisse der praktischen Arbeit zu präsentieren und kritisch zu diskutieren.",
+      "inhalt": "Wesentliche Inhalte sind:\n\nVorlesung \"Bioinformatik der RNA- und Protein-Strukturen\":\n- \"RNA Sekundärstrukturen\": Thermodynamische Faltung, Faltungskinetik,\nPhylogenetische Struktur-Rekonstruktion, Protein-Threading\n- \"3D Strukturen\": Molekulardynamik und Molekular Modelling, Distanzgeometrie\nProtein-Faltung, Modelle aus der Statistischen Mechanik, Gittermodelle.\n\nEine Spezialvorlesung wird auf einem der folgenden Themengebiete angeboten:\n- \"Interaktion und Modifikation von Biomolekuelen\": Darstellung, Erkennung und\nVorhersage von Sequenzmotiven, die im Zusammenhang mit der Interaktionen\nvon Biomolekülen (DNA, RNA, Protein) auftreten; Funktionsweise von spezifischen\n HTS-Verfahren zur Messung von Interaktionen, z.B. ChIP-seq, CLIP-seq, Y2H,\nund deren computerunterstützte Auswertung; Ansätze zur Anpassung von\nFaltungs-Algorithmen zur Modellierung von Interaktionen zwischen\nRNA-Molekülen; Komplexität und Struktur von Protein-Protein\nInteraktionsnetzwerken.\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- \"Bioinformatik in der Epigentik\": Variabilität und Stabilität von DNA-Methylierungs-\n und Histonmodifikationsmustern; Notwendige Schritte und Algorithmen zur\nAuswertung von großen Datenmengen aus der Hochdurchsatzsequenzierung im\nAnwendungsbereich der Epigenetik, u.a. 3D-Organisation des Kerngenoms,\nHi-C-seq, Abstraktion und Modellierung epigenetischer Prozesse und ihrer\nDynamik, z.B. Gillespie Algorithmus; Ansätze von Modellen zu \"Epigenetic\nSwitches\" und \"Chromatin Computation\".\n- \"Theorie und Anwendung der dynamischen Programmierung\": Editier-Distanz auf\n Sequenzen und Bäumen, Longest Common Subsequences und partielle\nOrdnungen, Bellmann-Prinzip, Algebraische Dynamische Programmierung.\n- \"Analyse von Genexpressionsdaten\": Grundlagen der Genexpression und\nMicro-Array Technologie; Clustering Algorithmen und maschinelle Lernverfahren in\n Zusammenhang mit Genexpressionsdaten; Expressionsdatenbanken.\n- \"Fitness-Landschaften und Molekulardynamik\": Pathways von Protein- und\nRNA-Faltung; Simulated Annealing; neutrale Netzwerke; wissensbasierte\nPotentiale\n- \"Modellierung von Gewebsorganisationsprozessen\": Zelluläre Automaten zur\nSimulation wachsender Zellaggregate; Stochastische Beschreibung von\nwachsenden Vielteilensystemen auf dem Gitter: Mastergleichungen;\nDeterministischer Grenzfall der Stochastischen Beschreibung; Stochastische\nBeschreibung von Kolloidteilchen im Kontinuum: Langevingleichungen; Vom\nKolloidteilchen zur Zelle: Hinzufügen von Zellwachstum und Zellteilung; Zellen als\ndeformierbare, kompressible Objekte: Grundgleichungen aus der\nKontinuumsmechanik; Modellierung von Tumorwachstum in-vitro: Hybridansatz\nzur Verbindung von Einzel-Zelldarstellungen mir Kontinuumsgleichungen für\nNährstoffe; Zweidimensionale fluide und elastische Membranen;\nGewebeschichten: frühe Embryogenese und intestinale Darmkrypten.\n\nEin Praktikum wird auf einem der folgenden Themengebiete angeboten:\n- \"RNA-Strukturen\": Praxisnaher Umgang mit dem \"Vienna RNA package\" und\nanderen Werkzeugen zur Handhabung von RNA-Strukturen\n- \"Proteinstrukturen\": Praxisnaher Umgang zur Vorhersage von Proteinstrukturen,\nu.a. Homolgiesuche und-modellierung (z.B. mit Rosetta) und Protein-Threading mit\n \"Critical Assessment of Techniques for Protein Structure Prediction\" (CASP) als\nGrundlage.\n- \"Von der Struktur zur Funktion\": Computermethoden und Software zur\nfunktionalen Charakterisierung von RNAs oder Proteinen. (z.B. mit Hilfe von dN/dS\n Tests, Co-Evolutionsanalysen, Ancestor-Rekonstruktion und Annotation von\nProteindomainen)\n- \"Epigenetische Muster\": Praktische Anwendungen von Methoden und Modellen\nzur Analyse und Charakterisierung von epigenetischen Mustern und ihren\nDynamiken; differenzelle Analysen von raeumlich und zeitlich verteilten\nepigenetischen Daten, z.B. von unterschiedlichen Zellen/Geweben oder\nArten/Populationen.\nDie Umsetzung des Praktikums erfolgt über ein 2-wöchiges Blockpraktikum.\nEine Übung begleitet die Vorlesung, in der vorgestellte Algorithmen implementiert\nund vertieft und vorgestellte Programme angewandt werden\n- Lehrsprache: englisch oder deutsch\n- Prüfungssprache: englisch oder deutsch\n\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Vorlesung mit integrierter Übung \"Bioinformatik der RNA- und Protein-Strukturen\"\n(3 SWS) = 45 h Präsenzzeit und 84 h Selbststudium = 129 h\n• Vorlesung \"Spezialvorlesung Bioinformatik der RNA- und Protein-Strukturen\" (1\nSWS) = 15 h Präsenzzeit und 28 h Selbststudium = 43 h\n• Praktikum \"Bioinformatik der RNA- und Protein-Strukturen\" (4 SWS) = 60 h\nPräsenzzeit und 68 h Selbststudium = 128 h"
+    },
+    {
+      "code": "10-202-2213",
+      "title_full": "Anwendungsbezogene Datenbankkonzepte",
+      "title_en": "Application-Oriented Concepts for Databases",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2213",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Vorlesung \"Anwendungsbezogene Datenbankkonzepte I\" (2SWS) Vorlesung \"NoSQL-Datenbanken\" (1SWS) Übung \"NoSQL-Datenbanken\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage:\n- verschiedene Architekturen aktueller Datenbankanwendungen zu benennen und\nzu klassifizieren,\n- Verfahren zur Verarbeitung großer Datenmengen zu erläutern,\n- Datenbankanwendungen zu modellieren und selbstständig Anfragen im Kontext\nverschiedener Anwendungen zu formulieren und\n- Verfahren zur Verarbeitung und Analyse großer Datenmengen anzuwenden.\n\n Vorlesung NoSQL-Datenbanken\n- Verwaltung großer Datenmengen in verteilten Clusterumgebungen\n- Kategorisierung und Eigenschaften von NoSQL-Datenbanksystemen\n- Vergleich von NoSQL-Systemen zu relationalen Datenbanksystemen\n- Partitionierung, Konsistenz, Replikation\n- Key-Value, Document Stores und Extensible Record Stores\n- Graphdatenbanken\n\nÜbung NoSQL-Datenbanken\n- Verständnisaufgaben zum Inhalt der Vorlesung\n- Praktische Arbeit mit realen, teilweise sehr großen, Datensätzen\n- Formulierung und Ausführung von Anfragen in den jeweiligen Sprachen\nverschiedener Datenbankimplementierungen\n- Umgang mit den Anbindungen an gängige Programmiersprachen\n\nAußerdem wird mindestens eine der folgenden Vorlesungen angeboten. Eine\nVorlesung wird ausgewählt.\n\nVorlesung Data Warehousing\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- Architektur von Data Warehouse-Systemen\n- Mehrdimensionale Modellierung\n- Datenintegration, Datenbereinigung, ETL-Werkzeuge\n- Performance-Techniken: Indexstrukturen, materialisierte Sichten, parallele\nDatenbanken\n- Data Mining-Verfahren\n- Anwendungen von Datawarehouses\n\nVorlesung Implementierung von Datenbanksystemen II\n- Synchronisation: Serialisierbarkeit, Sperrverfahren, Deadlock-Behandlung,\n- Mehrversionenverfahren, sonstige Synchronisationsansätze\n- Logging und Recovery: Fehlermodell, Logging-Strategien, Checkpoint-Ansätze,\nCrash-Recovery, Media-Recovery\n- Erweiterte Transaktionsmodelle (geschachtelte Transaktionen, verkettete\nTransaktionen, etc.)\n- DB-Benchmarks.",
+      "lehrformen": "• Vorlesung \"Anwendungsbezogene Datenbankkonzepte I\" (2 SWS) = 30 h\nPräsenzzeit und 30 h Selbststudium = 60 h\n• Vorlesung \"NoSQL-Datenbanken\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h\n• Übung \"NoSQL-Datenbanken\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h"
+    },
+    {
+      "code": "10-202-2223",
+      "title_full": "Zeichnen gerichteter Graphen",
+      "title_en": "Drawing of Directed Graphs",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2223",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 45 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (Präsentation 20 Min.) Vorlesung \"Zeichnen gerichteter Graphen\" (2SWS) Praktikum \"Zeichnen gerichteter Graphen\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Vertiefungsmodul \"Zeichnen von Graphen\"\nkönnen die Studierenden geeignete Darstellungen für gerichtete und für\nungerichtete Graphen sowie für Netzwerke auswählen und implementieren. Die\nStudierenden können selbständig entscheiden, welche Darstellung und welcher\nAlgorithmus für eine Aufgabe aus einem Anwendungsgebiet, welche auf Graphen\nbasiert, geeignet ist. Die Studierenden können die Verfahren selbständig\nimplementieren.\n\nDas Modul umfasst die beiden Vorlesungen \"Zeichnen gerichteter Graphen\" und\n\"Zeichnen ungerichteter Graphen\" und die beiden Praktika \"Zeichnen gerichteter\nGraphen\" und \"Zeichnen ungerichteter Graphen\", welche alle zu belegen sind. Alle\nvermittelten Techniken sind fundamental bei der Analyse von auf Graphen\nbasierenden Daten aus den verschiedensten Anwendungsgebieten. Sie\nunterstützen die Analyse durch das Ausnutzen der visuellen\nWahrnehmungsfähigkeiten des Menschen.\n\nVorlesung \"Zeichnen gerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\ngerichteten Graphen und Netzwerken behandelt. Diese basieren auf ästhetischen\nKriterien, welche in der Regel widerspruchsvoll sind. Daher wird insbesondere\nauch auf die notwendigen Kompromisse eingegangen. Daneben sind oft\nHeuristiken notwendig, da einige exakte Algorithmen NP-hart, NP-vollständig oder\naufgrund ihrer Komplexität für große Datenmengen ungeeignet sind.\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nVorlesung \"Zeichnen ungerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\nungerichteten Graphen und Netzwerken behandelt. Diese basieren auf\nästhetischen Kriterien, welche in der Regel widerspruchsvoll sind. Daher wird\ninsbesondere auch auf die notwendigen Kompromisse eingegangen. Daneben ist\nInteraktion unabdingbar, um auch große Graphen angemessen analysieren zu\nkönnen.\n\nPraktikum \"Zeichnen gerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen gerichteter\nGraphen selbstständig praktisch umgesetzt. Dabei sollen Erfahrungen zur\nEntwicklung und Implementierung von Algorithmen zum Zeichnen von gerichteten\nGraphen gewonnen werden.\n\nPraktikum \"Zeichnen ungerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen\nungerichteter Graphen selbstständig praktisch umgesetzt. Dabei sollen\nErfahrungen zur Entwicklung und Implementierung von Algorithmen zum Zeichnen\nvon ungerichteten Graphen gewonnen werden.",
+      "lehrformen": "• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60\nh Selbststudium = 90 h\n• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30\nh Selbststudium = 60 h"
+    },
+    {
+      "code": "10-202-2224",
+      "title_full": "Zeichnen ungerichteter Graphen",
+      "title_en": "Drawing of Undirected Graphs",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2224",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 45 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (Präsentation 20 Min.) Vorlesung \"Zeichnen ungerichteter Graphen\" (2SWS) Praktikum \"Zeichnen ungerichteter Graphen\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Vertiefungsmodul \"Zeichnen von Graphen\"\nkönnen die Studierenden geeignete Darstellungen für gerichtete und für\nungerichtete Graphen sowie für Netzwerke auswählen und implementieren. Die\nStudierenden können selbständig entscheiden, welche Darstellung und welcher\nAlgorithmus für eine Aufgabe aus einem Anwendungsgebiet, welche auf Graphen\nbasiert, geeignet ist. Die Studierenden können die Verfahren selbständig\nimplementieren.\n\nDas Modul umfasst die beiden Vorlesungen \"Zeichnen gerichteter Graphen\" und\n\"Zeichnen ungerichteter Graphen\" und die beiden Praktika \"Zeichnen gerichteter\nGraphen\" und \"Zeichnen ungerichteter Graphen\", welche alle zu belegen sind. Alle\nvermittelten Techniken sind fundamental bei der Analyse von auf Graphen\nbasierenden Daten aus den verschiedensten Anwendungsgebieten. Sie\nunterstützen die Analyse durch das Ausnutzen der visuellen\nWahrnehmungsfähigkeiten des Menschen.\n\nVorlesung \"Zeichnen gerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\ngerichteten Graphen und Netzwerken behandelt. Diese basieren auf ästhetischen\nKriterien, welche in der Regel widerspruchsvoll sind. Daher wird insbesondere\nauch auf die notwendigen Kompromisse eingegangen. Daneben sind oft\nHeuristiken notwendig, da einige exakte Algorithmen NP-hart, NP-vollständig oder\naufgrund ihrer Komplexität für große Datenmengen ungeeignet sind.\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nVorlesung \"Zeichnen ungerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\nungerichteten Graphen und Netzwerken behandelt. Diese basieren auf\nästhetischen Kriterien, welche in der Regel widerspruchsvoll sind. Daher wird\ninsbesondere auch auf die notwendigen Kompromisse eingegangen. Daneben ist\nInteraktion unabdingbar, um auch große Graphen angemessen analysieren zu\nkönnen.\n\nPraktikum \"Zeichnen gerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen gerichteter\nGraphen selbstständig praktisch umgesetzt. Dabei sollen Erfahrungen zur\nEntwicklung und Implementierung von Algorithmen zum Zeichnen von gerichteten\nGraphen gewonnen werden.\n\nPraktikum \"Zeichnen ungerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen\nungerichteter Graphen selbstständig praktisch umgesetzt. Dabei sollen\nErfahrungen zur Entwicklung und Implementierung von Algorithmen zum Zeichnen\nvon ungerichteten Graphen gewonnen werden.",
+      "lehrformen": "• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60\nh Selbststudium = 90 h\n• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30\nh Selbststudium = 60 h"
+    },
+    {
+      "code": "10-202-2225",
+      "title_full": "Zeichnen von Graphen",
+      "title_en": "Graph Drawing",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-202-2225",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (2 Präsentation á 20 Min.; eine Präsentation je Praktikum) Vorlesung \"Zeichnen gerichteter Graphen\" (2SWS) Praktikum \"Zeichnen ungerichteter Graphen\" (2SWS) Vorlesung \"Zeichnen gerichteter Graphen\" (2SWS) Praktikum \"Zeichnen ungerichteter Graphen\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Vertiefungsmodul \"Zeichnen von Graphen\"\nkönnen die Studierenden geeignete Darstellungen für gerichtete und für\nungerichtete Graphen sowie für Netzwerke auswählen und implementieren. Die\nStudierenden können selbständig entscheiden, welche Darstellung und welcher\nAlgorithmus für eine Aufgabe aus einem Anwendungsgebiet, welche auf Graphen\nbasiert, geeignet ist. Die Studierenden können die Verfahren selbständig\nimplementieren.\n\nDas Modul umfasst die beiden Vorlesungen \"Zeichnen gerichteter Graphen\" und\n\"Zeichnen ungerichteter Graphen\" und die beiden Praktika \"Zeichnen gerichteter\nGraphen\" und \"Zeichnen ungerichteter Graphen\", welche alle zu belegen sind. Alle\nvermittelten Techniken sind fundamental bei der Analyse von auf Graphen\nbasierenden Daten aus den verschiedensten Anwendungsgebieten. Sie\nunterstützen die Analyse durch das Ausnutzen der visuellen\nWahrnehmungsfähigkeiten des Menschen.\n\nVorlesung \"Zeichnen gerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\ngerichteten Graphen und Netzwerken behandelt. Diese basieren auf ästhetischen\nKriterien, welche in der Regel widerspruchsvoll sind. Daher wird insbesondere\nauch auf die notwendigen Kompromisse eingegangen. Daneben sind oft\nHeuristiken notwendig, da einige exakte Algorithmen NP-hart, NP-vollständig oder\naufgrund ihrer Komplexität für große Datenmengen ungeeignet sind.\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nVorlesung \"Zeichnen ungerichteter Graphen\"\nIn dieser Vorlesung werden ausgewählte Methoden zur Darstellung von\nungerichteten Graphen und Netzwerken behandelt. Diese basieren auf\nästhetischen Kriterien, welche in der Regel widerspruchsvoll sind. Daher wird\ninsbesondere auch auf die notwendigen Kompromisse eingegangen. Daneben ist\nInteraktion unabdingbar, um auch große Graphen angemessen analysieren zu\nkönnen.\n\nPraktikum \"Zeichnen gerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen gerichteter\nGraphen selbstständig praktisch umgesetzt. Dabei sollen Erfahrungen zur\nEntwicklung und Implementierung von Algorithmen zum Zeichnen von gerichteten\nGraphen gewonnen werden.\n\nPraktikum \"Zeichnen ungerichteter Graphen\"\nIn diesem Praktikum werden Methoden und Algorithmen zum Zeichnen\nungerichteter Graphen selbstständig praktisch umgesetzt. Dabei sollen\nErfahrungen zur Entwicklung und Implementierung von Algorithmen zum Zeichnen\nvon ungerichteten Graphen gewonnen werden.",
+      "lehrformen": "• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 60\nh Selbststudium = 90 h\n• Vorlesung \"Zeichnen gerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Praktikum \"Zeichnen ungerichteter Graphen\" (2 SWS) = 30 h Präsenzzeit und 30\nh Selbststudium = 60 h"
+    },
+    {
+      "code": "10-INF-42",
+      "title_full": "Einführung in die Informatik",
+      "title_en": "Introduction to Computer Science",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-42",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 3 Projektarbeit (Bearbeitungszeit 4 Wo., Präsentation 10 Min.), mit Wichtung: 1 Vorlesung \"Einführung in die Informatik\" (4SWS) Übung \"Einführung in die Informatik\" (2SWS) Praktikum \"Einführung in die Informatik\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Einführung in die Informatik\" sind die\nStudierenden in der Lage:\n- wichtige Begriffe der Informatik zu definieren,\n- Datentypen und Datenstrukturen zu erklären,\n- prinzipielle Abläufe in Automaten und Computersystemen zu beschreiben,\n- einfache Problemstellungen algorithmisch zu lösen,\n- algorithmische Beschreibungen nachzuvollziehen sowie\n- Aspekte der Datensicherheit zu erläutern.\n\n(1) Datentypen und Datenstrukturen\n(2) Aufbau und Arbeitsweise von Automaten und Computersystemen\n(3) algorithmische Prinzipien und Programmiertechniken\n(4) Algorithmen zur Informationsverarbeitung\n(5) Datensicherheit",
+      "lehrformen": "• Vorlesung \"Einführung in die Informatik\" (4 SWS) = 60 h Präsenzzeit und 60 h\nSelbststudium = 120 h\n• Übung \"Einführung in die Informatik\" (2 SWS) = 30 h Präsenzzeit und 90 h\nSelbststudium = 120 h\n• Praktikum \"Einführung in die Informatik\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h"
+    },
+    {
+      "code": "10-INF-BI01",
+      "title_full": "Statistisches Lernen",
+      "title_en": "Statistical Learning",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-BI01",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (10 elektronische Testate (Bearbeitungsdauer je 3 Tage)) E-Learning-Veranstaltung \"Grundlagen des statistischen Lernens\" (0SWS) Seminar \"Grundlagen des statistischen Lernens\" (2SWS) Übung \"Statistisches Lernen mit R\" (2SWS)"
+        }
+      ],
+      "inhalt": "• Vertiefungsmodul im M.Sc. Informatik\n• Wahlpflichtmodul (Kerninformatik) im M.Sc. Bioinformatik\n• Vertiefungsmodul (Kernfach Informatik) im LA Informatik\n• Wahl-/ Wahlpflichtmodul Informatik im M.Sc. Digital Humanities\n\nNach der aktiven Teilnahme am Modul „Maschinelles Lernen mit empirischen\nDaten“ können die Studierenden\n- die Prinzipien, nach denen empirische Wissenschaften arbeiten, sowie deren\nMethoden und Arbeitsweisen nachvollziehen;\n- relevante Primärliteratur im Bereich Maschinelles Lernen sowie aus einer\nempirischen Wissenschaft finden und einordnen;\n- ein Projektexposé nach sachlichen Kriterien bewerten;\n- ein eigenes Projektexposé entwickeln und die Relevanz von Forschungsliteratur\nfür ein gegebenes Thema einschätzen:\n- einen wissenschaftlichen Vortrag nach sachlichen Kriterien bewerten;\n- eine wissenschaftliche Fragestellung im Bereich Maschinelles Lernen in\ngegebener Zeit und mit Betreuung durch einen Lehrenden selbstständig\nbearbeiten und dokumentieren.\n\nVorlesung \"Empirie und Automatisierung\"\n- Erkenntnis durch Lernen\n- Erkenntnis durch Modellbildung\n- Planung und Durchführung empirischer Studien\n- Intersubjektivität\n- Clusteranalyse und Dimensionsreduktion\n- Regression und Klassifikation\n- Statistisch motiviertes vs. neuroinspiriertes Lernen\n- Paradigmen intelligenter Systeme\n- Konstruktivistisches maschinelles Lernen\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\n- Algorithmische und gesellschaftliche Herausforderungen\n\nSeminar \"Forschung mit maschinellem Lernen\"\n- Recherche und Bewertung wissenschaftlicher Literatur\n- Planung von Forschungsprojekten\n- Projektbewertung mittels Peer Review\n- Entwurf eines eigenen Projektexposés\n- Präsentation eines eigenen Forschungsplans\n\nPraktikum \"Maschinelles Lernen mit empirischen Daten\"\n- Selbstständige Entwicklung und Anwendung einer Analysemethodik für einen\nempirischen Datensatz\n- Dokumentation von Analysemethodik und -ergebnissen nach wissenschaftlichen\nStandards\n- Selbstständige Bewertung der erzielten Ergebnisse\n- Wissenschaftliche Präsentation des Projekts",
+      "lehrformen": "• Vorlesung \"Empirie und Automatisierung\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h\n• Seminar \"Forschung mit maschinellem Lernen\" (2 SWS) = 30 h Präsenzzeit und\n60 h Selbststudium = 90 h\n• Praktikum \"Blockpraktikum Maschinelles Lernen mit empirischen Daten\" (2 SWS)\n= 30 h Präsenzzeit und 90 h Selbststudium = 120 h"
+    },
+    {
+      "code": "10-INF-BI02",
+      "title_full": "Einführungsmodul Biowissenschaften",
+      "title_en": "Introduction to Biological Science",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-BI02",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Übungsschein in der Übung (6 Übungsblätter mit Hausaufgaben, von denen 50% korrekt gelöst sein müssen), Bearbeitungszeit je Übungsblatt eine Woche Vorlesung \"Einführung in die Biowissenschaften I\" (3SWS) Vorlesung \"Einführung in die Biowissenschaften II\" (3SWS) Übung \"Verbindende Übungen Biowissenschaften\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Einführungsmodul Biologie besitzen die\nStudierenden einen Überblick über grundlegende Fakten und Konzepte aus\nwesentlichen Bereichen der Biowissenschaften und können diese wiedergeben.\nDie Studierenden verfügen über einen fachwissenschaftlichen Grundwortschatz\nvon ca. 200 Worten und können einfache biologische Fakten interpretieren und\nmiteinander in Beziehung setzen.\n\nIn den Vorlesungen sind zwei aus den folgenden von der Fakultät für\nLebenswissenschaften angebotenen Themengebieten auszuwählen:\n- Vorlesung \"Einführung in die Biochemie für Informatiker\" (11-201-5101)\n- Vorlesung \"Grundzüge der Allgemeinen Zoologie\" (11-201-5102)\n- Vorlesung \"Grundlagen der Evolution\" (11-201-5103) oder Vorlesung\n\"Evolutionsökologie\"\n- Vorlesung \"Molekularbiologie\" (11-BCH-0519) oder Vorlesung \"Genetik I für\nInformatiker\" (11-201-5104)\n\nIn der Übung \"Verbindende Übungen Biowissenschaften\" sind einfache Aufgaben\nselbstständig zu lösen, die vor allem bioinformatische Fragestellungen zu den\nbiowissenschaftlichen Vorlesungen aufzeigen. Die Lösungen der Aufgaben\nwerden in den Übungseinheiten besprochen. Zudem dient die Übung der\nvertiefenden Diskussion des Vorlesungsstoffes und der aktiven Nutzung des\nGrundwortschatzes.",
+      "lehrformen": "• Vorlesung \"Einführung in die Biowissenschaften I\" (3 SWS) = 45 h Präsenzzeit\nund 55 h Selbststudium = 100 h\n• Vorlesung \"Einführung in die Biowissenschaften II\" (3 SWS) = 45 h Präsenzzeit\nund 55 h Selbststudium = 100 h\n• Übung \"Verbindende Übungen Biowissenschaften\" (2 SWS) = 30 h Präsenzzeit\nund 70 h Selbststudium = 100 h"
+    },
+    {
+      "code": "10-INF-BI03",
+      "title_full": "Theoretische Biologie",
+      "title_en": "Theoretical Biology",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "compulsory"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-BI03",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: 50% der Punkte auf die Übungsaufgaben Vorlesung \"Theoretische Biologie\" (2SWS) Übung \"Theoretische Biologie\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Theoretische Biologie\" sind die\nStudierenden in der Lage:\n- grundlegende Begriffe der Lebenswissenschaften mathematisch zu modellieren,\n- diese mathematischen Modelle mit numerischen und analytischen Verfahren zu\nanalysieren,\n- die Vor- und Nachteile verschiedener Modellklassen in konkreten\nAnwendungsfällen abzuwägen und\n- die Grenzen der Gültigkeit von Modellen und Modellannahmen zu bewerten.\n\n- Grundbegriffe\n- Grundlagen der Theorie Dynamischer Systeme\n- Modelle aus der Populationsdynamik\n- Modelle zur Musterbildung\n- Modelle aus der Evolutions- und Entwicklungsbiologie",
+      "lehrformen": "• Vorlesung \"Theoretische Biologie\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Übung \"Theoretische Biologie\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h"
+    },
+    {
+      "code": "10-INF-BI04",
+      "title_full": "Fortgeschrittene Methoden in der Bioinformatik",
+      "title_en": "Advanced Methods in Bioinformatics",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-BI04",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung als schriftliche Ausarbeitung und Programmierung einer Software im Praktikum, Bearbeitungszeit 6 Wochen Vorlesung \"Fortgeschrittene Methoden in der Bioinformatik\" (2SWS) Praktikum \"Fortgeschrittene Methoden in der Bioinformatik\" (8SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Fortgeschrittene Methoden in der\nBioinformatik\" sind die Studierenden in der Lage:\n- eine Klasse moderner Algorithmen für spezielle Fragestellungen aus den\nBereichen Alignments, Strukturvorhersage und biologische Netzwerke in\nhinreichender Tiefe zu verstehen, um diese zu modifizieren und auf konkrete\nProblemstellungen anzupassen,\n- diese Algorithmen zu implementieren und\n- geeignete Testbeispiele zu entwerfen um die Korrektheit der Implementation zu\ntesten und die Performanz zu evaluieren.\n\n- Exakte und approximative Algorithmen fuer spezielle Fragestellungen aus den\nBereichen Alignments, Strukturvorhersage, biologische Netzwerke\n- Fortgeschrittene statistische Verfahren\n- Spezielle Omics Anwendungen\n- Term und Graph Ersetzsysteme\n- Design von praktischen Bioinformatik Anwendungen",
+      "lehrformen": "• Vorlesung \"Fortgeschrittene Methoden in der Bioinformatik\" (2 SWS) = 30 h\nPräsenzzeit und 60 h Selbststudium = 90 h\n• Praktikum \"Fortgeschrittene Methoden in der Bioinformatik\" (8 SWS) = 120 h\nPräsenzzeit und 90 h Selbststudium = 210 h"
+    },
+    {
+      "code": "10-INF-DS100",
+      "title_full": "Bio-Image Data Science",
+      "title_en": "Bio-Image Data Science",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-DS100",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "4. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 45 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsbericht im Praktikum (Darstellung der Lösung einer komplexen Aufgabe zum Nachweis der Befähigung wissenschaftlichen Arbeitens im Kontext Bildanalyse für Mikroskopie; Umfang: 5 Seiten Bearbeitungszeit 8 Wochen) Vorlesung \"Bio-Image Data Science\" (2SWS) Praktikum \"Bio-Image Data Science\" (2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden lernen den vollständigen Arbeitsablauf gängiger Mikroskopie /\nBio-image Datenwissenschaftsprojekte, sodass sie in der Lage sind, ein\nwissenschaftliches Datenanalyseprojekt in diesem Kontext eigenständig\ndurchzuführen. Sie werden mit den üblichen bio-image Analysealgorithmen und\nArbeitsabläufen vertraut sein, und wissen, wie sie diese entsprechend einem\nwissenschaftlichen Ziel auswählen und die Qualität der abgeleiteten Ergebnisse\nmessen können. Der Besuch der Vorlesung und die Durchführung der Praktika\nqualifizieren die Studierenden, als Bio-image Datenwissenschaftler in der\nPharmaindustrie oder in der biologischen Grundlagenforschung zu arbeiten.\n\nStudents learn the full workflow of common bio-image data science projects to a\ndegree that they can execute a scientific data analysis project in this context on\ntheir own. They will be familiar with common bio-image analysis algorithms and\nworkflows, how to choose them according to a scientific goal, and how to measure\nquality of derived results. Attending the lecture and executing the practicals\nqualifies the students to work as bio-image data scientist in the pharmaceutical\nindustry or basic biological research.\n\nWährend der Vorlesungen lernen die Studierenden:\n- Grundlagen der Mikroskopie\n- Bilddatenmanagement\n- Bildanalyse für die Mikroskopie\n- Qualitätssicherung\n- Überwachtes und unüberwachtes maschinelles Lernen für Pixel-, Objekt- und\nBildklassifikation/-clustering\n- Deep Learning Denoising und Segmentierung\n- Multimodale Generative Künstliche Intelligenz + große Sprachmodelle für die Bio-\nBildanalyse\n- Prompt-Engineering\n\n18. September 2025\n\nUNIVERSITÄT LEIPZIG\n\nDie Praktika ermöglichen es den Studierenden, die gelehrten Techniken praktisch\nanzuwenden, und gegen Ende des Semesters werden sie eine komplexe Aufgabe\nlösen.\n\nDuring the lectures, students will learn:\n- Basics of microscopy image acquistion\n- Image Data Management\n- Microscopy image analysis\n- Quality Assurance\n- Supervised and unsupervised machine learning for pixel, object and image\nclassification / clustering\n- Deep Learning techniques for image denoising and segmentation\n- Multi-modal Generative Artificial Intelligence + Large Language Models for bio-\nimage analysis\n- Prompt-Engineering\n\nThe practicals allow the students to apply the taught techniques practically and\ntowards the end of the semester they will solve a complex task.\n\n- Lehrsprache: Englisch oder Deutsch\n- Prüfungssprache: Englisch oder Deutsch\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n(Vorlesungsverzeichnis).",
+      "lehrformen": "• Vorlesung \"Bio-Image Data Science\" (2 SWS) = 30 h Präsenzzeit und 30 h\nSelbststudium = 60 h\n• Praktikum \"Bio-Image Data Science\" (2 SWS) = 30 h Präsenzzeit und 60 h\nSelbststudium = 90 h"
+    },
+    {
+      "code": "10-INF-DS401",
+      "title_full": "Computational Modeling in Human-Computer Interaction",
+      "title_en": "Computational Modeling in Human-Computer Interaction",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-DS401",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Projektarbeit, mit Wichtung: 1 Vorlesung \"Computational Interaction and User Modeling\" (1SWS) Seminar \"Computational Interaction and User Modeling\" (1SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul sind die Studierenden in der Lage\n- Aktuelle wissenschaftliche Arbeiten im Bereich des Computational Modelings in\nder Mensch-Maschine Interaktion (HCI) systematisch aufzuarbeiten und zu\nanalysieren\n- Eigene KI-basierte Modelle zur Evaluation von Nutzerschnittstellen oder zur\nModellierung des menschlichen Interaktionsverhaltens zu entwickeln\n- Eine wissenschaftliche Veröffentlichung zu verfassen, die den formellen\nAnforderungen einer internationalen Konferenz entspricht.\n\nDieses Modul bietet eine Einführung für Studierende, die ein grundlegendes, aber\nanwendbares Verständnis von computergestützten Ansätzen im Gebiet der\nMensch-Maschine Interaktion (HCI) suchen und selbst ein eigenständiges\nForschungsprojekt im Bereich der computergestützten Nutzermodellierung\ndurchführen wollen. Die initialen Vorlesungen geben einen kompakten Überblick\nüber den Forschungsbereich der Mensch-Maschine Interaktion und stellen aktuelle\n Forschungshighlights vor. Weiterhin wird den Studierenden ein Basiswissen des\nwissenschaftlichen Schreibens vermittelt. Basierend auf diesen Grundlagen\nwerden die Studierenden in Gruppen eigenständige Forschungsarbeiten\nverfassen.\nDas Modul wird mit 4-5 Vorlesungen zu den folgenden Themen eingeleitet:\n- Introduction to HCI\n- Computational Interaction and User Modeling\n- Current Research Trends in Computational Interaction\n- Scientific Writing\n\nMit diesen Vorlesungen wird den Studierenden ein grundlegendes Verständnis\nvermittelt, welche Bedeutung die Nutzermodellierung für den Bereich der\nMensch-Maschine Interaktion hat, wo die Potenziale von computergestützten\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nModellen liegen und wie wissenschaftliche Arbeiten verfasst werden.\n\n- Lehrsprache: Englisch oder Deutsch\n- Prüfungssprache: Englisch\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Vorlesung \"Computational Interaction and User Modeling\" (1 SWS) = 15 h\nPräsenzzeit und 30 h Selbststudium = 45 h\n• Seminar \"Computational Interaction and User Modeling\" (1 SWS) = 15 h\nPräsenzzeit und 90 h Selbststudium = 105 h"
+    },
+    {
+      "code": "10-INF-DS501",
+      "title_full": "Advanced Deep Learning",
+      "title_en": "Advanced Deep Learning",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-DS501",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Prüfungsvorleistung: Präsentation (15 min) mit schriftlicher Ausarbeitung (8 Wochen) Vorlesung \"Advanced Deep Learning\" (2SWS) Seminar \"Advanced Deep Learning\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach aktiver Teilnahme an diesem Kurs sollten die Lernenden in der Lage sein:\n1. Fortgeschrittene Konzepte und Modelle im Deep Learning zu definieren und zu\nerklären,\n2. Den Zusammenhang zwischen den geometrischen Eigenschaften des\nDatendomäne und den Netzwerkmodellen (induktive Verzerrungen) zu definieren\nund zu erklären,\n3. Fortgeschrittene Anwendungsbereiche des Deep Learning (wie Graph-\nLearning, Deep Generative Modeling, unüberwachtes Repräsentationslernen oder\nReinforcement Learning) zu verstehen und zu erklären,\n4. Eine wissenschaftliche Publikation im Bereich Deep Learning zu verstehen und\nzu erklären,\n5. Eine wissenschaftliche Präsentation zu halten,\n6. Eine wissenschaftliche Publikation vorzubereiten und zu verfassen.\n\nAfter actively participating in this course, learners should be able to\n1. Define and explain advanced concepts and models in Deep Learning,\n2. Define and explain the link between the geometric properties of the data domain\nand network models (inductive biases),\n3. Understanding and explain advanced deep learning application domains (such\nas graph learning, deep generative modelling, unsupervised representation\nlearning, or Reinforcement Learning),\n4. Understand and explain a scientific publication in the field of Deep Learning,\n5. Give a scientific presentation,\n6. Prepare and write a scientific publication.",
+      "inhalt": "Diese Vorlesung behandelt fortgeschrittene Themen des Deep Learning,\nbeginnend mit den Besonderheiten innerhalb des maschinellen Lernens. Es\nwerden fortgeschrittene überwachte Modelle wie Residualnetze, Transformatoren\n\n18. September 2025\nUNIVERSITÄT LEIPZIG\n\nund graphische neuronale Netze untersucht. Anschließend werden wir uns mit\nfortgeschrittenen unüberwachten und generativen Modellen beschäftigen, darunter\nGANs, VAEs und Diffusionsmodelle, bevor wir mit Deep Reinforcement Learning\nund ethischen Überlegungen zum Deep Learning abschließen.\nEmpfohlene Vorkenntnisse: Die Studierenden sollten in die Grundlagen des Deep\nLearning und des maschinellen Lernens eingeführt worden sein, typischerweise\ndurch eine Einführungsvorlesung oder einen Kurs. Ein allgemeines Verständnis\ngrundlegender Konzepte der linearen Algebra und der\nWahrscheinlichkeitsrechnung wird ebenfalls erwartet, tiefgreifende Kenntnisse\nsind jedoch nicht erforderlich.\nThis lecture covers advanced topics in deep learning, beginning with its distinctive\nfeatures within the field machine learning. It explores advanced supervised models\nlike residual networks, transformers, and graph neural networks. We will then go\ninto advanced unsupervised and generative models, including GANs, VAEs, and\ndiffusion models, before concluding with deep reinforcement learning and ethical\nconsiderations in deep learning\n\nDie Lehrveranstaltungen werden in englischer Sprache abgehalten. Die Studien-\nund Prüfungsleistungen sind in englischer Sprache zu erbringen.",
+      "lehrformen": "• Vorlesung \"Advanced Deep Learning\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Seminar \"Advanced Deep Learning\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h"
+    },
+    {
+      "code": "10-INF-DS601",
+      "title_full": "Multimodales Maschinelles Lernen in der Molekularen Biomedizin: Methoden und Anwendungen",
+      "title_en": "Multimodal Machine Learning in Molecular Biomedicine: Methods and Applications",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-INF-DS601",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "unregelmäßig"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 20 Min., mit Wichtung: 1 Prüfungsvorleistung: Posterpräsentation (10 Min.) mit schriftlicher Ausarbeitung (4 Wochen) Vorlesung \"Multimodales Maschinelles Lernen in der Molekularen Biomedizin\" (2SWS) Praktikum \"Multimodales Maschinelles Lernen in der Molekularen Biomedizin\" (2SWS)"
+        }
+      ],
+      "ziele": "Nach erfolgreicher Teilnahme sind die Studierenden in der Lage:\n- einen Überblick über multimodale maschinelle Lernverfahren (ML-Verfahren) in\nder biomedizinischen Forschung zu geben sowie ihren Einsatz in der\nbiomedizinischen Diagnostik zu diskutieren (Fokus auf Genomik, Transkriptomik,\nEinzelzellanalysen, räumliche Transkriptomik),\n- Daten für Training und Validierung von multimodalen ML-Verfahren in der\nBiomedizin vorzubereiten,\n- Training und Validierung von ausgewählten multimodalen ML-Verfahren\nanzuwenden,\n- regulatorische Rahmenbedingungen für den Transfer der ML-Verfahren in die\nAnwendung, z.B. Softwarekomponente in In-vitro-Diagnostika, zu benennen.",
+      "inhalt": "Wesentliche Inhalte sind:\n\nEinführung:\n- Einführung in Multimodale Maschinelle Lernverfahren (Definition)\n- Grundlagen des maschinellen Lernens (Methodenübersicht)\n- Bedeutung von Multimodalen ML-Verfahren in der Molekularen Biomedizin\n\nMolekulare Biomedizinische Daten:\n- Übersicht Arten von molekularen biomedizinischen Daten (genetische Daten,\nzelluläre Daten, Daten für die Beschreibung von Zell-Zell-Interaktionen)\n- Aufbereitung der Daten (Vorverarbeitung und Normalisierung, biomedizinische\nOntologien und Standards für Datenformate)\n- Integration heterogener Datenquellen\n- Methoden der Integration, Harmonisierung und Normalisierung von molekularen\nDaten\n\nMultimodales maschinelles Lernen in der molekularen Biomedizin\n\n18. September 2025\n\nUNIVERSITÄT LEIPZIG\n\n- Feature Engineering (Erstellen von Merkmalen aus Daten,\nUmwandlung/Imputation fehlender oder ungültiger Merkmale,\nDimensionsreduktion, Feature Selektion)\n- Modellierung (Modellauswahl, -training, -evaluation)\n- Klassische ML Methoden in der molekularen Biomedizin (z. Bsp. Multivariate\nRegression, Random Forests)\n- Moderne ML Methoden in der molekularen Biomedizin (Variational Autoencoder,\n generative Modelle für multimodale Einzelzelldaten)\n- Populationsbasierte vs. Individuen-spezifische Modelle\n- Besonderheiten und Limitationen der behandelten Methoden\n\nAnwendungen:\n- Anwendungen in der Biomedizin (Anwendungen in der Molekular- und\nZellbiologie, Multimodale Einzelzellanalysen, Spatial Transcriptomics)\n- Multimodales maschinelles Lernen in der klinischen Forschung, Diagnostik und\npersonalisierten Medizin (z.B. Zellannotation, Vorhersagemodelle für Diagnose\nund Prognose, Konzept von Digitalen Zwillingen in der Biomedizin)\n- Multimodale maschinelle Lernverfahren für In-vitro-Diagnostika (Einführung in\nVorschriften für die Zulassung von In-vitro-Diagnostika, Software-Lebenszyklus,\nResearch Software Engineering, Interoperabilität, Beispiele für biomedizinische\nSoftwareanwendungen in der personalisierten Medizin)\n\nPraktikum (Blockpraktikum):\nBegleitend zur Vorlesung (2 SWS) wird ein Blockpraktikum (2 SWS) angeboten in\ndem die Studierenden selbständig Aufgaben zu ausgewählten Themen der\nVorlesung bearbeiten.\n\n- Lehrsprache: Englisch oder Deutsch\n- Prüfungssprache: Englisch oder Deutsch\nDie Festlegung hierzu erfolgt vor der Moduleinschreibung auf elektronischem Weg\n (Vorlesungsverzeichnis).",
+      "lehrformen": "• Vorlesung \"Multimodales Maschinelles Lernen in der Molekularen Biomedizin\" (2\nSWS) = 30 h Präsenzzeit und 60 h Selbststudium = 90 h\n• Praktikum \"Multimodales Maschinelles Lernen in der Molekularen Biomedizin\" (2\nSWS) = 30 h Präsenzzeit und 180 h Selbststudium = 210 h"
+    },
+    {
+      "code": "10-MAT-BH1004",
+      "title_full": "Gewöhnliche Differentialgleichungen",
+      "title_en": "Ordinary Differential Equations",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BH1004",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: (Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein) zur Übung) Vorlesung \"Gewöhnliche Differentialgleichungen\" (2SWS) Übung \"Gewöhnliche Differentialgleichungen\" (1SWS)"
+        }
+      ],
+      "inhalt": "Vertrautmachen mit grundlegenden analytischen Begriffsbildungen und dem\ndeduktiven Aufbau der Mathematik, Einführung in mathematische Beweistechniken\n\nExistenz, Eindeutigkeit und Fortsetzbarkeit von Lösungen, Abhängigkeit von\nAnfangsbedingungen und Parametern, Lösung durch Separation der Variablen,\nLineare Systeme und ihr asymptotisches Verhalten, Randwertaufgaben,\nSelbstadjungierte Eigenwertaufgaben",
+      "lehrformen": "• Vorlesung \"Gewöhnliche Differentialgleichungen\" (2 SWS) = 30 h Präsenzzeit\nund 55 h Selbststudium = 85 h\n• Übung \"Gewöhnliche Differentialgleichungen\" (1 SWS) = 15 h Präsenzzeit und\n50 h Selbststudium = 65 h"
+    },
+    {
+      "code": "10-MAT-BH1011",
+      "title_full": "Analysis 1",
+      "title_en": "Analysis 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BH1011",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: (Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein) zur Übung) Vorlesung \"Analysis I\" (4SWS) Übung \"Analysis I\" (2SWS)"
+        }
+      ],
+      "inhalt": "Vertrautmachen mit grundlegenden analytischen Begriffsbildungen und dem\ndeduktiven Aufbau der Mathematik, Einführung in mathematische Beweistechniken\n\nThemen der Vorlesung:\n- Mengen und Relationen\n- Zahlbereiche (einschließlich Induktionsprinzip, Abzählbarkeit)\n- Folgen und Reihen (einschließlich Potenzreihen) und ihre Konvergenz\n- Funktionenfolgen und -reihen\n- Stetigkeit von Funktionen einer Veränderlichen\n- Elementare Funktionen (z.B. Exponentialfunktion, trigonometrische Funktionen\nund\nUmkehrfunktionen)\n- Differentiation und Integration von Funktionen einer Veränderlichen\n(einschließlich\nFundamentalsatz, Taylorentwicklung, uneigentliche Integrale).",
+      "lehrformen": "• Vorlesung \"Analysis I\" (4 SWS) = 60 h Präsenzzeit und 105 h Selbststudium =\n165 h\n• Übung \"Analysis I\" (2 SWS) = 30 h Präsenzzeit und 105 h Selbststudium = 135 h"
+    },
+    {
+      "code": "10-MAT-BH1012",
+      "title_full": "Lineare Algebra 1",
+      "title_en": "Linear Algebra 1",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-BH1012",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: (Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein) zur Übung) Vorlesung \"Lineare Algebra 1\" (4SWS) Übung \"Lineare Algebra 1\" (2SWS)"
+        }
+      ],
+      "inhalt": "Vertrautmachen mit grundlegenden algebraischen Begriffsbildungen und dem\naxiomatisch deduktiven Aufbau der Mathematik, Entwicklung des Denkens in\nabstrakten Strukturen, Verstehen und Führen von korrekten mathematischen\nBeweisen.\n\nVorlesungen zur linearen Algebra:\nMathematische Grundlagen, Lineare Gleichungssysteme, Grundbegriffe der\nAlgebra\n(Gruppe, Körper, Vektorraum) und Beispiele, Basis und Dimension, Grundlagen\nder Matrizentheorie, lineare Abbildungen und darstellende Matrix, Determinanten,\nEigenwerte.",
+      "lehrformen": "• Vorlesung \"Lineare Algebra 1\" (4 SWS) = 60 h Präsenzzeit und 105 h\nSelbststudium = 165 h\n• Übung \"Lineare Algebra 1\" (2 SWS) = 30 h Präsenzzeit und 105 h Selbststudium\n= 135 h"
+    },
+    {
+      "code": "10-MAT-LA01",
+      "title_full": "Lineare Algebra 2",
+      "title_en": "Linear Algebra 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-LA01",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein) zur Übung Vorlesung \"Lineare Algebra 2\" (4SWS) Vorlesung mit integrierter Übung \"Schulmathematik 2 \"Lineare Algebra\" vom höheren Standpunkt aus\" (1SWS) Übung \"Lineare Algebra 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul Lineare Algebra 2 können die\nStudierenden weiterführende algebraische Begriffe und Konzepte definieren. Sie\nkönnen korrekte Lösungsansätze zu konkreten Problemstellungen der linearen\nAlgebra präsentieren und sind in der Lage, auch in kleinen Gruppen\nFragestellungen zu bearbeiten und zu diskutieren. Zudem können die\nStudierenden, ausgewählte Themen der Schulmathematik mit Mitteln der\nHochschulmathematik zu bearbeiten und verstehen die Bedeutung\nmathematischer Theorien für die Schulmathematik.\n\nNormalformen von Endomorphismen, quadratische Formen und Bilinearformen,\nEuklidische und unitäre Vektorräume, Hauptachsentransformation, geometrische\nAnwendungen, Elemente der multilinearen Algebra, Affine Räume und Affine\nAbbildungen",
+      "lehrformen": "• Vorlesung \"Lineare Algebra 2\" (4 SWS) = 60 h Präsenzzeit und 90 h\nSelbststudium = 150 h\n• Vorlesung mit integrierter Übung \"Schulmathematik 2 \"Lineare Algebra\" vom\nhöheren Standpunkt aus\" (1 SWS) = 15 h Präsenzzeit und 35 h Selbststudium =\n50 h\n• Übung \"Lineare Algebra 2\" (2 SWS) = 30 h Präsenzzeit und 70 h Selbststudium\n= 100 h"
+    },
+    {
+      "code": "10-MAT-LA02",
+      "title_full": "Analysis 2",
+      "title_en": "Analysis 2",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-LA02",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Lösen von Aufgaben mit Erfolgskontrolle (50% müssen korrekt gelöst sein) zur Übung Vorlesung \"Analysis 2\" (4SWS) Vorlesung mit integrierter Übung \"Schulanalysis vom höheren Standpunkt 2\" (1SWS) Übung \"Analysis 2\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul \"Analysis 2\" können die Studierenden\nweiterführende analytische Begriffe und Konzepte definieren. Sie können korrekte\nLösungsansätze zu konkreten Problemstellungen der mehrdimensionalen Analysis\npräsentieren. Sie sind in der Lage, auch in kleinen Gruppen Fragestellungen zu\nbearbeiten und zu diskutieren. Die Studierenden können Probleme aus der\nSchulmathematik mit Mitteln der Hochschulmathematik lösen und die Lösungen\nadressatengerecht erläutern.\n\nMetrische und normierte Räume, Stetigkeit und Kompaktheit in ihnen. Als\nAnwendung der Banachsche Fixpunktsatz.\nFunktionen mehrerer reeller Variablen, deren Stetigkeit und Differenzierbarkeit.\nPartielle Ableitungen, Satz von Schwarz. Taylorformel und lokale Extrema im\nmehrdimensionalen. Satz über implizite Funktionen, der Inverse Funktionensatz\nund Lagrange Multiplikatoren.\nGewöhnliche Differentialgleichungen und der Satz von Picard- Lindelöf. Lineare\nGleichungssysteme erster und zweiter Ordnung",
+      "lehrformen": "• Vorlesung \"Analysis 2\" (4 SWS) = 60 h Präsenzzeit und 90 h Selbststudium =\n150 h\n• Vorlesung mit integrierter Übung \"Schulanalysis vom höheren Standpunkt 2\" (1\nSWS) = 15 h Präsenzzeit und 35 h Selbststudium = 50 h\n• Übung \"Analysis 2\" (2 SWS) = 30 h Präsenzzeit und 70 h Selbststudium = 100 h"
+    },
+    {
+      "code": "10-MAT-LA03",
+      "title_full": "Grundwissen Numerik",
+      "title_en": "Elementary Course in Numerical Analysis",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "10-MAT-LA03",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 25 Min., mit Wichtung: 1 Prüfungsvorleistung: (Lösen von Aufgaben mit Erfolgskontrolle (50 % müssen korrekt gelöst sein) zur Übung) Vorlesung \"Grundwissen Numerik\" (3SWS) Übung \"Grundwissen Numerik\" (1SWS) Praktikum \"Übungen am Rechner\" (2SWS)"
+        }
+      ],
+      "inhalt": "Nach der aktiven Teilnahme am Modul können die Studierenden mit\nFließkommaarithmetik in Theorie und Praxis umgehen. Sie erfassen und\nverstehen die Auswirkungen von Rundungsfehlern auf die Genauigkeit von\nResultaten. Einfache numerische Algorithmen werden erkannt und beherrscht.\n\nFließkommazahlen, Rundung, Wohlgestelltheit und Kondition eines Problems,\nStabilität eines Algorithmus, numerische Algorithmen zur Behandlung\nverschiedener Probleme wie zum Beispiel lineare Gleichungssysteme,\nInterpolation, Differentiation und Integration, nichtlineare Gleichungssysteme,\nEigenwerte, Optimierung",
+      "lehrformen": "• Vorlesung \"Grundwissen Numerik\" (3 SWS) = 45 h Präsenzzeit und 45 h\nSelbststudium = 90 h\n• Übung \"Grundwissen Numerik\" (1 SWS) = 15 h Präsenzzeit und 45 h\nSelbststudium = 60 h\n• Praktikum \"Übungen am Rechner\" (2 SWS) = 30 h Präsenzzeit und 120 h\nSelbststudium = 150 h"
+    },
+    {
+      "code": "11-111-1151-N",
+      "title_full": "Einführung in die Biochemie",
+      "title_en": "Introduction to Biochemistry",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-111-1151-N",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "5. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Vorlesung \"Einführung in die Biochemie\" (3SWS) Seminar \"Einführung in die Biochemie\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "11-111-1163-N",
+      "title_full": "Einführung in die Proteinchemie und Enzymologie",
+      "title_en": "Introduction to Protein Chemistry and Encymology",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-111-1163-N",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Prüfungsvorleistung: Referat Vorlesung \"Einführung in die Proteinchemie und Enzymologie\" (3SWS) Seminar \"Einführung in die Proteinchemie und Enzymologie\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "11-202-5102",
+      "title_full": "Grundlagen der Strukturanalytik",
+      "title_en": "Foundations of Structural Analytics",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-202-5102",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 120 Min., mit Wichtung: 1 Vorlesung \"Grundlagen der Strukturanalytik\" (3SWS) Übung \"Grundlagen der Strukturanalytik\" (2SWS) Praktikum \"Grundlagen der Strukturanalytik\" (3SWS)"
+        }
+      ],
+      "inhalt": "Theoretisches und praktisches Verständnis der Instrumentellen Analytik und ihrer\nMethoden,\nErlernen der Interpretation der Spektren einzelner Methoden.\n\nGrundzüge in Theorie und Praxis der Absorptions- und Emissionsspektroskopie,\nder Röntgenstrukturanalyse und der Massenspektrometrie.\n\nDie Lehrveranstaltungen können durch Tutorien begleitet werden.",
+      "lehrformen": "• Vorlesung \"Grundlagen der Strukturanalytik\" (3 SWS) = 45 h Präsenzzeit und 65\nh Selbststudium = 110 h\n• Übung \"Grundlagen der Strukturanalytik\" (2 SWS) = 30 h Präsenzzeit und 70 h\nSelbststudium = 100 h\n• Praktikum \"Grundlagen der Strukturanalytik\" (3 SWS) = 45 h Präsenzzeit und 45\nh Selbststudium = 90 h"
+    },
+    {
+      "code": "11-BIO-0705",
+      "title_full": "Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen",
+      "title_en": "Neurobiology I: In Vivo and in Vitro Physiology of Neurons",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-BIO-0705",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: • 1 Seminarvortrag (15 Min.), • 1 Protokoll zum Praktikum (2 Wochen) Vorlesung \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (2SWS) Praktikum \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (5SWS) Seminar \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (1SWS)"
+        }
+      ],
+      "inhalt": "Erarbeitung von Kenntnissen und Verständnis der zellulären Neurobiologie\nBeherrschen der theoretischen und praktischen Durchführung neurobiologischer\nExperimente mit Methoden der Elektrophysiologie, Ca- Imaging,\nElektroencephalographie, Psychoakustik\nErlernen von Datenanalysen mittels Software Paketen und graphische\nDokumentationen\nUnter Anleitung Einüben von Präsentationen wissenschaftlicher Fragestellungen\nsowie Abfassen wissenschaftlicher Berichte\n\n• Struktur und Funktion des Nervensystems von Säugetieren\n• Physiologische Leistungen sensorischer Signalverarbeitung\n• Elektrophysiologische in vitro und in vivo Techniken\n\nDie Lehrveranstaltungen können durch Tutorien begleitet werden.",
+      "lehrformen": "• Vorlesung \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (2\nSWS) = 30 h Präsenzzeit und 40 h Selbststudium = 70 h\n• Praktikum \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (5\nSWS) = 75 h Präsenzzeit und 110 h Selbststudium = 185 h\n• Seminar \"Neurobiologie 1: In vivo und in vitro Physiologie von Neuronen\" (1\nSWS) = 15 h Präsenzzeit und 30 h Selbststudium = 45 h"
+    },
+    {
+      "code": "11-BIO-0740",
+      "title_full": "Biodiversität und Ökosystemfunktionen",
+      "title_en": "Biodiversity and Function of Ecological Systems",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-BIO-0740",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: 1 Seminarvortrag (20 Min.), 1 Protokoll zum Praktikum Vorlesung \"Biodiversität und Ökosystemfunktionen\" (2SWS) Praktikum \"Biodiversität und Ökosystemfunktionen\" (3SWS) Übung \"Quantitative Methoden der funktionellen Biodiversitätsforschung\" (1SWS) Seminar \"Biodiversität und Ökosystemfunktionen\" (2SWS)"
+        }
+      ],
+      "inhalt": "Vermittlung der Grundlagen der funktionellen Biodiversitätsforschung\n(Zusammenhang zwischen pflanzlicher Vielfalt und deren Wirkung auf\nÖkosystemprozesse von der lokalen bis zur globalen Skala); Befähigung zur\nUnterscheidung verschiedener Ebenen der Wirkungsweisen (Diversität versus\nIdentität); Kennenlernen einer jungen interdisziplinären Wissenschaftsdisziplin;\nEinführung in die experimentellen und quantitativen Ansätze; Erlernen von\nmodernen statistischen Verfahren mit den Skriptsprachen R und WinBUGS;\nVerwendung von Internetdatenbanken; Interpretation und Präsentation von\nForschungsergebnissen; kritischer Umgang mit der Literatur\n\n(i) Definition, Entstehung und globale Muster der pflanzlichen Diversität;\n(ii) Überblick über die funktionellen Merkmale der Pflanzen (physiologische,\nanatomische, morphologische, demographische) und ihre Relevanz für\nverschiedene Ökosystemprozesse;\n(iii) Definition und Quantifizierung funktioneller Diversität und Identität und ihrer\nMuster (funktionelle Biogeographie);\n(iv) Interaktionen mit Mikroorganismen und Tieren;\n(v) Interaktion mit natürlichen und anthropogenen Störungen;\n(vi) Überblick über die Mechanismen von Diversitäts-Funktionsbeziehungen;\n(vii) Methoden der funktionellen Biodiversitätsforschung (theoretische,\nfeldökologische und experimentelle Ansätze);\n(viii) politische Dimension (Ökosystemdienstleistungen, „Biodiversitätskrise“,\ninternationale Abkommen, Naturschutz).\n\n18. September 2025\nUNIVERSITÄT LEIPZIG",
+      "lehrformen": "• Vorlesung \"Biodiversität und Ökosystemfunktionen\" (2 SWS) = 30 h Präsenzzeit\nund 30 h Selbststudium = 60 h\n• Praktikum \"Biodiversität und Ökosystemfunktionen\" (3 SWS) = 45 h Präsenzzeit\nund 45 h Selbststudium = 90 h\n• Übung \"Quantitative Methoden der funktionellen Biodiversitätsforschung\" (1\nSWS) = 15 h Präsenzzeit und 45 h Selbststudium = 60 h\n• Seminar \"Biodiversität und Ökosystemfunktionen\" (2 SWS) = 30 h Präsenzzeit\nund 60 h Selbststudium = 90 h"
+    },
+    {
+      "code": "11-BIO-0812",
+      "title_full": "Verhaltensneurogenetik",
+      "title_en": "Behavioural Neurogenetics",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "11-BIO-0812",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: 1 Seminarvortrag (30 Min.) sowie 1 Protokoll zum Praktikum Vorlesung \"Verhaltensneurogenetik\" (2SWS) Seminar \"Verhaltensneurogenetik\" (1SWS) Praktikum \"Verhaltensneurogenetik\" (6SWS)"
+        }
+      ],
+      "ziele": "Umfassende Kenntnisse in Theorie und Praxis der Anwendung\nmolekulargenetischer Techniken und transgener Organismen in der\nGrundlagenforschung zur Gehirnfunktion und der Organisation des Verhaltens,\nBefähigung zur kritischen Aufarbeitung wissenschaftlicher Daten und deren\nDokumentation und Präsentation",
+      "inhalt": "Neurogenetik, Verhaltensgenetik\n\nDie Lehrveranstaltungen können durch Tutorien begleitet werden.",
+      "lehrformen": "• Vorlesung \"Verhaltensneurogenetik\" (2 SWS) = 30 h Präsenzzeit und 50 h\nSelbststudium = 80 h\n• Seminar \"Verhaltensneurogenetik\" (1 SWS) = 15 h Präsenzzeit und 65 h\nSelbststudium = 80 h\n• Praktikum \"Verhaltensneurogenetik\" (6 SWS) = 90 h Präsenzzeit und 50 h\nSelbststudium = 140 h"
+    },
+    {
+      "code": "12-PHY-BW3CS1",
+      "title_full": "Introduction to Computer Simulation I",
+      "title_en": "Introduction to Computer Simulation I",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "12-PHY-BW3CS1",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 60 Min., mit Wichtung: 1 Prüfungsvorleistung: Wöchentlich ausgegebene Übungsaufgaben zu Fragen aus dem Bereich des Modulinhalts. Für die Lösung werden Punkte vergeben. Voraussetzung für die Zulassung zur Prüfung ist der Erwerb von 50% der möglichen Punkte des gesamten Semesters. Vorlesung \"Computer Simulation I\" (2SWS) Übung \"Computer Simulation I\" (2SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden sind nach der aktiven Teilnahme am Modul in der Lage, die\nwesentlichen Konzepte und Methoden von Computersimulationen einzuordnen\nund unterschiedliche Lösungsstrategien zu analysieren. Sie kennen gängige\nVerfahren und deren Anwendung auf Beispiele aus der statistischen Physik. Die\nStudierenden können eigene Programmcodes für Modellprobleme erarbeiten,\nderen Leistungsfähigkeit testen und die Aussagekraft durch Vergleiche mit\nbekannten Grenzfällen überprüfen.\n\nMolekulare Modellierung von Vielteilchensystemen:\n- Grundbegriffe der Statistischen Physik (Statistische Gesamtheiten und\nMittelwertbildung, Verteilungs- und Korrelationsfunktionen, thermodynamische\nFunktionen und Transportkoeffizienten)\n- Computersimulationen von Vielteilchensystemen (Prinzipielle Methoden und\nAlgorithmen, statistisch-mechanische Auswertungen)\n- Molekulardynamik (MD) im NVE - Ensemble und mit Thermalisierung (NVT)\n- Metropolis Monte-Carlo (MC)\n- Auswertungen und Beziehung zum Experiment\n- Anwendungen der MD- und MC-Methoden auf einfache Systeme",
+      "lehrformen": "• Vorlesung \"Computer Simulation I\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Übung \"Computer Simulation I\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h"
+    },
+    {
+      "code": "13-111-0331-N",
+      "title_full": "Chemie der organischen Stoffklassen",
+      "title_en": "Chemistry of Organic Compound Classes",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-111-0331-N",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Chemie der organischen Stoffklassen\" (3SWS) Seminar \"Chemie der organischen Stoffklassen\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "13-111-0411-X",
+      "title_full": "Physikalische Chemie I - Einführung in die Quantenchemie",
+      "title_en": "Physical Chemistry I - Introduction to Quantum Chemistry",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-111-0411-X",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Übungsaufgaben, von denen 50% korrekt gelöst sein müssen Vorlesung \"Physikalische Chemie I\" (3SWS) Übung \"Physikalische Chemie I\" (1SWS)"
+        }
+      ]
+    },
+    {
+      "code": "13-111-0441-X",
+      "title_full": "Physikalische Chemie II - Chemische Thermodynamik und Kinetik",
+      "title_en": "Physical Chemistry II - Chemical Thermodynamics and Kinetics",
+      "lp": 10,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-111-0441-X",
+            "10 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Mündliche Prüfung 30 Min., mit Wichtung: 1 Prüfungsvorleistung: Übungsaufgaben, von denen 50% korrekt gelöst sein müssen Vorlesung \"Physikalische Chemie II\" (6SWS) Übung \"Physikalische Chemie II\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "13-111-0631-N",
+      "title_full": "Einführung in die Theoretische Chemie",
+      "title_en": "Introduction to Theoretical Chemistry",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-111-0631-N",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Prüfungsvorleistung: Praktikumsleistung (5 Versuche/ 5 Antestate/ 5 Protokolle/ 5 Abtestate) Vorlesung \"Einführung in die Theoretische Chemie\" (2SWS) Praktikum \"Einführung in die Theoretische Chemie\" (2SWS)"
+        }
+      ]
+    },
+    {
+      "code": "13-121-0226",
+      "title_full": "Strukturelle Biochemie",
+      "title_en": "Structural Biochemistry",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-121-0226",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Strukturelle Biochemie\" (2SWS) Seminar mit Übungsanteil \"Strukturelle Biochemie\" (2SWS) UNIVERSITÄT LEIPZIG"
+        }
+      ],
+      "inhalt": "Die Studierenden kennen den Aufbau und die Funktionsweise von Proteinen und\nEnzymen und können bioinformatische Analysen zur Struktur und Funktion von\nProteinen durchführen.\n\nVorlesung Strukturelle Biochemie:\nStrukturchemie von Proteinen und DNA/RNA, charakteristische Faltungstypen und\nOligomerstrukturen, Methoden zur Bestimmung von Raumstrukturen, Metall-\nBindung und Strukturchemie von metallhaltigen Proteinen, Struktur und Funktion\nausgewählter Systeme im Bereich der Enzyme und Metalloenzyme,\nMembranproteine, Motorproteine, Signaltransduktion, Fiberproteine, etc.,\nFlexibilität von Proteinen und Konformationsänderungen, Proteinfaltung,\nstrukturbasierte Wirkstoffentwicklung, Strukturvorhersage\n\nSeminar und Übungen Strukturelle Biochemie:\nVisualisierung von Proteinstrukturen zur Analyse von Strukturen einschließlich\nexperimenteller Daten (Kristallographie und Cryo-EM), Protein-Datenbank,\nErstellung publikationsreifer Abbildungen, Überlagerungen, eigene Berechnung\nund Interpretation von Strukturvorhersagen (AlphaFold), Docking, Modellierung,\nMoleküldynamik-Simulationen.",
+      "lehrformen": "• Vorlesung \"Strukturelle Biochemie\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Seminar mit Übungsanteil \"Strukturelle Biochemie\" (2 SWS) = 30 h Präsenzzeit\nund 45 h Selbststudium = 75 h"
+    },
+    {
+      "code": "13-121-0318",
+      "title_full": "Reaktivität in der Organischen Chemie - Organokatalyse",
+      "title_en": "Reactivity in Organic Chemistry - Organocatalysis",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-121-0318",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Reaktivität in der Organischen Chemie - Organokatalyse\" (3SWS) Seminar \"Reaktivität in der Organischen Chemie - Organokatalyse\" (1SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden beherrschen die wichtigsten Konzepte polarer und radikalischer\nReaktivität und können diese für (katalytische) Synthesemethoden für\nFeinchemikalien, Wirkstoffe etc. anwenden.\n\nIm Rahmen der Vorlesung werden insbesondere Grundprinzipien der organischen\nReaktivität besprochen und wie diese in katalytischen Verfahren anwendbar sind.\nIn diesem Kontext werden organokatalytische Methoden zur Aktivierung\nbehandelt. Dabei werden generelle Reaktivitätsprinzipien, Verfahren zur\nReaktionsoptimierung und zur Mechanismusaufklärung an Beispielen diskutiert.\nNeben kovalenten Katalysen sind auch nicht-kovalente Verfahren wie Säure,-\nWasserstoffbrücken- oder Gegenionenkatalyse und deren Kombinationen\nGegenstand des Vorlesungsinhalts.",
+      "lehrformen": "• Vorlesung \"Reaktivität in der Organischen Chemie - Organokatalyse\" (3 SWS) =\n45 h Präsenzzeit und 60 h Selbststudium = 105 h\n• Seminar \"Reaktivität in der Organischen Chemie - Organokatalyse\" (1 SWS) = 15\nh Präsenzzeit und 30 h Selbststudium = 45 h"
+    },
+    {
+      "code": "13-121-0324",
+      "title_full": "Chemische Biologie",
+      "title_en": "Concepts and Methods of Chemical Biology",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-121-0324",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "2. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Sommersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur 90 Min., mit Wichtung: 1 Vorlesung \"Chemische Biologie\" (3SWS) Seminar \"Chemische Biologie\" (1SWS)"
+        }
+      ],
+      "inhalt": "Die Studierenden kennen chemisch-biologische Vorgehensweisen zur\nUntersuchung von Proteinfunktionen mittels niedermolekularer organischer\nSubstanzen.\n\n1. Prinzipielle Ansätze zur Entwicklung chemischer Molekülsonden für die\nAufklärung von Proteinfunktionen\n2. Assayformate für die Untersuchung biologischer Aktivitäten chemischer\nSubstanzen\n3. Enzyme als Zielstrukturen organischer Substanzen\n4. Protein-Protein-Wechselwirkungen als Zielstrukturen für niedermolekulare\norganische Moleküle: Herausforderungen, Lösungsansätze und Fallbeispiele\n5. Bioorthogonale Chemie",
+      "lehrformen": "• Vorlesung \"Chemische Biologie\" (3 SWS) = 45 h Präsenzzeit und 60 h\nSelbststudium = 105 h\n• Seminar \"Chemische Biologie\" (1 SWS) = 15 h Präsenzzeit und 30 h\nSelbststudium = 45 h"
+    },
+    {
+      "code": "13-121-1120",
+      "title_full": "Proteinkristallographie",
+      "title_en": "Protein Crystallography",
+      "lp": 5,
+      "table_fields": [
+        {
+          "label": "Module type",
+          "value": "elective"
+        },
+        {
+          "label": "Module number and ECTS",
+          "value": [
+            "13-121-1120",
+            "5 CP"
+          ]
+        },
+        {
+          "label": "Recommended for",
+          "value": "1./3. Semester"
+        },
+        {
+          "label": "Module availability",
+          "value": "jedes Wintersemester"
+        },
+        {
+          "label": "Examinations and pre-examination requirements",
+          "value": "Modulprüfung: Klausur* 90 Min., mit Wichtung: 3 Praktikumsleistung (2 Versuche, 1 Protokoll)*, mit Wichtung: 1 Vorlesung \"Proteinkristallographie\" (2SWS) Praktikum \"Proteinkristallographie\" (2SWS) * Diese Prüfungsleistungen müssen bestanden sein."
+        }
+      ],
+      "inhalt": "Die Studierenden kennen die Grundlagen und Methoden der\nProteinkristallographie und sind in der Lage anwendungsnahe Fragestellungen\nmittels der erlernten Methoden zu lösen.\n\nMittels der Methode der Röntgenkristallographie können die Raumstrukturen von\norganischen Molekülen, anorganischen Festkörpern sowie von biologischen\nMakromolekülen zu atomarer Auflösung bestimmt werden. In der Vorlesung\nwerden die für Naturwissenschaftler relevanten Grundlagen dieser Methoden\npraxisnah vermittelt. Der Schwerpunkt liegt auf der Biokristallographie.\n\nEs werden u.a. die folgenden Themen behandelt: Kristallisation, Kristalle,\nSymmetrie und Raumgruppen, Röntgenquellen und Detektoren, Datensammlung,\nBeugung von Röntgenstrahlen und Neutronen, Phasenproblem, Phasierung und\nPhasenverfeinerung, Strukturlösung von niedermolekularen Verbindungen mittels\nPattersonfunktion und direkte Methoden, Strukturlösung von Biomolekülen mittels\nmolekularem Ersatz, Schweratomersatz und anomaler Dispersion, Modellbau und\nStrukturvisualisierung, Strukturverfeinerung, Validierung und Interpretation,\nVergleich zur Strukturbestimmung mittels NMR.",
+      "lehrformen": "• Vorlesung \"Proteinkristallographie\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h\n• Praktikum \"Proteinkristallographie\" (2 SWS) = 30 h Präsenzzeit und 45 h\nSelbststudium = 75 h"
+    }
+  ]
+}

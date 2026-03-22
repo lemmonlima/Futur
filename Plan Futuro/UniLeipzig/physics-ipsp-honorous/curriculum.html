@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPSP Honours - Curriculum & Electivas</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .nav-bar {
+            display: flex; gap: 12px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #2c3e50; color: white; padding: 10px 24px; border: none; border-radius: 25px;
+            font-size: 0.95em; font-weight: 600; cursor: pointer; text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: all 0.2s;
+        }
+        .nav-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+        .nav-btn.blue { background: #007bff; }
+        .nav-btn.orange { background: #e67e22; }
+        .nav-btn.green { background: #27ae60; }
+
+        .container {
+            max-width: 1400px; margin: 0 auto; background: white;
+            border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white; padding: 30px; text-align: center;
+        }
+        .header h1 { font-size: 2.2em; margin-bottom: 8px; font-weight: 300; }
+        .header p { font-size: 1.1em; opacity: 0.9; }
+
+        /* ECTS Dashboard */
+        .ects-dashboard {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px; padding: 25px; background: #f8f9fa; border-bottom: 2px solid #e9ecef;
+        }
+        .ects-card {
+            text-align: center; padding: 15px; border-radius: 12px; background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .ects-card .number { font-size: 2em; font-weight: bold; }
+        .ects-card .label { font-size: 0.8em; color: #6c757d; margin-top: 4px; }
+        .ects-card.total .number { color: #2c3e50; }
+        .ects-card.compulsory .number { color: #e74c3c; }
+        .ects-card.elective-phys .number { color: #9b59b6; }
+        .ects-card.elective-nonphys .number { color: #3498db; }
+        .ects-card.thesis .number { color: #f39c12; }
+        .ects-card.remaining .number { color: #27ae60; }
+
+        .progress-bar-container {
+            padding: 0 25px 20px; background: #f8f9fa;
+        }
+        .progress-bar {
+            height: 30px; background: #e9ecef; border-radius: 15px; overflow: hidden;
+            display: flex; position: relative;
+        }
+        .progress-segment {
+            height: 100%; transition: width 0.5s ease;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.75em; font-weight: 600; color: white; white-space: nowrap; overflow: hidden;
+        }
+        .progress-segment.compulsory { background: #e74c3c; }
+        .progress-segment.elective-phys { background: #9b59b6; }
+        .progress-segment.elective-nonphys { background: #3498db; }
+        .progress-segment.thesis { background: #f39c12; }
+
+        /* Tabs */
+        .tabs {
+            display: flex; border-bottom: 2px solid #e9ecef; background: white;
+        }
+        .tab {
+            padding: 15px 30px; cursor: pointer; font-weight: 600; color: #6c757d;
+            border-bottom: 3px solid transparent; transition: all 0.3s; font-size: 0.95em;
+        }
+        .tab:hover { color: #2c3e50; background: #f8f9fa; }
+        .tab.active { color: #007bff; border-bottom-color: #007bff; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        /* Semester Section */
+        .semester-section {
+            margin: 20px 25px; border: 2px solid #e9ecef; border-radius: 12px; overflow: hidden;
+        }
+        .semester-header {
+            padding: 15px 20px; font-weight: 600; font-size: 1.1em;
+            display: flex; justify-content: space-between; align-items: center;
+            cursor: pointer; user-select: none;
+        }
+        .semester-header .sem-ects {
+            background: rgba(255,255,255,0.3); padding: 4px 12px; border-radius: 20px; font-size: 0.85em;
+        }
+        .sem-1 .semester-header { background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; }
+        .sem-2 .semester-header { background: linear-gradient(135deg, #e67e22, #d35400); color: white; }
+        .sem-3 .semester-header { background: linear-gradient(135deg, #f1c40f, #f39c12); color: #2c3e50; }
+        .sem-4 .semester-header { background: linear-gradient(135deg, #27ae60, #229954); color: white; }
+        .sem-5 .semester-header { background: linear-gradient(135deg, #3498db, #2980b9); color: white; }
+        .sem-6 .semester-header { background: linear-gradient(135deg, #9b59b6, #8e44ad); color: white; }
+        .sem-7 .semester-header { background: linear-gradient(135deg, #1abc9c, #16a085); color: white; }
+        .sem-8 .semester-header { background: linear-gradient(135deg, #34495e, #2c3e50); color: white; }
+
+        .semester-modules {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 12px; padding: 15px; background: #fafafa;
+        }
+
+        .module-card {
+            background: white; border-radius: 10px; padding: 15px;
+            border-left: 4px solid #e74c3c; box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            transition: all 0.2s;
+        }
+        .module-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .module-card .code { font-size: 0.75em; color: #6c757d; font-weight: 600; }
+        .module-card .title { font-size: 0.95em; font-weight: 600; color: #2c3e50; margin: 4px 0; }
+        .module-card .meta { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+        .module-card .ects-badge {
+            background: #e74c3c; color: white; padding: 3px 10px; border-radius: 12px;
+            font-size: 0.8em; font-weight: 600;
+        }
+        .module-card .type-badge {
+            font-size: 0.75em; padding: 3px 8px; border-radius: 8px; font-weight: 500;
+        }
+        .type-badge.compulsory { background: #fde8e8; color: #e74c3c; }
+
+        /* Elective Section */
+        .elective-area {
+            margin: 20px 25px; border: 2px solid #e9ecef; border-radius: 12px; overflow: hidden;
+        }
+        .elective-area-header {
+            padding: 15px 20px; background: linear-gradient(135deg, #9b59b6, #8e44ad);
+            color: white; font-weight: 600; font-size: 1.05em;
+            display: flex; justify-content: space-between; align-items: center;
+            cursor: pointer; user-select: none;
+        }
+        .elective-area-header.nonphys {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+        .elective-area-header.sq {
+            background: linear-gradient(135deg, #1abc9c, #16a085);
+        }
+        .elective-area-header .area-info {
+            display: flex; gap: 10px; align-items: center;
+        }
+        .elective-area-header .area-count {
+            background: rgba(255,255,255,0.25); padding: 3px 10px; border-radius: 12px; font-size: 0.8em;
+        }
+        .elective-area-header .arrow {
+            font-size: 1.2em; transition: transform 0.3s;
+        }
+        .elective-area-header .arrow.open { transform: rotate(180deg); }
+
+        .elective-modules {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 12px; padding: 15px; background: #fafafa;
+        }
+        .elective-modules.collapsed { display: none; }
+
+        .elective-card {
+            background: white; border-radius: 10px; padding: 15px;
+            border-left: 4px solid #9b59b6; box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            transition: all 0.2s; cursor: pointer; position: relative;
+        }
+        .elective-card.nonphys { border-left-color: #3498db; }
+        .elective-card.sq { border-left-color: #1abc9c; }
+        .elective-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .elective-card.selected {
+            background: #f3e8ff; border-color: #7c3aed;
+            box-shadow: 0 0 0 2px #7c3aed;
+        }
+        .elective-card.selected.nonphys {
+            background: #e8f4ff; border-color: #2563eb;
+            box-shadow: 0 0 0 2px #2563eb;
+        }
+        .elective-card.selected.sq {
+            background: #e8faf5; border-color: #0d9488;
+            box-shadow: 0 0 0 2px #0d9488;
+        }
+        .elective-card .code { font-size: 0.75em; color: #6c757d; font-weight: 600; }
+        .elective-card .title { font-size: 0.9em; font-weight: 600; color: #2c3e50; margin: 4px 0; }
+        .elective-card .semester-info { font-size: 0.8em; color: #9b59b6; }
+        .elective-card .semester-info.nonphys { color: #3498db; }
+        .elective-card .semester-info.sq { color: #1abc9c; }
+        .elective-card .meta { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+        .elective-card .ects-badge {
+            background: #9b59b6; color: white; padding: 3px 10px; border-radius: 12px;
+            font-size: 0.8em; font-weight: 600;
+        }
+        .elective-card.nonphys .ects-badge { background: #3498db; }
+        .elective-card.sq .ects-badge { background: #1abc9c; }
+        .elective-card .check-indicator {
+            position: absolute; top: 10px; right: 10px; width: 24px; height: 24px;
+            border-radius: 50%; border: 2px solid #ddd; display: flex;
+            align-items: center; justify-content: center; font-size: 14px; transition: all 0.2s;
+        }
+        .elective-card.selected .check-indicator {
+            background: #7c3aed; border-color: #7c3aed; color: white;
+        }
+        .elective-card.selected.nonphys .check-indicator {
+            background: #2563eb; border-color: #2563eb;
+        }
+        .elective-card.selected.sq .check-indicator {
+            background: #0d9488; border-color: #0d9488;
+        }
+
+        /* Rules info */
+        .rules-box {
+            margin: 20px 25px; padding: 20px; background: #fff3cd; border-radius: 12px;
+            border: 1px solid #ffc107;
+        }
+        .rules-box h3 { color: #856404; margin-bottom: 10px; font-size: 1.1em; }
+        .rules-box ul { padding-left: 20px; color: #856404; }
+        .rules-box li { margin-bottom: 6px; font-size: 0.9em; line-height: 1.4; }
+
+        /* Summary panel */
+        .summary-panel {
+            margin: 20px 25px; padding: 20px; background: #e8f5e9; border-radius: 12px;
+            border: 2px solid #4caf50;
+        }
+        .summary-panel h3 { color: #2e7d32; margin-bottom: 12px; }
+        .summary-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px;
+        }
+        .summary-item {
+            background: white; padding: 10px 15px; border-radius: 8px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .summary-item .s-label { font-size: 0.85em; color: #495057; }
+        .summary-item .s-value { font-weight: bold; color: #2c3e50; }
+        .summary-item.ok .s-value { color: #27ae60; }
+        .summary-item.warn .s-value { color: #e74c3c; }
+
+        /* Warning/validation messages */
+        .validation-msg {
+            margin: 10px 25px; padding: 12px 20px; border-radius: 10px; font-size: 0.9em;
+            display: none;
+        }
+        .validation-msg.error { background: #fde8e8; color: #e74c3c; border: 1px solid #e74c3c; display: block; }
+        .validation-msg.success { background: #e8f5e9; color: #27ae60; border: 1px solid #27ae60; display: block; }
+        .validation-msg.info { background: #e3f2fd; color: #1976d2; border: 1px solid #1976d2; display: block; }
+
+        .footer {
+            background: #2c3e50; color: white; padding: 20px; text-align: center; font-size: 0.9em; opacity: 0.8;
+        }
+
+        /* Reset button */
+        .reset-btn {
+            background: #e74c3c; color: white; border: none; padding: 10px 24px;
+            border-radius: 25px; cursor: pointer; font-weight: 600; font-size: 0.9em;
+            transition: all 0.2s; margin-left: 10px;
+        }
+        .reset-btn:hover { background: #c0392b; transform: translateY(-1px); }
+
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.6em; }
+            .ects-dashboard { grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 15px; }
+            .ects-card .number { font-size: 1.5em; }
+            .semester-modules, .elective-modules { grid-template-columns: 1fr; }
+            .tabs { overflow-x: auto; }
+            .tab { padding: 12px 16px; font-size: 0.85em; white-space: nowrap; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        <a href="../../index.html" class="nav-btn">Inicio</a>
+        <a href="modulos.html" class="nav-btn blue">Todos los Modulos</a>
+        <a href="planificador.html" class="nav-btn green">Planificador</a>
+        <a href="https://www.physes.uni-leipzig.de/en/studying/courses-of-study/bachelor-international-physics-studies-program-ipsp-honours/studiengang-bachelor-international-physics-studies-program-ipsp-honours" target="_blank" class="nav-btn orange">Pagina Oficial</a>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>IPSP Honours - Curriculum</h1>
+            <p>B.Sc. International Physics Studies Program | 240 ECTS | 8 Semestres</p>
+        </div>
+
+        <!-- ECTS Dashboard -->
+        <div class="ects-dashboard">
+            <div class="ects-card total">
+                <div class="number" id="total-selected">140</div>
+                <div class="label">ECTS Totales</div>
+            </div>
+            <div class="ects-card compulsory">
+                <div class="number">140</div>
+                <div class="label">Obligatorios</div>
+            </div>
+            <div class="ects-card elective-phys">
+                <div class="number" id="elective-phys-ects">0</div>
+                <div class="label">Electivas Fisica</div>
+            </div>
+            <div class="ects-card elective-nonphys">
+                <div class="number" id="elective-nonphys-ects">0</div>
+                <div class="label">Electivas No-Fisica</div>
+            </div>
+            <div class="ects-card thesis">
+                <div class="number">15</div>
+                <div class="label">Tesis + Coloquio</div>
+            </div>
+            <div class="ects-card remaining">
+                <div class="number" id="remaining-ects">85</div>
+                <div class="label">Faltan</div>
+            </div>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar">
+                <div class="progress-segment compulsory" id="prog-compulsory" style="width: 58.3%">140 Oblig.</div>
+                <div class="progress-segment thesis" id="prog-thesis" style="width: 6.25%">15</div>
+                <div class="progress-segment elective-phys" id="prog-elective-phys" style="width: 0%"></div>
+                <div class="progress-segment elective-nonphys" id="prog-elective-nonphys" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <div class="tab active" data-tab="obligatorios">Obligatorios por Semestre</div>
+            <div class="tab" data-tab="electivas">Electivas de Fisica</div>
+            <div class="tab" data-tab="nofisica">Electivas No-Fisica & SQ</div>
+            <div class="tab" data-tab="resumen">Resumen & Reglas</div>
+        </div>
+
+        <!-- TAB 1: Obligatorios -->
+        <div class="tab-content active" id="tab-obligatorios">
+            <!-- Semester 1 -->
+            <div class="semester-section sem-1">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 1 — Fundamentos</span>
+                    <span class="sem-ects">25 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIEP1</div>
+                        <div class="title">Experimental Physics 1 — Mechanics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPTP1</div>
+                        <div class="title">Theoretical Physics 1 — Classical Mechanics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">10-PHY-BIMA1</div>
+                        <div class="title">Mathematics 1 — Linear Algebra & Calculus</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">9 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 2 -->
+            <div class="semester-section sem-2">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 2 — Termodinamica & Electrodinamica</span>
+                    <span class="sem-ects">30 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIEP2</div>
+                        <div class="title">Experimental Physics 2 — Thermo- and Electrodynamics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPTP2</div>
+                        <div class="title">Theoretical Physics 2 — Electrodynamics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">10-PHY-BIMA2</div>
+                        <div class="title">Mathematics 2 — Multivariable Calculus</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">9 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BWMS</div>
+                        <div class="title">Introduction to Computer-based Physical Modelling</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">5 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 3 -->
+            <div class="semester-section sem-3">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 3 — Ondas EM & Cuantica</span>
+                    <span class="sem-ects">30 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIEP3</div>
+                        <div class="title">Experimental Physics 3 — EM Waves & Quantum Physics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPTP3</div>
+                        <div class="title">Theoretical Physics 3 — Classical Mechanics 2 & Electrodynamics 2</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">10-PHY-BIMA3</div>
+                        <div class="title">Mathematics 3 — Vector Calculus & PDEs</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">9 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIGP1</div>
+                        <div class="title">General Physics Laboratory 1</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">5 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 4 -->
+            <div class="semester-section sem-4">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 4 — Atomica & Cuantica</span>
+                    <span class="sem-ects">25 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIEP4</div>
+                        <div class="title">Experimental Physics 4 — Atomic & Molecular Physics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">7 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPTP4</div>
+                        <div class="title">Theoretical Physics 4 — Quantum Mechanics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIGP2</div>
+                        <div class="title">General Physics Laboratory 2</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">5 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIOMP</div>
+                        <div class="title">Order of Magnitude Physics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">5 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 5 -->
+            <div class="semester-section sem-5">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 5 — Materia Blanda & Estadistica</span>
+                    <span class="sem-ects">15 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIEP5</div>
+                        <div class="title">Experimental Physics 5 — Soft Matter</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">7 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPTP5</div>
+                        <div class="title">Theoretical Physics 5 — Statistical Physics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 6 -->
+            <div class="semester-section sem-6">
+                <div class="semester-header" onclick="toggleSemester(this)">
+                    <span>Semestre 6 — Estado Solido & Lab Avanzado</span>
+                    <span class="sem-ects">15 CP</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIPEP5</div>
+                        <div class="title">Experimental Physics 6 — Solid State Physics</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">7 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card">
+                        <div class="code">12-PHY-BIADL</div>
+                        <div class="title">Advanced Departmental Lab</div>
+                        <div class="meta">
+                            <span class="type-badge compulsory">Obligatorio</span>
+                            <span class="ects-badge">8 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Semester 7-8 -->
+            <div class="semester-section sem-7">
+                <div class="semester-header">
+                    <span>Semestres 7-8 — Especializacion + Tesis</span>
+                    <span class="sem-ects">15 CP tesis + electivas</span>
+                </div>
+                <div class="semester-modules">
+                    <div class="module-card" style="border-left-color: #f39c12;">
+                        <div class="code">12-PHY-BICOL</div>
+                        <div class="title">Bachelor Thesis Colloquium</div>
+                        <div class="meta">
+                            <span class="type-badge" style="background:#fff3cd; color:#856404;">Tesis</span>
+                            <span class="ects-badge" style="background:#f39c12;">5 CP</span>
+                        </div>
+                    </div>
+                    <div class="module-card" style="border-left-color: #f39c12;">
+                        <div class="code">—</div>
+                        <div class="title">Bachelor Thesis (23 semanas)</div>
+                        <div class="meta">
+                            <span class="type-badge" style="background:#fff3cd; color:#856404;">Tesis</span>
+                            <span class="ects-badge" style="background:#f39c12;">10 CP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: Electivas Fisica -->
+        <div class="tab-content" id="tab-electivas">
+            <div class="rules-box">
+                <h3>Reglas de Electivas de Fisica (65 CP necesarios)</h3>
+                <ul>
+                    <li><strong>Area EP</strong> — Experimental Avanzada: Elige <strong>1 modulo</strong> (10 CP)</li>
+                    <li><strong>Area TP</strong> — Teorica Avanzada: Elige <strong>1 modulo</strong> (10 CP)</li>
+                    <li><strong>Area HS</strong> — Seminario Avanzado: Elige <strong>1 modulo</strong> (5 CP)</li>
+                    <li><strong>Area 1</strong> — Especializacion: <strong>40 CP</strong> (hasta 25 CP intro + min 15 CP profundizacion)</li>
+                    <li>Los modulos de EP/TP no elegidos pueden contar en Area 1</li>
+                    <li>Solo 1 seminario adicional de HS puede contar en Area 1</li>
+                </ul>
+            </div>
+
+            <!-- Area EP -->
+            <div class="elective-area" data-area="ep">
+                <div class="elective-area-header" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Area EP — Experimental Avanzada (elige 1, 10 CP)</span>
+                        <span class="area-count" id="ep-count">0/1 seleccionados</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-ep">
+                    <div class="elective-card" data-code="12-PHY-MWPASM" data-ects="10" data-area="ep" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPASM</div>
+                        <div class="title">Advanced Soft Matter and Biological Physics</div>
+                        <div class="semester-info">Sem. 6/7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPE1" data-ects="10" data-area="ep" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPE1</div>
+                        <div class="title">Advanced Solid State Physics</div>
+                        <div class="semester-info">Sem. 6/7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area TP -->
+            <div class="elective-area" data-area="tp">
+                <div class="elective-area-header" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Area TP — Teorica Avanzada (elige 1, 10 CP)</span>
+                        <span class="area-count" id="tp-count">0/1 seleccionados</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-tp">
+                    <div class="elective-card" data-code="12-PHY-MWPT1" data-ects="10" data-area="tp" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPT1</div>
+                        <div class="title">Advanced Quantum Mechanics</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPT2" data-ects="10" data-area="tp" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPT2</div>
+                        <div class="title">Advanced Statistical Physics</div>
+                        <div class="semester-info">Sem. 7/8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area HS -->
+            <div class="elective-area" data-area="hs">
+                <div class="elective-area-header" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Area HS — Seminarios Avanzados (elige 1, 5 CP)</span>
+                        <span class="area-count" id="hs-count">0/1 seleccionados</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-hs">
+                    <div class="elective-card" data-code="12-PHY-MWPSKM" data-ects="5" data-area="hs" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSKM</div>
+                        <div class="title">Specialized Topics of Solid State Physics</div>
+                        <div class="semester-info">Sem. 7/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSWM" data-ects="5" data-area="hs" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSWM</div>
+                        <div class="title">Specialized Topics of Soft Matter Physics</div>
+                        <div class="semester-info">Sem. 7/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSMP" data-ects="5" data-area="hs" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSMP</div>
+                        <div class="title">Specialized Topics of Theoretical & Mathematical Physics</div>
+                        <div class="semester-info">Sem. 7/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSTP" data-ects="5" data-area="hs" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSTP</div>
+                        <div class="title">Specialized Topics of Theoretical Physics</div>
+                        <div class="semester-info">Sem. 7/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area 1: Especializacion -->
+            <div class="elective-area" data-area="spec">
+                <div class="elective-area-header" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Area 1 — Especializacion Fisica (40 CP necesarios)</span>
+                        <span class="area-count" id="spec-count">0 CP seleccionados</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-spec">
+                    <!-- Semiconductor -->
+                    <div class="elective-card" data-code="12-PHY-BW3HL1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3HL1</div>
+                        <div class="title">Semiconductor Physics I</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BW3HL2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3HL2</div>
+                        <div class="title">Laboratory Work in Semiconductors I</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPHLP3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPHLP3</div>
+                        <div class="title">Semiconductor Physics II: Devices</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPHLP5" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPHLP5</div>
+                        <div class="title">Laboratory Work in Semiconductors II</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPHLP6" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPHLP6</div>
+                        <div class="title">Semiconductor Physics III: Optics</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Photonics & Polymer -->
+                    <div class="elective-card" data-code="12-PHY-BW3MO1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3MO1</div>
+                        <div class="title">Introduction to Photonics I</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWMO2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWMO2</div>
+                        <div class="title">Introduction to Polymer Physics</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPEMSP" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPEMSP</div>
+                        <div class="title">Single-Molecule Spectroscopy</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPMON3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPMON3</div>
+                        <div class="title">Active Matter Physics</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Biophysics -->
+                    <div class="elective-card" data-code="12-PHY-BMWEMB" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWEMB</div>
+                        <div class="title">Experimental Methods of Biophysics</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWMED1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWMED1</div>
+                        <div class="title">Introduction to Medical Physics</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPM1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPM1</div>
+                        <div class="title">Cellular Biophysics</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPM3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPM3</div>
+                        <div class="title">Experimental Methods in Biophysics</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPPOC1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPPOC1</div>
+                        <div class="title">Physics of Cancer I</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPPOC2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPPOC2</div>
+                        <div class="title">Physics of Cancer II</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Surfaces & Thin Films -->
+                    <div class="elective-card" data-code="12-PHY-BMWOFP1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWOFP1</div>
+                        <div class="title">Surface Physics, Nanostructures & Thin Films</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWIOM2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWIOM2</div>
+                        <div class="title">Plasma Physics, Thin Film Deposition</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWIOM3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWIOM3</div>
+                        <div class="title">Microstructural Characterization</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSEF1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSEF1</div>
+                        <div class="title">X-Ray Techniques</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPIOM6" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPIOM6</div>
+                        <div class="title">Magnetism</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Quantum Technology -->
+                    <div class="elective-card" data-code="12-PHY-BMWQMAT" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWQMAT</div>
+                        <div class="title">Quantum Matter</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BW3QN1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3QN1</div>
+                        <div class="title">Quantum Physics of Nanostructures</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWQT1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWQT1</div>
+                        <div class="title">Quantum Technology 1</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWQTPR" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWQTPR</div>
+                        <div class="title">Quantum Technology — Lab Course</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWQC1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWQC1</div>
+                        <div class="title">Quantum Communication</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWQS1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWQS1</div>
+                        <div class="title">Quantum Sensing</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPQT2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQT2</div>
+                        <div class="title">Quantum Technology 2</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPQT3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQT3</div>
+                        <div class="title">Quantum Technology 3</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Spin Resonance -->
+                    <div class="elective-card" data-code="12-PHY-BW3MQ1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3MQ1</div>
+                        <div class="title">Spin Resonance I</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPAMR1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPAMR1</div>
+                        <div class="title">Magnetic Resonance & Imaging in Soft Matter</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPMQ3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPMQ3</div>
+                        <div class="title">Nuclear Magnetic Resonance Laboratory</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPMQ4" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPMQ4</div>
+                        <div class="title">Electronic Spin Resonance Laboratory</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Superconductivity -->
+                    <div class="elective-card" data-code="12-PHY-BW3SU1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3SU1</div>
+                        <div class="title">Superconductivity I</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWSUM" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWSUM</div>
+                        <div class="title">Fundamentals of Magnetism</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSUM2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSUM2</div>
+                        <div class="title">Superconductivity II</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSUM3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSUM3</div>
+                        <div class="title">Superconductivity & Magnetism Lab</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Astrophysics -->
+                    <div class="elective-card" data-code="12-PHY-BW3XAS1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3XAS1</div>
+                        <div class="title">Stellar Physics</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWXAS2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWXAS2</div>
+                        <div class="title">Stellar Physics Laboratory</div>
+                        <div class="semester-info">Sem. 6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWXAS3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWXAS3</div>
+                        <div class="title">Extragalactic Astronomy & Cosmology</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BMWXAS4" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWXAS4</div>
+                        <div class="title">Extragalactic Astrophysics Lab</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Nuclear & Particle -->
+                    <div class="elective-card" data-code="12-PHY-MWPKP1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPKP1</div>
+                        <div class="title">Nuclear Physics</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPXT2" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPXT2</div>
+                        <div class="title">Particle Physics</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Computational -->
+                    <div class="elective-card" data-code="12-PHY-BWNUM" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BWNUM</div>
+                        <div class="title">Numerical Methods in Physics</div>
+                        <div class="semester-info">Sem. 4</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BW3CS1" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BW3CS1</div>
+                        <div class="title">Introduction to Computer Simulation I</div>
+                        <div class="semester-info">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Nanoporous & Others -->
+                    <div class="elective-card" data-code="12-PHY-MWPGFP" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPGFP</div>
+                        <div class="title">Physics of Nanoporous Materials</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Theoretical electives -->
+                    <div class="elective-card" data-code="12-PHY-MWPQFG1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQFG1</div>
+                        <div class="title">General Relativity</div>
+                        <div class="semester-info">Sem. 7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPQFG2" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQFG2</div>
+                        <div class="title">Cosmology</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPQFG3" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQFG3</div>
+                        <div class="title">QFT on Curved Spacetimes</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPQFG6" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPQFG6</div>
+                        <div class="title">Practical: QFT & Gravity</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPMMP1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPMMP1</div>
+                        <div class="title">Black Holes</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTET4" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTET4</div>
+                        <div class="title">Relativistic Quantum Field Theory</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSTP1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSTP1</div>
+                        <div class="title">QFT of Many-Particle Systems</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPSTP2" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPSTP2</div>
+                        <div class="title">Statistical Mechanics of Deep Learning</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTKM5" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKM5</div>
+                        <div class="title">Practical: Quantum Statistical Physics</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPXT1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPXT1</div>
+                        <div class="title">Group Theory in Physics</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <!-- Complex Systems -->
+                    <div class="elective-card" data-code="12-PHY-MWPTKS1" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKS1</div>
+                        <div class="title">Stochastic Processes in Physics, Biology & Earth Sci.</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTKS2" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKS2</div>
+                        <div class="title">Non-linear Dynamics & Pattern Formation</div>
+                        <div class="semester-info">Bienal</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTKS3" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKS3</div>
+                        <div class="title">Practical: Complex Systems</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTKM3" data-ects="10" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKM3</div>
+                        <div class="title">Theory of Soft and Bio Matter</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-MWPTKM4" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-MWPTKM4</div>
+                        <div class="title">Practical: Condensed Matter Theory</div>
+                        <div class="semester-info">Sem. 6-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <!-- Open Project Lab -->
+                    <div class="elective-card" data-code="12-PHY-BIOPL" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BIOPL</div>
+                        <div class="title">Open Project Laboratory</div>
+                        <div class="semester-info">Sem. 5</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card" data-code="12-PHY-BIEPP" data-ects="5" data-area="spec" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BIEPP</div>
+                        <div class="title">External Project Oriented Course</div>
+                        <div class="semester-info">Sem. 5-8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: No-Fisica & SQ -->
+        <div class="tab-content" id="tab-nofisica">
+            <div class="rules-box">
+                <h3>Reglas de Electivas No-Fisica (20 CP necesarios)</h3>
+                <ul>
+                    <li><strong>10 CP</strong> del catalogo recomendado (Quimica, Aleman, Sostenibilidad, Geociencias)</li>
+                    <li><strong>10 CP</strong> de cualquier programa de la universidad (idiomas, cualificaciones clave, etc.)</li>
+                    <li>Las clases no-fisicas pueden ser en aleman</li>
+                </ul>
+            </div>
+
+            <!-- German -->
+            <div class="elective-area" data-area="nonphys">
+                <div class="elective-area-header nonphys" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Cursos de Aleman</span>
+                        <span class="area-count" id="german-count">0 CP</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-german">
+                    <div class="elective-card nonphys" data-code="30-PHY-BIPSQ1" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">30-PHY-BIPSQ1</div>
+                        <div class="title">Deutschkurs A1.1</div>
+                        <div class="semester-info nonphys">Sem. 1</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card nonphys" data-code="30-PHY-BIPSQ2" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">30-PHY-BIPSQ2</div>
+                        <div class="title">Deutschkurs A1.2</div>
+                        <div class="semester-info nonphys">Sem. 4</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card nonphys" data-code="30-PHY-BIPSQ3" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">30-PHY-BIPSQ3</div>
+                        <div class="title">Deutschkurs A2</div>
+                        <div class="semester-info nonphys">Sem. 5</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chemistry & Sustainability -->
+            <div class="elective-area" data-area="nonphys">
+                <div class="elective-area-header nonphys" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Quimica, Sostenibilidad & Otros</span>
+                        <span class="area-count" id="other-nonphys-count">0 CP</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-other-nonphys">
+                    <div class="elective-card nonphys" data-code="12-PHY-BIPC" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BIPC</div>
+                        <div class="title">Introduction to Chemistry</div>
+                        <div class="semester-info nonphys">Sem. 1</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card nonphys" data-code="12-PHY-BMWBNE1" data-ects="10" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-PHY-BMWBNE1</div>
+                        <div class="title">Sustainable Development — Fundamentals</div>
+                        <div class="semester-info nonphys">Sem. 5/7</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SQ -->
+            <div class="elective-area" data-area="nonphys">
+                <div class="elective-area-header sq" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>SQ — Cualificaciones Clave</span>
+                        <span class="area-count" id="sq-count">0 CP</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-sq">
+                    <div class="elective-card sq" data-code="12-SQM-63" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-SQM-63</div>
+                        <div class="title">Women in STEM</div>
+                        <div class="semester-info sq">Sem. 4/6/8</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                    <div class="elective-card sq" data-code="12-SQM-64" data-ects="5" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-SQM-64</div>
+                        <div class="title">Sustainable Development — Risk Assessment</div>
+                        <div class="semester-info sq">Sem. 1/5/7</div>
+                        <div class="meta"><span class="ects-badge">5 CP</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Geosciences -->
+            <div class="elective-area" data-area="nonphys">
+                <div class="elective-area-header nonphys" onclick="toggleArea(this)">
+                    <div class="area-info">
+                        <span>Geociencias</span>
+                        <span class="area-count" id="geo-count">0 CP</span>
+                    </div>
+                    <span class="arrow">&#9660;</span>
+                </div>
+                <div class="elective-modules" id="area-geo">
+                    <div class="elective-card nonphys" data-code="12-GGR-NFM-01" data-ects="10" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-GGR-NFM-01</div>
+                        <div class="title">General Geosciences</div>
+                        <div class="semester-info nonphys">Verano</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card nonphys" data-code="12-GEO-MSC-01" data-ects="10" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-GEO-MSC-01</div>
+                        <div class="title">Sediments and Environment</div>
+                        <div class="semester-info nonphys">Invierno</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                    <div class="elective-card nonphys" data-code="12-GEO-MSC-10" data-ects="10" data-area="nonphys" onclick="toggleElective(this)">
+                        <div class="check-indicator"></div>
+                        <div class="code">12-GEO-MSC-10</div>
+                        <div class="title">Sediments and Environment 2</div>
+                        <div class="semester-info nonphys">Verano</div>
+                        <div class="meta"><span class="ects-badge">10 CP</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: Resumen & Reglas -->
+        <div class="tab-content" id="tab-resumen">
+            <div class="rules-box">
+                <h3>Estructura del Programa (240 ECTS)</h3>
+                <ul>
+                    <li><strong>140 CP</strong> — Modulos obligatorios (Sem. 1-6)</li>
+                    <li><strong>10 CP</strong> — Area EP: 1 modulo experimental avanzado</li>
+                    <li><strong>10 CP</strong> — Area TP: 1 modulo teorico avanzado</li>
+                    <li><strong>5 CP</strong> — Area HS: 1 seminario avanzado</li>
+                    <li><strong>40 CP</strong> — Area 1: Especializacion fisica (25 intro + 15 profundizacion)</li>
+                    <li><strong>20 CP</strong> — Area 2: Electivas no-fisicas (10 recomendadas + 10 libres)</li>
+                    <li><strong>15 CP</strong> — Tesis (10 CP) + Coloquio (5 CP)</li>
+                </ul>
+            </div>
+
+            <div class="rules-box" style="background: #e8f5e9; border-color: #4caf50;">
+                <h3 style="color: #2e7d32;">Regla importante</h3>
+                <ul style="color: #2e7d32;">
+                    <li>Un modulo <strong>obligatorio reprobado = fin del estudio</strong></li>
+                    <li>Un modulo electivo reprobado puede reemplazarse por otro electivo</li>
+                    <li>Desde WS 2025/26 se requiere <strong>aleman A1</strong> para admision</li>
+                </ul>
+            </div>
+
+            <div class="summary-panel" id="selection-summary">
+                <h3>Tu Seleccion Actual <button class="reset-btn" onclick="resetAll()">Resetear todo</button></h3>
+                <div class="summary-grid" id="summary-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <div id="validation-messages"></div>
+
+            <div id="selected-list" style="margin: 20px 25px; padding: 20px; background: #f8f9fa; border-radius: 12px;">
+                <h3 style="color: #2c3e50; margin-bottom: 15px;">Electivas Seleccionadas</h3>
+                <div id="selected-items" style="color: #6c757d;">Aun no has seleccionado electivas.</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>IPSP Honours Curriculum Planner — Universitat Leipzig</p>
+        </div>
+    </div>
+
+    <script>
+        // State
+        const selectedElectives = new Set();
+        const COMPULSORY_ECTS = 140;
+        const THESIS_ECTS = 15;
+        const TARGET_TOTAL = 240;
+        const TARGET_ELECTIVE_PHYS = 65;
+        const TARGET_ELECTIVE_NONPHYS = 20;
+
+        // Tab switching
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(tc => tc.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+                if (tab.dataset.tab === 'resumen') updateSummary();
+            });
+        });
+
+        function toggleSemester(header) {
+            const modules = header.nextElementSibling;
+            modules.style.display = modules.style.display === 'none' ? 'grid' : 'none';
+        }
+
+        function toggleArea(header) {
+            const modules = header.nextElementSibling;
+            const arrow = header.querySelector('.arrow');
+            const isCollapsed = modules.classList.contains('collapsed');
+            modules.classList.toggle('collapsed');
+            arrow.classList.toggle('open', isCollapsed);
+        }
+
+        function toggleElective(card) {
+            const code = card.dataset.code;
+            const ects = parseInt(card.dataset.ects);
+
+            if (selectedElectives.has(code)) {
+                selectedElectives.delete(code);
+                card.classList.remove('selected');
+                card.querySelector('.check-indicator').textContent = '';
+            } else {
+                selectedElectives.add(code);
+                card.classList.add('selected');
+                card.querySelector('.check-indicator').textContent = '\u2713';
+            }
+
+            updateDashboard();
+            saveState();
+        }
+
+        function getSelectedECTS(area) {
+            let total = 0;
+            document.querySelectorAll(`.elective-card.selected[data-area="${area}"]`).forEach(card => {
+                total += parseInt(card.dataset.ects);
+            });
+            return total;
+        }
+
+        function updateDashboard() {
+            const physEcts = getSelectedECTS('ep') + getSelectedECTS('tp') + getSelectedECTS('hs') + getSelectedECTS('spec');
+            const nonphysEcts = getSelectedECTS('nonphys');
+            const totalSelected = COMPULSORY_ECTS + THESIS_ECTS + physEcts + nonphysEcts;
+            const remaining = TARGET_TOTAL - totalSelected;
+
+            document.getElementById('total-selected').textContent = totalSelected;
+            document.getElementById('elective-phys-ects').textContent = physEcts;
+            document.getElementById('elective-nonphys-ects').textContent = nonphysEcts;
+            document.getElementById('remaining-ects').textContent = Math.max(0, remaining);
+            document.getElementById('remaining-ects').style.color = remaining <= 0 ? '#27ae60' : remaining <= 20 ? '#f39c12' : '#e74c3c';
+
+            // Progress bar
+            const pComp = (COMPULSORY_ECTS / TARGET_TOTAL * 100);
+            const pThesis = (THESIS_ECTS / TARGET_TOTAL * 100);
+            const pPhys = (physEcts / TARGET_TOTAL * 100);
+            const pNonphys = (nonphysEcts / TARGET_TOTAL * 100);
+            document.getElementById('prog-compulsory').style.width = pComp + '%';
+            document.getElementById('prog-thesis').style.width = pThesis + '%';
+            document.getElementById('prog-elective-phys').style.width = pPhys + '%';
+            document.getElementById('prog-elective-phys').textContent = physEcts > 0 ? physEcts + ' Fis.' : '';
+            document.getElementById('prog-elective-nonphys').style.width = pNonphys + '%';
+            document.getElementById('prog-elective-nonphys').textContent = nonphysEcts > 0 ? nonphysEcts + ' NF' : '';
+
+            // Area counts
+            const epSelected = document.querySelectorAll('.elective-card.selected[data-area="ep"]').length;
+            const tpSelected = document.querySelectorAll('.elective-card.selected[data-area="tp"]').length;
+            const hsSelected = document.querySelectorAll('.elective-card.selected[data-area="hs"]').length;
+            const specEcts = getSelectedECTS('spec');
+
+            document.getElementById('ep-count').textContent = epSelected + '/1 seleccionados';
+            document.getElementById('tp-count').textContent = tpSelected + '/1 seleccionados';
+            document.getElementById('hs-count').textContent = hsSelected + '/1 seleccionados';
+            document.getElementById('spec-count').textContent = specEcts + ' CP seleccionados';
+        }
+
+        function updateSummary() {
+            const physEcts = getSelectedECTS('ep') + getSelectedECTS('tp') + getSelectedECTS('hs') + getSelectedECTS('spec');
+            const nonphysEcts = getSelectedECTS('nonphys');
+            const totalSelected = COMPULSORY_ECTS + THESIS_ECTS + physEcts + nonphysEcts;
+
+            const grid = document.getElementById('summary-grid');
+            const items = [
+                { label: 'Obligatorios', value: COMPULSORY_ECTS + ' CP', ok: true },
+                { label: 'Tesis + Coloquio', value: THESIS_ECTS + ' CP', ok: true },
+                { label: 'Electivas Fisica', value: physEcts + ' / ' + TARGET_ELECTIVE_PHYS + ' CP', ok: physEcts >= TARGET_ELECTIVE_PHYS },
+                { label: 'Electivas No-Fisica', value: nonphysEcts + ' / ' + TARGET_ELECTIVE_NONPHYS + ' CP', ok: nonphysEcts >= TARGET_ELECTIVE_NONPHYS },
+                { label: 'TOTAL', value: totalSelected + ' / ' + TARGET_TOTAL + ' CP', ok: totalSelected >= TARGET_TOTAL },
+            ];
+
+            grid.innerHTML = items.map(item =>
+                `<div class="summary-item ${item.ok ? 'ok' : 'warn'}">
+                    <span class="s-label">${item.label}</span>
+                    <span class="s-value">${item.value} ${item.ok ? '\u2713' : '\u2717'}</span>
+                </div>`
+            ).join('');
+
+            // Selected list
+            const selectedItems = document.getElementById('selected-items');
+            const cards = document.querySelectorAll('.elective-card.selected');
+            if (cards.length === 0) {
+                selectedItems.innerHTML = 'Aun no has seleccionado electivas.';
+            } else {
+                selectedItems.innerHTML = Array.from(cards).map(card =>
+                    `<div style="padding:6px 0; border-bottom: 1px solid #e9ecef;">
+                        <strong>${card.querySelector('.title').textContent}</strong>
+                        <span style="float:right;">${card.dataset.ects} CP</span>
+                    </div>`
+                ).join('');
+            }
+
+            // Validation
+            const msgs = document.getElementById('validation-messages');
+            let html = '';
+            const epSelected = document.querySelectorAll('.elective-card.selected[data-area="ep"]').length;
+            const tpSelected = document.querySelectorAll('.elective-card.selected[data-area="tp"]').length;
+            const hsSelected = document.querySelectorAll('.elective-card.selected[data-area="hs"]').length;
+
+            if (epSelected === 0) html += '<div class="validation-msg error">Falta: Selecciona 1 modulo de Area EP (Experimental Avanzada)</div>';
+            if (epSelected > 1) html += '<div class="validation-msg info">Info: Solo necesitas 1 modulo EP, el extra cuenta en Area 1</div>';
+            if (tpSelected === 0) html += '<div class="validation-msg error">Falta: Selecciona 1 modulo de Area TP (Teorica Avanzada)</div>';
+            if (tpSelected > 1) html += '<div class="validation-msg info">Info: Solo necesitas 1 modulo TP, el extra cuenta en Area 1</div>';
+            if (hsSelected === 0) html += '<div class="validation-msg error">Falta: Selecciona 1 seminario de Area HS</div>';
+            if (physEcts < TARGET_ELECTIVE_PHYS) html += `<div class="validation-msg error">Faltan ${TARGET_ELECTIVE_PHYS - physEcts} CP en electivas de fisica</div>`;
+            if (nonphysEcts < TARGET_ELECTIVE_NONPHYS) html += `<div class="validation-msg error">Faltan ${TARGET_ELECTIVE_NONPHYS - nonphysEcts} CP en electivas no-fisica</div>`;
+            if (totalSelected >= TARGET_TOTAL && physEcts >= TARGET_ELECTIVE_PHYS && nonphysEcts >= TARGET_ELECTIVE_NONPHYS && epSelected >= 1 && tpSelected >= 1 && hsSelected >= 1) {
+                html += '<div class="validation-msg success">Tu plan cumple con los 240 ECTS requeridos!</div>';
+            }
+            msgs.innerHTML = html;
+        }
+
+        function resetAll() {
+            selectedElectives.clear();
+            document.querySelectorAll('.elective-card.selected').forEach(card => {
+                card.classList.remove('selected');
+                card.querySelector('.check-indicator').textContent = '';
+            });
+            updateDashboard();
+            updateSummary();
+            localStorage.removeItem('ipsp-curriculum-selected');
+        }
+
+        // Persistence
+        function saveState() {
+            localStorage.setItem('ipsp-curriculum-selected', JSON.stringify([...selectedElectives]));
+        }
+
+        function loadState() {
+            try {
+                const saved = JSON.parse(localStorage.getItem('ipsp-curriculum-selected'));
+                if (saved && Array.isArray(saved)) {
+                    saved.forEach(code => {
+                        const card = document.querySelector(`.elective-card[data-code="${code}"]`);
+                        if (card) {
+                            selectedElectives.add(code);
+                            card.classList.add('selected');
+                            card.querySelector('.check-indicator').textContent = '\u2713';
+                        }
+                    });
+                    updateDashboard();
+                }
+            } catch(e) {}
+        }
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+            loadState();
+            updateDashboard();
+        });
+    </script>
+</body>
+</html>

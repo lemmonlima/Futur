@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Quimio — Grupo Taute · Plan Futuro</title>
+    <style>
+        :root { --accent: #1e7e34; --accent-light: #27ae60; --accent-bg: rgba(30,126,52,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #fafbfc;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        .nav {
+            background: white;
+            border-bottom: 1px solid #e9ecef;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+        .nav a:hover { text-decoration: underline; }
+        .copy-btn {
+            margin-left: auto;
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .copy-btn:hover { opacity: 0.9; }
+        .hero {
+            background: linear-gradient(135deg, #1e7e34 0%, #27ae60 50%, #2ecc71 100%);
+            color: white;
+            padding: 48px 24px 56px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 2.2em; font-weight: 700; letter-spacing: 0.5px; }
+        .hero p { font-size: 1.1em; opacity: 0.95; margin-top: 8px; font-weight: 300; }
+        .wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 24px 48px;
+        }
+        section {
+            margin-top: 40px;
+            padding-top: 28px;
+            border-top: 1px solid #e9ecef;
+        }
+        section:first-of-type { margin-top: 32px; padding-top: 0; border-top: 0; }
+        h2 {
+            font-size: 1.35em;
+            color: var(--accent);
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+        h3 {
+            font-size: 1.1em;
+            color: #444;
+            margin: 20px 0 10px;
+            font-weight: 700;
+        }
+        h3:first-child { margin-top: 0; }
+        .meta {
+            display: grid;
+            gap: 6px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .meta strong { color: #333; }
+        p { margin-bottom: 12px; }
+        ul { margin: 12px 0 12px 20px; }
+        li { margin-bottom: 6px; }
+        .semester {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #e9ecef;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+        }
+        .semester-head {
+            background: var(--accent-bg);
+            padding: 12px 18px;
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 1em;
+        }
+        .semester-body { padding: 14px 18px 18px; }
+        .mod {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.92em;
+        }
+        .mod:last-child { border-bottom: 0; }
+        .mod-name { font-weight: 600; color: #2c3e50; }
+        .mod-meta { font-size: 0.85em; color: #666; margin-top: 2px; }
+        .mod-desc { font-size: 0.88em; color: #555; margin-top: 6px; line-height: 1.5; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75em; font-weight: 600; margin-left: 6px; }
+        .badge.obligatorio { background: #e8f5e9; color: #2e7d32; }
+        .badge.wp { background: #e0f2f1; color: #00695c; }
+        .badge.tesis { background: #fff3e0; color: #e65100; }
+        .badge.nicht { background: #f3e5f5; color: #6a1b9a; }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.7em; }
+            .wrap { padding: 0 16px 32px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="../index.html">← Plan Futuro</a>
+        <a href="../UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Taute">Planificador BSc</a>
+        <a href="../UniLeipzig/physics-ipsp-master/planificador.html?plan=Taute">Planificador MSc</a>
+        <button type="button" id="copy-plan-btn" class="copy-btn" onclick="copyPlanToClipboard()">Copiar plan</button>
+    </nav>
+
+    <header class="hero">
+        <h1>Plan Quimio</h1>
+        <p>Grupo Taute · Systems Biophysics of Microbial Dynamics · PDI Leipzig</p>
+    </header>
+
+    <div class="wrap">
+        <section>
+            <h2>Instituto</h2>
+            <p><strong>Peter Debye Institut für Physik der weichen Materie</strong> · Linnéstraße 5, 04103 Leipzig</p>
+        </section>
+
+        <section>
+            <h2>Systems Biophysics of Microbial Dynamics — Head: Prof. Dr. Katja Taute (grupo principal)</h2>
+            <h3>Enfoque del grupo</h3>
+            <p>Las bacterias llevan miles de millones de años perfeccionando cómo encontrar comida en entornos complejos. El mecanismo que usan — alternar entre nadar en línea recta (run) y girar aleatoriamente (tumble), sesgando la frecuencia de giros según si la concentración de nutrientes está aumentando o disminuyendo — es físicamente una caminata aleatoria sesgada, es decir, un proceso estocástico. Taute estudia exactamente esa física: cómo la información química del entorno se traduce en movimiento dirigido a nivel de bacteria individual, y cómo ese comportamiento individual genera patrones colectivos cuando son miles de bacterias interactuando.</p>
+            <h3>Qué harías concretamente en Taute</h3>
+            <p>Trackearías bacterias individuales en 3D usando microscopía de fluorescencia de alta velocidad — cámaras que capturan cientos de fotogramas por segundo para seguir el movimiento rápido de una bacteria. Construirías gradientes controlados de nutrientes o atractivos químicos en cámaras microfluídicas — pequeños canales donde el gradiente está perfectamente definido matemáticamente. Introducirías una población bacteriana y observarías cómo responde: ¿cambia la frecuencia de giros? ¿Se acumula la población en ciertas regiones? Con software de tracking reconstruirías las trayectorias 3D completas de miles de bacterias individuales y analizarías estadísticamente su comportamiento: distribuciones de tiempos de run, distribuciones de ángulos de tumble, y cómo todo eso cambia según el gradiente. En la computadora: construirías simulaciones de caminata aleatoria sesgada para reproducir el comportamiento observado, y ajustarías modelos estocásticos a los datos para extraer parámetros biofísicos del sistema de quimiotaxis.</p>
+            <h3>Futuro desde Taute</h3>
+            <ul>
+                <li>Doctorado en biofísica microbiana, sistemas complejos o ecología cuantitativa — campo con conexiones crecientes a medicina y biotecnología</li>
+                <li>PostDoc en grupos de biofísica de sistemas, ecología microbiana cuantitativa o biología sintética</li>
+                <li>Biotecnología: diseño de bacterias con comportamientos de motilidad programados, por ejemplo bacterias que buscan tumores sólidos para entregar fármacos directamente (un área activa de investigación terapéutica)</li>
+                <li>Con formación adicional en genómica computacional (que este plan facilita a través de los módulos de evolución): posibilidad de conectar con grupos computacionales del MPI EVA como Kelso o Ben Peter, ya que el perfil cuantitativo y estadístico es transferible</li>
+                <li>Carrera académica en biofísica de sistemas o ecología cuantitativa</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Statistical Physics of Evolution — Head: Prof. Dr. Ralf Steuer (grupo secundario)</h2>
+            <h3>Enfoque del grupo</h3>
+            <p>Steuer trabaja en la intersección entre física estadística y biología evolutiva microbiana. Las preguntas centrales son: ¿cómo funcionan las redes metabólicas de las bacterias — las miles de reacciones químicas que ocurren simultáneamente en una célula — y qué las hace robustas o vulnerables? ¿Qué límites físicos fundamentales existen para el crecimiento y la eficiencia metabólica? ¿Cómo pueden describirse procesos evolutivos con el lenguaje de la física estadística? Es el grupo más teórico y computacional de los dos — genera menos datos experimentales propios y más modelos y análisis de datos de otros grupos.</p>
+            <h3>Qué harías concretamente en Steuer</h3>
+            <p>El trabajo sería predominantemente computacional y teórico. Construirías modelos matemáticos de redes metabólicas usando análisis de flujo metabólico (un método que calcula qué rutas bioquímicas son óptimas dado un objetivo, como el crecimiento máximo). Analizarías grandes conjuntos de datos transcriptómicos y proteómicos públicos para entender cómo las bacterias ajustan su metabolismo en respuesta a cambios ambientales. Usarías herramientas de física estadística — teoría de la información, entropía, principios variacionales — para caracterizar redes biológicas y derivar predicciones sobre su comportamiento. También construirías modelos de dinámica evolutiva: cómo cambia la composición de una población bacteriana bajo selección, y qué estrategias metabólicas son evolutivamente estables.</p>
+            <h3>Futuro desde Steuer</h3>
+            <ul>
+                <li>Doctorado en biofísica computacional, biología de sistemas o ecología evolutiva cuantitativa</li>
+                <li>PostDoc en grupos de biología de sistemas computacional — un campo en expansión con presencia fuerte en institutos europeos como el EMBL, el MPI de Bioquímica, o el Sanger Institute</li>
+                <li>Con la base computacional y estadística de este plan: acceso directo a grupos del MPI EVA que trabajan con grandes conjuntos de datos genómicos y modelos estadísticos poblacionales (Kelso, Ben Peter) — el salto requiere aprender genómica por cuenta propia pero el perfil matemático es exactamente el correcto</li>
+                <li>Industria biotecnológica en diseño metabólico: empresas que diseñan bacterias para producir biocombustibles, proteínas terapéuticas o compuestos químicos — Steuer trabaja directamente en la física de esos procesos</li>
+                <li>Carrera académica en bioinformática, biología de sistemas o ecología cuantitativa</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>B.Sc. IPSP Honours — 240 LP — 8 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 1 (WS, 25 LP) — Fundamentos</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP1 — Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Fuerzas, movimiento, oscilaciones. Bacterias nadan en régimen de bajo número de Reynolds; esta base construye la física de ese movimiento.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP1 — Classical Mechanics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Energías y potenciales; lenguaje de los paisajes de quimiotaxis.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 1</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Álgebra lineal y cálculo.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 2 (SS, 30 LP) — Thermo & ED</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP2 — Thermo & Electrodynamics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Termodinámica; la difusión de moléculas crea los gradientes que las bacterias detectan.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP2 — Electrodynamics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Base para microscopios de fluorescencia.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 2</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo multivariable y EDOs; primer paso hacia EDPs de difusión.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Computer-based Modelling</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Python; Taute analiza miles de trayectorias con Python.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 3 (WS, 30 LP) — Ondas EM & Cuántica</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP3 — EM Waves & Quantum</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Óptica; el tracking usa microscopía de fluorescencia de alta velocidad.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP3 — Classical Mechanics 2 & Electrodynamics 2</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Base para hidrodinámica y dinámica de fluidos (entorno donde nadan las bacterias).</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 3</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo vectorial y EDPs; difusión-advección en gradientes químicos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 1</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Rigor experimental.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 4 (SS, 30 LP) — Atómica & QM</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP4 — Atomic & Molecular Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Espectroscopía; fluoróforos para marcar bacterias.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP4 — Quantum Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">QM formal.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 2</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Experimentos de óptica para microscopía.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Order of Magnitude Physics</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Estimaciones: ¿gradiente detectable? ¿Tiempo de difusión? Crítico para diseñar experimentos de quimiotaxis.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Numerical Methods in Physics</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Ajustar modelos estocásticos a miles de trayectorias requiere optimización numérica.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 5 (WS, 30 LP) — Materia blanda & Estadística</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP5 — Soft Matter</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Fluidos, coloides, difusión. Bacterias en fluidos viscosos, moviéndose con flagelos; física del entorno del grupo Taute.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP5 — Statistical Physics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Quimiotaxis es estadísticamente un proceso de Markov; tiempos de nado siguen Poisson. Lenguaje de todo el análisis del grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Grundlagen der Evolution (11-201-5103)</span> <span class="badge nicht">5 LP · Nichtphysikalisch libre</span>
+                        <div class="mod-desc">Evolución: selección natural, deriva, especiación. La quimiotaxis evolucionó como estrategia óptima; abre también la puerta al grupo Steuer.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Einführung in die Biochemie (11-201-5101)</span> <span class="badge nicht">5 LP · Nichtphysikalisch libre</span>
+                        <div class="mod-desc">Receptores de quimiotaxis son proteínas; sistemas de señalización que convierten detección química en cambio de rotación del flagelo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Systems Biophysics (12-PHY-BMWESB)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Motilidad bacteriana, quimiotaxis, dinámica eco-evolutiva, teoría de juegos. Describe directamente el trabajo del grupo Taute.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 6 (SS, 35 LP) — Sólido & Lab Avanzado ★</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP6 — Solid State Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Completa el núcleo experimental.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Advanced Departmental Lab</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Experimentos incluyendo microscopía láser; tracking de bacterias usa microscopía de fluorescencia.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Soft Matter & Biological Physics (12-PHY-MWPASM)</span> <span class="badge wp">10 LP · EP Avanzada</span>
+                        <div class="mod-desc">Coloides activos, fluidos viscoelásticos, sistemas vivos. Bacterias son partículas activas autopropulsadas.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">External Project — grupo Taute (12-PHY-BIEPP)</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Pasantía: tracking 3D, cámaras de alta velocidad, software de análisis. Entrada estratégica al grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Active Matter Physics (12-PHY-MWPMON3)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Materia activa: unidades que convierten energía en movimiento. Bacterias nadando, flagelos, enjambres. Campo de Taute y Cichos.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 7 (WS, 25 LP) — Especialización</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Stochastic Processes in Physics, Biology and Earth Sciences (12-PHY-MWPTKS1)</span> <span class="badge wp">10 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Caminatas aleatorias, difusión, Fokker-Planck, Markov, Poisson. La quimiotaxis es una caminata aleatoria sesgada (run-tumble); sin este módulo no se puede analizar cuantitativamente las trayectorias. Módulo más importante del plan.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Computer Simulation I (12-PHY-BW3CS1)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Monte Carlo, dinámica molecular; Taute construye simulaciones de poblaciones bacterianas.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Spec. Topics of Soft Matter Physics (12-PHY-MWPSWM)</span> <span class="badge wp">5 LP · Hauptseminar</span>
+                        <div class="mod-desc">Seminario de investigación actual.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Biophysical Methods (12-PHY-BMWEMB)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Panorama de técnicas biofísicas; contextualiza tracking y microscopía de alta velocidad.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 8 (SS, 35 LP) — Tesis BSc ★</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Bachelor Thesis + Kolloquium</span> <span class="badge tesis">15 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas en el grupo Taute: efecto de viscosidad en quimiotaxis, comportamiento colectivo en gradientes complejos, etc.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Advanced Statistical Physics (12-PHY-MWPT2)</span> <span class="badge wp">10 LP · TP Avanzada</span>
+                        <div class="mod-desc">Fenómenos críticos, no-equilibrio. Enjambres bacterianos exhiben transiciones de fase (movimiento desorganizado → coordinado).</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Numerical Approaches to Theoretical Physics (12-PHY-BMWNUM)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Python/Julia avanzado; decenas de miles de trayectorias y ajuste de modelos estocásticos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Quantitative Systems Biophysics (12-PHY-MWPQSB)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Señalización molecular, robustez, estocasticidad. El sistema de quimiotaxis es un sistema de señalización; este módulo da herramientas cuantitativas para entenderlo internamente.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>M.Sc. IPSP — 60 LP — 2 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 9 (WS, 30 LP) — Vertiefung + Forschung</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Research Practice — grupo Taute (12-PHY-MFS)</span> <span class="badge obligatorio">15 LP · Obligatorio MSc</span>
+                        <div class="mod-desc">Inserción en el laboratorio: muestras bacterianas, microscopía 3D de alta velocidad, software de tracking, análisis estadístico de trayectorias. Define el proyecto de la Masterarbeit.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Non-linear Dynamics & Pattern Formation (12-PHY-MWPTKS2)</span> <span class="badge wp">10 LP · Electivo MSc</span>
+                        <div class="mod-desc">Bifurcaciones, caos, formación de patrones espaciotemporales. Poblaciones bacterianas exhiben bandas de quimiotaxis, enjambres, frentes de invasión; este módulo da la física matemática de cómo emergen.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Practical Course: Complex Systems (12-PHY-MWPTKS3)</span> <span class="badge wp">5 LP · Electivo MSc</span>
+                        <div class="mod-desc">Proyecto computacional en sistemas complejos; simulaciones de comportamiento colectivo adaptables a la tesis (p. ej. colonización de un gradiente químico).</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 10 (SS, 30 LP) — Masterarbeit</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Masterarbeit + Verteidigung</span> <span class="badge tesis">30 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas de investigación original en el grupo Taute; defensa pública y puerta al doctorado.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <p style="margin-top: 32px;"><a href="../index.html" style="color: var(--accent); font-weight: 600;">← Volver al hub Plan Futuro</a></p>
+    </div>
+    <script>
+        function copyPlanToClipboard() {
+            var wrap = document.querySelector('.wrap');
+            var text = (wrap ? wrap.innerText : document.body.innerText) || '';
+            var title = document.querySelector('.hero h1');
+            if (title) text = title.textContent + '\n' + (document.querySelector('.hero p') ? document.querySelector('.hero p').textContent + '\n\n' : '') + text;
+            navigator.clipboard.writeText(text).then(function() {
+                var btn = document.getElementById('copy-plan-btn');
+                if (btn) { var t = btn.textContent; btn.textContent = 'Copiado'; setTimeout(function() { btn.textContent = t; }, 2000); }
+            }).catch(function() { alert('No se pudo copiar al portapapeles.'); });
+        }
+    </script>
+</body>
+</html>

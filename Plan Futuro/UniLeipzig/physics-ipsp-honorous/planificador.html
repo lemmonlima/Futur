@@ -1,0 +1,2431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPSP Honours - Planificador de Semestres</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh; padding: 20px;
+        }
+        .nav-bar {
+            display: flex; gap: 12px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #2c3e50; color: white; padding: 10px 24px; border: none; border-radius: 25px;
+            font-size: 0.95em; font-weight: 600; cursor: pointer; text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: all 0.2s;
+        }
+        .nav-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.2); }
+        .nav-btn.blue { background: #007bff; }
+        .nav-btn.orange { background: #e67e22; }
+        .nav-btn.green { background: #27ae60; }
+
+        .container {
+            max-width: 1500px; margin: 0 auto; background: white;
+            border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white; padding: 30px; text-align: center;
+        }
+        .header h1 { font-size: 2em; font-weight: 300; margin-bottom: 6px; }
+        .header p { font-size: 1em; opacity: 0.85; }
+
+        /* Dashboard */
+        .dashboard {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px; padding: 20px; background: #f8f9fa; border-bottom: 2px solid #e9ecef;
+        }
+        .dash-card {
+            text-align: center; padding: 12px 8px; border-radius: 10px; background: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05); transition: all 0.2s; cursor: pointer;
+        }
+        .dash-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .area-detail-head {
+            display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+        }
+        .area-detail-head h3 { font-size: 1.1em; color: #2c3e50; }
+        .area-detail-head .area-status {
+            font-size: 0.85em; font-weight: 600; padding: 4px 12px; border-radius: 12px;
+        }
+        .area-status.done { background: #d4edda; color: #155724; }
+        .area-status.pending { background: #fff3cd; color: #856404; }
+        .area-detail-desc { font-size: 0.82em; color: #6c757d; margin-bottom: 14px; line-height: 1.4; }
+        .area-detail-section { margin-bottom: 14px; }
+        .area-detail-section h4 { font-size: 0.82em; color: #495057; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .area-detail-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px;
+        }
+        .area-mod {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 8px 12px; border-radius: 8px; background: white; font-size: 0.82em;
+            border-left: 3px solid #e9ecef; cursor: pointer; transition: box-shadow 0.15s;
+        }
+        .area-mod:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .area-mod .am-info { flex: 1; min-width: 0; }
+        .area-mod .am-title { font-weight: 600; color: #2c3e50; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .area-mod .am-sub { font-size: 0.88em; color: #adb5bd; }
+        .area-mod .am-lp { font-weight: 700; margin-left: 8px; white-space: nowrap; }
+        .area-mod.picked { border-left-color: #27ae60; background: #f0faf3; }
+        .area-mod.picked .am-lp { color: #27ae60; }
+        .area-mod.picked .am-title::after { content: ' \2713'; color: #27ae60; }
+        .area-mod.available { border-left-color: #dee2e6; opacity: 0.6; }
+        .area-mod.available .am-lp { color: #adb5bd; }
+        .dash-card .num { font-size: 1.6em; font-weight: bold; }
+        .dash-card .lbl { font-size: 0.72em; color: #6c757d; margin-top: 2px; line-height: 1.2; }
+        .dash-card .sub { font-size: 0.7em; color: #adb5bd; }
+        .c-total .num { color: #2c3e50; }
+        .c-obl .num { color: #6c757d; }
+        .c-ep .num { color: #e74c3c; }
+        .c-tp .num { color: #9b59b6; }
+        .c-hs .num { color: #e67e22; }
+        .c-wp1 .num { color: #27ae60; }
+        .c-wp2 .num { color: #3498db; }
+        .c-thesis .num { color: #f39c12; }
+        .c-left .num { color: #95a5a6; }
+
+        .progress-wrap { padding: 0 20px 15px; background: #f8f9fa; }
+        .progress-bar {
+            height: 24px; background: #e9ecef; border-radius: 12px; overflow: hidden;
+            display: flex;
+        }
+        .prog-seg {
+            height: 100%; display: flex; align-items: center; justify-content: center;
+            font-size: 0.65em; font-weight: 600; color: white; white-space: nowrap;
+            overflow: hidden; transition: width 0.4s ease;
+        }
+        .prog-obl { background: #6c757d; }
+        .prog-thesis { background: #f39c12; }
+        .prog-ep { background: #e74c3c; }
+        .prog-tp { background: #9b59b6; }
+        .prog-hs { background: #e67e22; }
+        .prog-wp1 { background: #27ae60; }
+        .prog-wp2 { background: #3498db; }
+
+        /* Semester grid */
+        .sem-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 12px; padding: 20px;
+        }
+        .sem-card {
+            border: 2px solid #e9ecef; border-radius: 12px; overflow: hidden;
+            display: flex; flex-direction: column; min-height: 280px;
+        }
+        .sem-head {
+            padding: 12px 15px; color: white; font-weight: 600; font-size: 0.9em;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .sem-head .sem-lp {
+            background: rgba(255,255,255,0.25); padding: 3px 10px; border-radius: 12px;
+            font-size: 0.8em;
+        }
+        .s1 .sem-head { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+        .s2 .sem-head { background: linear-gradient(135deg, #e67e22, #d35400); }
+        .s3 .sem-head { background: linear-gradient(135deg, #f1c40f, #f39c12); color: #2c3e50; }
+        .s4 .sem-head { background: linear-gradient(135deg, #27ae60, #229954); }
+        .s5 .sem-head { background: linear-gradient(135deg, #3498db, #2980b9); }
+        .s6 .sem-head { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+        .s7 .sem-head { background: linear-gradient(135deg, #1abc9c, #16a085); }
+        .s8 .sem-head { background: linear-gradient(135deg, #34495e, #2c3e50); }
+        .s9 .sem-head { background: linear-gradient(135deg, #95a5a6, #7f8c8d); }
+        .s10 .sem-head { background: linear-gradient(135deg, #2c3e50, #1f2d3a); }
+
+        .sem-body { padding: 10px; flex: 1; display: flex; flex-direction: column; gap: 6px; background: #fafafa; }
+        .sem-load {
+            height: 4px; background: #e9ecef; border-radius: 2px; margin: 0 0 4px;
+        }
+        .sem-load-fill { height: 100%; border-radius: 2px; transition: width 0.3s; background: #27ae60; }
+        .sem-load-fill.warn { background: #e67e22; }
+        .sem-load-fill.over { background: #e74c3c; }
+
+        .mod-pill {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 8px 10px; border-radius: 8px; font-size: 0.8em;
+            border-left: 3px solid #6c757d; background: white; cursor: pointer;
+            transition: box-shadow 0.15s;
+        }
+        .mod-pill:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .mod-pill .mod-info { flex: 1; min-width: 0; }
+        .mod-pill .mod-title {
+            font-weight: 600; color: #2c3e50; white-space: nowrap;
+            overflow: hidden; text-overflow: ellipsis;
+        }
+        .mod-pill .mod-code { font-size: 0.85em; color: #adb5bd; }
+        .mod-pill .mod-lp {
+            font-weight: 700; font-size: 0.85em; margin-left: 8px; white-space: nowrap;
+        }
+        .mod-pill.fixed { opacity: 0.7; border-left-color: #6c757d; }
+        .mod-pill.fixed .mod-lp { color: #6c757d; }
+        .mod-pill.thesis-mod { border-left-color: #f39c12; }
+        .mod-pill.thesis-mod .mod-lp { color: #f39c12; }
+        .mod-pill.elective { border-left-color: #27ae60; cursor: default; }
+        .mod-pill.elective .mod-lp { color: #27ae60; }
+        .mod-pill.area-ep { border-left-color: #e74c3c; }
+        .mod-pill.area-ep .mod-lp { color: #e74c3c; }
+        .mod-pill.area-tp { border-left-color: #9b59b6; }
+        .mod-pill.area-tp .mod-lp { color: #9b59b6; }
+        .mod-pill.area-hs { border-left-color: #e67e22; }
+        .mod-pill.area-hs .mod-lp { color: #e67e22; }
+        .mod-pill.area-wp1 { border-left-color: #27ae60; }
+        .mod-pill.area-wp1 .mod-lp { color: #27ae60; }
+        .mod-pill.area-wp2 { border-left-color: #3498db; }
+        .mod-pill.area-wp2 .mod-lp { color: #3498db; }
+
+        .mod-area-tag {
+            font-size: 0.65em; padding: 1px 5px; border-radius: 4px; color: white;
+            margin-left: 4px; font-weight: 600; vertical-align: middle;
+        }
+        .tag-ep { background: #e74c3c; }
+        .tag-tp { background: #9b59b6; }
+        .tag-hs { background: #e67e22; }
+        .tag-wp1 { background: #27ae60; }
+        .tag-wp2 { background: #3498db; }
+        .tag-bio { background: #16a085; }
+        .tag-geo { background: #d35400; }
+        .tag-cs { background: #34495e; }
+        .tag-zusatz { background: #7f8c8d; }
+
+        .remove-btn {
+            background: none; border: none; color: #e74c3c; cursor: pointer;
+            font-size: 1.1em; padding: 0 4px; opacity: 0.5; transition: opacity 0.2s;
+        }
+        .remove-btn:hover { opacity: 1; }
+
+        .mod-pill[draggable="true"] { cursor: grab; }
+        .mod-pill[draggable="true"]:active { cursor: grabbing; }
+        .mod-pill.dragging { opacity: 0.3; transform: scale(0.95); transition: opacity 0.15s, transform 0.15s; }
+        .sem-body.drag-over { background: #e3f2fd !important; outline: 2px dashed #1565c0; outline-offset: -2px; border-radius: 0 0 10px 10px; }
+
+        /* iOS Safari: evita selección/callouts mientras intentas “mover” módulos */
+        .mod-pill { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+        .mod-pill[draggable="true"] { touch-action: none; }
+        .sem-body { -webkit-user-select: none; user-select: none; }
+
+        .add-btn {
+            display: flex; align-items: center; justify-content: center; gap: 6px;
+            padding: 8px; border: 2px dashed #ccc; border-radius: 8px; background: transparent;
+            color: #999; font-size: 0.8em; cursor: pointer; transition: all 0.2s; margin-top: auto;
+        }
+        .add-btn:hover { border-color: #007bff; color: #007bff; background: #f0f7ff; }
+
+        /* Validation */
+        .validation { padding: 15px 20px; }
+        .val-msg {
+            padding: 10px 15px; border-radius: 8px; font-size: 0.85em; margin-bottom: 8px;
+        }
+        .val-msg.error { background: #fde8e8; color: #c0392b; border: 1px solid #e74c3c; }
+        .val-msg.warn { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
+        .val-msg.ok { background: #d4edda; color: #155724; border: 1px solid #28a745; }
+        .val-msg.info { background: #d1ecf1; color: #0c5460; border: 1px solid #17a2b8; }
+
+        /* Modal */
+        .modal-overlay {
+            display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+            z-index: 1000; justify-content: center; align-items: flex-start; padding: 40px 20px;
+            overflow-y: auto;
+        }
+        .modal-overlay.open { display: flex; }
+        .modal {
+            background: white; border-radius: 15px; width: 100%; max-width: 750px;
+            max-height: 80vh; display: flex; flex-direction: column; overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .modal-head {
+            padding: 20px 25px; background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white; border-radius: 15px 15px 0 0; flex-shrink: 0;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .modal-head h2 { font-size: 1.2em; font-weight: 400; }
+        .modal-close {
+            background: none; border: none; color: rgba(255,255,255,0.7); font-size: 1.5em;
+            cursor: pointer; padding: 0 5px;
+        }
+        .modal-close:hover { color: white; }
+
+        .modal-tabs {
+            display: flex; border-bottom: 2px solid #e9ecef; background: #f8f9fa;
+            overflow-x: auto; flex-shrink: 0;
+        }
+        .modal-tab {
+            padding: 10px 16px; cursor: pointer; font-weight: 600; font-size: 0.8em;
+            color: #6c757d; border-bottom: 3px solid transparent; transition: all 0.2s;
+            white-space: nowrap;
+        }
+        .modal-tab:hover { color: #2c3e50; background: #eef; }
+        .modal-tab.active { border-bottom-color: #007bff; color: #007bff; }
+        .modal-tab .tab-badge {
+            font-size: 0.8em; padding: 1px 6px; border-radius: 8px; margin-left: 4px;
+            color: white; font-weight: 700;
+        }
+        .modal-tab .tab-badge.bg-ep { background: #e74c3c; }
+        .modal-tab .tab-badge.bg-tp { background: #9b59b6; }
+        .modal-tab .tab-badge.bg-hs { background: #e67e22; }
+        .modal-tab .tab-badge.bg-wp1 { background: #27ae60; }
+        .modal-tab .tab-badge.bg-wp2 { background: #3498db; }
+        .modal-tab .tab-badge.bg-bio { background: #16a085; }
+        .modal-tab .tab-badge.bg-geo { background: #d35400; }
+        .modal-tab .tab-badge.bg-math { background: #9b59b6; }
+        .mod-area-tag.tag-math { background: #9b59b6; }
+        .pick-card.locked { opacity: 0.45; border-color: #e9ecef; cursor: not-allowed; }
+        .pick-card.locked:hover { border-color: #e9ecef; background: white; }
+        .pk-prereq { font-size: 0.72em; color: #c0392b; margin-top: 4px; line-height: 1.3; }
+
+        .modal-body {
+            padding: 15px 20px; overflow-y: auto; flex: 1; min-height: 0;
+        }
+        .modal-area-info {
+            padding: 10px 14px; background: #f8f9fa; border-radius: 8px;
+            font-size: 0.82em; color: #495057; margin-bottom: 12px; line-height: 1.4;
+        }
+        .pick-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px;
+        }
+        .pick-card {
+            padding: 10px 12px; border-radius: 8px; border: 2px solid #e9ecef;
+            cursor: pointer; transition: all 0.2s; background: white;
+        }
+        .pick-card:hover { border-color: #007bff; background: #f0f7ff; }
+        .pick-card.selected { border-color: #27ae60; background: #e8f5e9; }
+        .pick-card.unavailable {
+            opacity: 0.4; cursor: not-allowed; border-style: dashed;
+        }
+        .pick-card.unavailable:hover { border-color: #e9ecef; background: white; }
+        .pick-card .pk-title { font-size: 0.85em; font-weight: 600; color: #2c3e50; }
+        .pick-card .pk-code { font-size: 0.72em; color: #adb5bd; }
+        .pick-card .pk-meta {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-top: 6px; font-size: 0.75em;
+        }
+        .pick-card .pk-lp { font-weight: 700; color: #27ae60; }
+        .pick-card .pk-sem { color: #6c757d; }
+        .pick-card .pk-placed { color: #e67e22; font-style: italic; font-size: 0.8em; margin-top: 4px; }
+
+        /* Custom module input */
+        .custom-add {
+            display: flex; gap: 8px; align-items: flex-end; margin-top: 12px;
+            padding: 12px; background: #f8f9fa; border-radius: 8px;
+        }
+        .custom-add label { font-size: 0.78em; color: #495057; display: block; margin-bottom: 3px; }
+        .custom-add input {
+            padding: 6px 10px; border: 1px solid #ced4da; border-radius: 6px;
+            font-size: 0.85em;
+        }
+        .custom-add input[type="text"] { flex: 1; min-width: 120px; }
+        .custom-add input[type="number"] { width: 60px; }
+        .custom-add button {
+            padding: 6px 16px; background: #3498db; color: white; border: none;
+            border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            white-space: nowrap;
+        }
+        .custom-add button:hover { background: #2980b9; }
+
+        /* Module info modal */
+        .mi-section { margin-bottom: 20px; }
+        .mi-section h4 {
+            font-size: 0.85em; color: #495057; text-transform: uppercase; letter-spacing: 0.5px;
+            margin-bottom: 8px; padding-bottom: 4px; border-bottom: 2px solid #e9ecef;
+        }
+        .mi-table {
+            display: grid; grid-template-columns: minmax(140px, auto) 1fr; gap: 1px;
+            background: #e9ecef; border-radius: 8px; overflow: hidden; font-size: 0.85em;
+        }
+        .mi-table .mi-label {
+            background: #f8f9fa; padding: 8px 12px; font-weight: 600; color: #495057;
+        }
+        .mi-table .mi-value {
+            background: white; padding: 8px 12px; color: #2c3e50;
+        }
+        .mi-units {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px; margin-top: 8px;
+        }
+        .mi-unit {
+            background: #f8f9fa; border-radius: 8px; padding: 10px; font-size: 0.85em;
+        }
+        .mi-unit .mu-type { font-weight: 600; color: #007bff; font-size: 0.82em; }
+        .mi-unit .mu-title { color: #2c3e50; margin: 2px 0; }
+        .mi-unit .mu-meta { color: #adb5bd; font-size: 0.88em; }
+        .mi-list { list-style: none; padding: 0; }
+        .mi-list li {
+            padding: 6px 0; border-bottom: 1px solid #f1f1f1; font-size: 0.88em;
+            color: #2c3e50; line-height: 1.4;
+        }
+        .mi-list li:last-child { border-bottom: none; }
+        .mi-list li::before { content: '\2022'; color: #007bff; margin-right: 8px; font-weight: bold; }
+        .mi-text { font-size: 0.88em; color: #2c3e50; line-height: 1.5; }
+        .mi-refs li { color: #6c757d; font-style: italic; }
+        .mi-refs li::before { content: '\1F4D6 '; }
+        .mi-empty {
+            text-align: center; padding: 40px; color: #adb5bd; font-size: 0.9em;
+        }
+
+        .footer {
+            background: #2c3e50; color: white; padding: 15px; text-align: center;
+            font-size: 0.85em; opacity: 0.8;
+        }
+        .copy-plan-btn {
+            background: none; border: none; color: rgba(255,255,255,0.65); cursor: pointer;
+            font-size: 0.8em; margin-left: 12px; padding: 0; text-decoration: underline;
+        }
+        .copy-plan-btn:hover { color: rgba(255,255,255,0.9); }
+        .reset-all {
+            background: #e74c3c; color: white; border: none; padding: 8px 20px;
+            border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            transition: all 0.2s; margin-left: 10px;
+        }
+        .reset-all:hover { background: #c0392b; }
+        .preset-btn {
+            background: #8e44ad; color: white; border: none; padding: 8px 20px;
+            border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.85em;
+            transition: all 0.2s; margin-left: 6px;
+        }
+        .preset-btn:hover { background: #7d3c98; }
+        .preset-btn.active { box-shadow: 0 0 0 2px #fff; font-weight: 700; }
+
+        @media (max-width: 1100px) { .sem-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) {
+            .sem-grid { grid-template-columns: 1fr; }
+            .dashboard { grid-template-columns: repeat(3, 1fr); }
+            .header h1 { font-size: 1.5em; }
+            .pick-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        <a href="../../index.html" class="nav-btn">Inicio</a>
+        <a href="modulos.html" class="nav-btn blue">Todos los Modulos</a>
+        <a href="curriculum.html" class="nav-btn orange">Curriculum & Electivas</a>
+        <a href="https://www.physes.uni-leipzig.de/en/studying/courses-of-study/bachelor-international-physics-studies-program-ipsp-honours" target="_blank" class="nav-btn green">Pagina Oficial</a>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>Planificador de Semestres</h1>
+            <p>B.Sc. IPSP Honours | 240 ECTS | 8 Semestres
+                <button class="preset-btn" data-preset="A" onclick="loadPreset('A')">Plan A</button>
+                <button class="preset-btn" data-preset="C" style="background:#f1c40f" onclick="loadPreset('C')">Plan C</button>
+                <button class="preset-btn" data-preset="BH" style="background:#8e44ad" onclick="loadPreset('BH')">Plan BH</button>
+                <button class="preset-btn" data-preset="MaPh" style="background:#34495e" onclick="loadPreset('MaPh')">Plan MaPh</button>
+                <button class="preset-btn" data-preset="QFG" style="background:#2c3e50" onclick="loadPreset('QFG')">Plan QFG</button>
+                <button class="preset-btn" data-preset="TET" style="background:#1abc9c" onclick="loadPreset('TET')">Plan TET</button>
+                <button class="preset-btn" data-preset="Tonto" style="background:#7f8c8d" onclick="loadPreset('Tonto')">Plan Tonto</button>
+                <button class="preset-btn" data-preset="TontoExtreme" style="background:#95a5a6" onclick="loadPreset('TontoExtreme')">Plan Tonto Extreme</button>
+                <button class="preset-btn" data-preset="Seidel" style="background:#16a085" onclick="loadPreset('Seidel')">Plan Ångström</button>
+                <button class="preset-btn" data-preset="Seidel1" style="background:#0fb9b1" onclick="loadPreset('Seidel1')">Plan Ångström 1</button>
+                <button class="preset-btn" data-preset="Seidel2" style="background:#1fb6a5" onclick="loadPreset('Seidel2')">Plan Ångström 2</button>
+                <button class="preset-btn" data-preset="Mierke" style="background:#c0392b" onclick="loadPreset('Mierke')">Plan Metastasis</button>
+                <button class="preset-btn" data-preset="Taute" style="background:#27ae60" onclick="loadPreset('Taute')">Plan Quimio</button>
+                <button class="reset-all" onclick="resetAll()">Resetear plan</button>
+            </p>
+        </div>
+
+        <div class="dashboard" id="dashboard"></div>
+        <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+        <div class="sem-grid" id="sem-grid"></div>
+        <div class="validation" id="validation"></div>
+
+        <div class="footer">IPSP Honours Semester Planner &mdash; Universitat Leipzig <button type="button" class="copy-plan-btn" id="copy-plan-btn" onclick="copyPlanToClipboard()">Copiar plan</button></div>
+    </div>
+
+    <div class="modal-overlay" id="info-modal-overlay" style="z-index:1200">
+        <div class="modal">
+            <div class="modal-head" id="info-modal-head">
+                <h2 id="info-modal-title">Module</h2>
+                <button class="modal-close" onclick="closeInfoModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="info-modal-body"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="area-modal-overlay" style="z-index:1050">
+        <div class="modal">
+            <div class="modal-head" id="area-modal-head">
+                <h2 id="area-modal-title">Area</h2>
+                <button class="modal-close" onclick="closeAreaModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="area-modal-body"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay" style="z-index:1100">
+        <div class="modal">
+            <div class="modal-head">
+                <h2 id="modal-title">Agregar modulo</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-tabs" id="modal-tabs"></div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────
+
+const COMPULSORY = {
+    1: [
+        { code: '12-PHY-BIEP1', title: 'EP1 — Mechanics', lp: 8 },
+        { code: '12-PHY-BIPTP1', title: 'TP1 — Classical Mechanics', lp: 8 },
+        { code: '10-PHY-BIMA1', title: 'Mathematics 1', lp: 9 },
+    ],
+    2: [
+        { code: '12-PHY-BIEP2', title: 'EP2 — Thermo & Electrodynamics', lp: 8 },
+        { code: '12-PHY-BIPTP2', title: 'TP2 — Electrodynamics', lp: 8 },
+        { code: '10-PHY-BIMA2', title: 'Mathematics 2', lp: 9 },
+        { code: '12-PHY-BWMS', title: 'Computer-based Modelling', lp: 5 },
+    ],
+    3: [
+        { code: '12-PHY-BIEP3', title: 'EP3 — EM Waves & Quantum', lp: 8 },
+        { code: '12-PHY-BIPTP3', title: 'TP3 — Class. Mech. 2 & ED 2', lp: 8 },
+        { code: '10-PHY-BIMA3', title: 'Mathematics 3', lp: 9 },
+        { code: '12-PHY-BIGP1', title: 'General Physics Lab 1', lp: 5 },
+    ],
+    4: [
+        { code: '12-PHY-BIEP4', title: 'EP4 — Atomic & Molecular', lp: 7 },
+        { code: '12-PHY-BIPTP4', title: 'TP4 — Quantum Mechanics', lp: 8 },
+        { code: '12-PHY-BIGP2', title: 'General Physics Lab 2', lp: 5 },
+        { code: '12-PHY-BIOMP', title: 'Order of Magnitude Physics', lp: 5 },
+    ],
+    5: [
+        { code: '12-PHY-BIEP5', title: 'EP5 — Soft Matter', lp: 7 },
+        { code: '12-PHY-BIPTP5', title: 'TP5 — Statistical Physics', lp: 8 },
+    ],
+    6: [
+        { code: '12-PHY-BIPEP5', title: 'EP6 — Solid State Physics', lp: 7 },
+        { code: '12-PHY-BIADL', title: 'Advanced Departmental Lab', lp: 8 },
+    ],
+    7: [],
+    8: [
+        { code: '12-PHY-BICOL', title: 'Bachelor Thesis Colloquium', lp: 5, thesis: true },
+        { code: '12-PHY-BITH', title: 'Bachelor Thesis (23 weeks)', lp: 10, thesis: true },
+    ],
+};
+
+const SEM_LABELS = {
+    1: 'Fundamentos',
+    2: 'Thermo & ED',
+    3: 'Ondas EM & Cuantica',
+    4: 'Atomica & QM',
+    5: 'Soft Matter & Stat.',
+    6: 'Solido & Lab Avanz.',
+    7: 'Especializacion',
+    8: 'Tesis',
+};
+
+function isTontoPlan() {
+    return currentPresetName === 'Tonto';
+}
+
+function isSeidel2Plan() {
+    return currentPresetName === 'Seidel2';
+}
+
+function isSeidel1Plan() {
+    return currentPresetName === 'Seidel1';
+}
+
+function getNumSemesters() {
+    if (isTontoPlan() || isSeidel2Plan()) return 10;
+    if (isSeidel1Plan()) return 9;
+    return 8;
+}
+
+function getSemLabel(sem) {
+    if (isTontoPlan()) {
+        const map = {
+            1: 'Fundamentos',
+            2: 'Thermo & ED',
+            3: 'Ondas EM & Cuantica',
+            4: 'Atomica & QM',
+            5: 'Soft Matter & Stat.',
+            6: 'Solido & Lab Avanz.',
+            7: 'Especializacion',
+            8: 'Especializacion',
+            9: 'Pre-tesis',
+            10: 'Tesis',
+        };
+        return map[sem] || (sem % 2 === 1 ? 'WS' : 'SS');
+    }
+
+    if (isSeidel2Plan()) {
+        if (sem <= 8) return SEM_LABELS[sem] || '';
+        if (sem === 9) return 'Avanzado & Electivas';
+        if (sem === 10) return 'Tesis';
+        return '';
+    }
+
+    if (isSeidel1Plan()) {
+        if (sem <= 7) return SEM_LABELS[sem] || '';
+        if (sem === 8) return 'Especializacion';
+        if (sem === 9) return 'Tesis';
+        return '';
+    }
+
+    return SEM_LABELS[sem] || '';
+}
+
+function getCompulsoryForSem(sem) {
+    if (!isTontoPlan() && !isSeidel2Plan() && !isSeidel1Plan()) return COMPULSORY[sem] || [];
+
+    // Plan Tonto: mueve todo el bloque de tesis (Kolloquium + Bachelorarbeit) al semestre 10.
+    if (isTontoPlan()) {
+        if (sem === 10) return (COMPULSORY[8] || []).map(m => ({ ...m }));
+        if (sem === 8) return [];
+        return COMPULSORY[sem] || [];
+    }
+
+    // Plan Ångström 1 (Seidel1): mostramos 9 semestres y movemos toda la fase de tesis al sem. 9.
+    if (isSeidel1Plan()) {
+        if (sem === 8) return [];
+        if (sem === 9) return (COMPULSORY[8] || []).map(m => ({ ...m }));
+        return COMPULSORY[sem] || [];
+    }
+
+    // Plan Ångström 2 (Seidel2): asignación corregida de la tesis
+    // - Sem 10: Kolloquium (5 LP) + Bachelor Thesis (10 LP)
+    if (sem === 10) return (COMPULSORY[8] || []).map(m => ({ ...m }));
+    if (sem === 8) return [];
+    if (sem === 9) return [];
+    return COMPULSORY[sem] || [];
+}
+
+const AREAS = [
+    { id: 'ep', name: 'Experimental Avanzada', short: 'EP', color: '#e74c3c', required: 10, description: 'Elige 1 modulo (10 LP). El otro puede contar en WP1.' },
+    { id: 'tp', name: 'Teorica Avanzada', short: 'TP', color: '#9b59b6', required: 10, description: 'Elige 1 modulo (10 LP). El otro puede contar en WP1.' },
+    { id: 'hs', name: 'Hauptseminar', short: 'HS', color: '#e67e22', required: 5, description: 'Elige 1 seminario (5 LP). Max 1 adicional puede contar en WP1.' },
+    { id: 'wp1', name: 'Especializacion Fisica', short: 'WP1', color: '#27ae60', required: 40, description: '40 LP total: max 25 LP intro + min 15 LP profundizacion. Incluye modulos no elegidos de EP/TP y max 1 HS extra.' },
+    { id: 'wp2', name: 'No-Fisica & SQ', short: 'WP2', color: '#3498db', required: 20, description: '20 LP: 10 LP recomendados + 10 LP libres de cualquier programa de la Uni Leipzig.' },
+];
+
+const ELECTIVES = [
+    // ── WP-EP (choose 1) ──
+    { code: '12-PHY-MWPASM', title: 'Soft Matter & Biological Physics', lp: 10, semesters: [6], area: 'ep' },
+    { code: '12-PHY-MWPE1', title: 'Advanced Solid State Physics', lp: 10, semesters: [7], area: 'ep' },
+
+    // ── WP-TP (choose 1) ──
+    { code: '12-PHY-MWPT1', title: 'Advanced Quantum Mechanics', lp: 10, semesters: [7], area: 'tp' },
+    { code: '12-PHY-MWPT2', title: 'Advanced Statistical Physics', lp: 10, semesters: [8], area: 'tp' },
+
+    // ── WP-HS (choose 1) ──
+    { code: '12-PHY-MWPSKM', title: 'Spec. Topics: Solid State Physics', lp: 5, semesters: [7, 8], area: 'hs' },
+    { code: '12-PHY-MWPSWM', title: 'Spec. Topics: Soft Matter Physics', lp: 5, semesters: [7, 8], area: 'hs' },
+    { code: '12-PHY-MWPSTP', title: 'Spec. Topics: Theoretical Physics', lp: 5, semesters: [7, 8], area: 'hs' },
+    { code: '12-PHY-MWPSMP', title: 'Spec. Topics: Theor. & Math. Physics', lp: 5, semesters: [7, 8], area: 'hs' },
+
+    // ── WP1 Intro (up to 25 LP) ──
+    { code: '12-PHY-BW3MO1', title: 'Introduction to Photonics I', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWMO2', title: 'Introduction to Polymer Physics', lp: 5, semesters: [5, 6, 7, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3CS1', title: 'Intro Computer Simulation I', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWEMB', title: 'Intro Biophysical Methods', lp: 5, semesters: [5, 6], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWMED1', title: 'Intro Medical Physics', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3HL1', title: 'Semiconductor Physics I', lp: 10, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3HL2', title: 'Lab Semiconductors I', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWOFP1', title: 'Surface Physics & Nanostructures', lp: 5, semesters: [5, 6, 7, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWIOM2', title: 'Plasma Physics & Thin Films', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWIOM3', title: 'Microstructural Characterisation', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQMAT', title: 'Quantum Matter', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3QN1', title: 'Quantum Physics of Nanostructures', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQT1', title: 'Quantum Technology 1', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQTPR', title: 'Quantum Technology — Lab', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQS1', title: 'Quantum Sensing', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQC1', title: 'Quantum Communication', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWQIT', title: 'Quantum Information Theory', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWMMP1', title: 'Intro General Relativity', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3MQ1', title: 'Spin Resonance I', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWSUM', title: 'Fundamentals of Magnetism', lp: 5, semesters: [5, 6, 7, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3SU1', title: 'Superconductivity I', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BW3XAS1', title: 'Stellar Physics', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWXAS2', title: 'Stellar Physics Laboratory', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWXAS3', title: 'Extragalactic Astronomy & Cosmology', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWXAS4', title: 'Extragalactic Astronomy Lab', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BIOPL', title: 'Open Project Laboratory', lp: 5, semesters: [5, 7], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWNUM', title: 'Numerical Approaches to Theor. Phys.', lp: 5, semesters: [5, 6, 7, 8], area: 'wp1', sub: 'intro' },
+    { code: '12-PHY-BMWMME', title: 'Mathematical Methods of Modern Phys.', lp: 5, semesters: [5, 6, 7, 8], area: 'wp1', sub: 'intro' },
+
+    // ── WP1 Deep (at least 15 LP) ──
+    { code: '12-PHY-MWPSUM2', title: 'Superconductivity II', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPSUM3', title: 'Lab Superconductivity & Magnetism', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPIOM6', title: 'Magnetism', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPSEF1', title: 'X-ray Techniques', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPHLP3', title: 'Semiconductor Physics II: Devices', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPHLP5', title: 'Lab Semiconductors II', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPHLP6', title: 'Semiconductor Physics III: Optics', lp: 5, semesters: [7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPAMR1', title: 'Magnetic Resonance & Imaging', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPMQ3', title: 'NMR Laboratory', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPMQ4', title: 'ESR Laboratory', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPKP1', title: 'Nuclear Physics', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPXT2', title: 'Particle Physics', lp: 5, semesters: [8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQT2', title: 'Quantum Technology 2', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQT3', title: 'Quantum Technology 3', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPMON3', title: 'Active Matter Physics', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPGFP', title: 'Physics of Nanoporous Materials', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQSB', title: 'Quantitative Systems Biophysics', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPM1', title: 'Cellular Biophysics 1', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPM3', title: 'Cellular Biophysics 2', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPPOC1', title: 'Physics of Cancer I', lp: 5, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPPOC2', title: 'Physics of Cancer II', lp: 5, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Phys. & Bio.', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKS2', title: 'Non-linear Dynamics & Patterns', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKS3', title: 'Practical: Complex Systems', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKM3', title: 'Theory of Soft & Bio Matter', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKM4', title: 'Practical: Condensed Matter Theory', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPCQM1', title: 'Practical: QT Condensed Matter', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPCQM2', title: 'Driven & Open Quantum Systems', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPCQM3', title: 'Geometry & Topology in QM', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQFG1', title: 'General Relativity', lp: 10, semesters: [7], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQFG2', title: 'Cosmology', lp: 10, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQFG3', title: 'QFT on Curved Spacetimes', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPQFG6', title: 'Practical: QFT & Gravity', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTET4', title: 'Relativistic QFT', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPSTP1', title: 'QFT of Many-Particle Systems', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPSTP2', title: 'Stat. Mechanics of Deep Learning', lp: 10, semesters: [7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPTKM5', title: 'Practical: Quantum Stat. Physics', lp: 5, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPMMP1', title: 'Black Holes', lp: 10, semesters: [6, 8], area: 'wp1', sub: 'deep' },
+    { code: '12-PHY-MWPXT1', title: 'Group Theory in Physics', lp: 10, semesters: [6, 7, 8], area: 'wp1', sub: 'deep' },
+
+    // ── WP2 Recommended ──
+    { code: '12-PHY-BIPC', title: 'Introduction to Chemistry', lp: 5, semesters: [1], area: 'wp2' },
+    { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semesters: [4], area: 'wp2' },
+    { code: '12-PHY-BIEPP', title: 'External Project Course (SQ)', lp: 5, semesters: [5, 6, 7, 8], area: 'wp2' },
+    { code: '12-SQM-63', title: 'Women in STEM', lp: 5, semesters: [4, 6, 8], area: 'wp2' },
+    { code: '12-SQM-64', title: 'Sust. Development — Risk Assessment', lp: 5, semesters: [1, 5, 7], area: 'wp2', exclusive: 'sust' },
+    { code: '12-PHY-BMWBNE1', title: 'Sust. Development — Fundamental', lp: 10, semesters: [1, 5, 7], area: 'wp2', exclusive: 'sust' },
+    { code: '12-PHY-BMWBNE2', title: 'Sustainability in Living Labs', lp: 5, semesters: [4, 5, 6, 7, 8], area: 'wp2' },
+
+    // ── WP2 German courses ──
+    { code: '30-PHY-BIPSQ1', title: 'Deutschkurs A1.1', lp: 5, semesters: [1], area: 'wp2' },
+    { code: '30-PHY-BIPSQ2', title: 'Deutschkurs A1.2', lp: 5, semesters: [4], area: 'wp2' },
+    { code: '30-PHY-BIPSQ3', title: 'Deutschkurs A2', lp: 5, semesters: [5], area: 'wp2' },
+];
+
+// ── EXTERNAL MODULES (Bio & Geo) ──────────────────────────────────
+
+let bioModules = [];
+let geoModules = [];
+let mathModules = [];
+let csModules = [];
+let extJsonData = {};
+
+function parseLP(text) {
+    const m = text.match(/(\d+)\s*LP/);
+    return m ? parseInt(m[1]) : 5;
+}
+
+function parseBioPrereqs(prereqText) {
+    if (!prereqText || prereqText === 'keine') return [];
+    const codes = [];
+    const re = /\((\d+-[A-Za-z]+-[A-Za-z0-9]+)\)/g;
+    let match;
+    while ((match = re.exec(prereqText)) !== null) codes.push(match[1]);
+    return codes;
+}
+
+function parseTurnus(text) {
+    if (!text) return 'both';
+    const t = text.toLowerCase();
+    if (t.includes('wintersemester') && t.includes('sommersemester')) return 'both';
+    if (t.includes('wintersemester')) return 'ws';
+    if (t.includes('sommersemester')) return 'ss';
+    return 'both';
+}
+
+function isExtAvailableInSem(mod, sem) {
+    if (!mod.semesterType || mod.semesterType === 'both') return true;
+    // Para Seidel1 usamos un mapeo invertido WS/SS para que los modulos (p.ej. Informatik)
+    // que en el JSON son SS aparezcan en los semestres que el plan asigna como “SS”.
+    let isWS = sem % 2 === 1; // 1,3,5,7 = WS; 2,4,6,8 = SS
+    if (isSeidel1Plan()) isWS = sem % 2 === 0;
+    return (mod.semesterType === 'ws' && isWS) || (mod.semesterType === 'ss' && !isWS);
+}
+
+function parseGeoPrereqs(prereqText, geoTitleMap) {
+    if (!prereqText || prereqText === 'keine') return [];
+    const codes = [];
+    for (const [title, code] of Object.entries(geoTitleMap)) {
+        if (prereqText.includes(title)) codes.push(code);
+    }
+    return codes;
+}
+
+async function loadExternalModules() {
+    try {
+        const resp = await fetch('../biologie-bachelor/biologie-bachelor.json');
+        const data = await resp.json();
+        extJsonData.bio = {};
+        (data.module || []).forEach(m => {
+            const lpField = (m.table_fields || []).find(f => f.label === 'Arbeitsaufwand');
+            const lp = lpField ? parseLP(lpField.value) : 5;
+            const prereqField = (m.table_fields || []).find(f => f.label === 'Teilnahmevoraussetzungen');
+            const prereqText = prereqField ? prereqField.value : 'keine';
+            const formField = (m.table_fields || []).find(f => f.label === 'Modulform');
+            const form = formField ? formField.value : '';
+            if (form === 'Abschlussarbeit' || (m.title_full || '').includes('Bachelorarbeit')) return;
+            const turnusField = (m.table_fields || []).find(f => f.label === 'Modulturnus');
+            const semesterType = parseTurnus(turnusField ? turnusField.value : '');
+            extJsonData.bio[m.code] = m;
+            bioModules.push({
+                code: m.code,
+                title: m.title_en || m.title_full,
+                titleDe: m.title_full,
+                lp,
+                prereqText: prereqText !== 'keine' ? prereqText : '',
+                prereqCodes: parseBioPrereqs(prereqText),
+                source: 'bio',
+                semesterType,
+            });
+        });
+    } catch (e) { console.warn('Bio JSON load failed:', e); }
+
+    try {
+        const resp = await fetch('../../MLUHalle/angewandte-geowissenschaften/angewandte-geowissenschaften-bachelor.json');
+        const data = await resp.json();
+        extJsonData.geo = {};
+        const geoTitleMap = {};
+        (data.module || []).forEach(m => {
+            geoTitleMap[m.short_title || m.title_full] = m.code;
+            if (m.title_full) geoTitleMap[m.title_full] = m.code;
+        });
+        (data.module || []).forEach(m => {
+            const lpField = (m.table_fields || []).find(f => f.label === 'Leistungspunkte');
+            const lp = lpField ? parseLP(lpField.value) : 5;
+            const prereqField = (m.table_fields || []).find(f => f.label === 'Teilnahmevoraussetzungen - Obligatorisch');
+            const prereqText = prereqField ? prereqField.value : 'keine';
+            if ((m.title_full || '').includes('Bachelorarbeit') || (m.short_title || '').includes('Bachelorarbeit')) return;
+            const turnusField = (m.table_fields || []).find(f => f.label === 'Angebotsturnus');
+            const semesterType = parseTurnus(turnusField ? turnusField.value : '');
+            extJsonData.geo[m.code] = m;
+            geoModules.push({
+                code: m.code,
+                title: m.short_title || m.title_full,
+                titleDe: m.title_full,
+                lp,
+                prereqText: prereqText !== 'keine' ? prereqText : '',
+                prereqCodes: parseGeoPrereqs(prereqText, geoTitleMap),
+                source: 'geo',
+                semesterType,
+            });
+        });
+    } catch (e) { console.warn('Geo JSON load failed:', e); }
+
+    try {
+        const resp = await fetch('../Mathematik%20bachelor/mathematik-parsed.json');
+        const data = await resp.json();
+        extJsonData.math = {};
+        (data.module || []).forEach(m => {
+            const code = m.code;
+            const lp = m.lp != null ? m.lp : 5;
+            const turnusField = (m.table_fields || []).find(f => f.label === 'Module availability');
+            const semesterType = parseTurnus(turnusField ? (Array.isArray(turnusField.value) ? turnusField.value.join(' ') : turnusField.value) : '');
+            extJsonData.math[code] = m;
+            mathModules.push({
+                code,
+                title: m.title_en || m.title_full,
+                titleDe: m.title_full,
+                lp,
+                prereqText: (m.teilnahmevoraussetzungen || '').trim() || '',
+                prereqCodes: [],
+                source: 'math',
+                semesterType,
+            });
+        });
+    } catch (e) { console.warn('Math JSON load failed:', e); }
+
+    try {
+        const resp = await fetch('../informatik-bachelor/informatik-parsed.json');
+        const data = await resp.json();
+        extJsonData.cs = {};
+        (data.module || []).forEach(m => {
+            const code = m.code;
+            const lp = m.lp != null ? m.lp : 5;
+            const turnusField = (m.table_fields || []).find(f => f.label === 'Module availability');
+            const semesterType = parseTurnus(turnusField ? (Array.isArray(turnusField.value) ? turnusField.value.join(' ') : turnusField.value) : '');
+            extJsonData.cs[code] = m;
+            csModules.push({
+                code,
+                title: m.title_en || m.title_full,
+                titleDe: m.title_full,
+                lp,
+                prereqText: '',
+                prereqCodes: [],
+                source: 'cs',
+                semesterType,
+            });
+        });
+    } catch (e) { console.warn('CS JSON load failed:', e); }
+}
+
+function findExtModule(code) {
+    return bioModules.find(m => m.code === code) || geoModules.find(m => m.code === code) || mathModules.find(m => m.code === code) || csModules.find(m => m.code === code);
+}
+
+function arePrereqsMet(mod) {
+    if (!mod.prereqCodes || mod.prereqCodes.length === 0) return true;
+    const selectedCodes = new Set(selected.map(s => s.code));
+    return mod.prereqCodes.every(c => selectedCodes.has(c));
+}
+
+// ── STATE ─────────────────────────────────────────────────────────
+
+let selected = []; // Array of { code, semester, area, assignedArea, title, lp, custom?, source? }
+let currentPresetName = null;
+let modalSemester = null;
+let activeModalTab = null;
+
+function findElective(code) {
+    return ELECTIVES.find(e => e.code === code);
+}
+
+/** Returns list of semesters (1–8) when the module is offered. Uses JSON if loaded, else ELECTIVES, else external turnus, else all. */
+function getOfferedSemesters(code) {
+    const ext = findExtModule(code);
+    if (ext) {
+        if (ext.semesterType === 'ws') return [1, 3, 5, 7];
+        if (ext.semesterType === 'ss') return [2, 4, 6, 8];
+        return [1, 2, 3, 4, 5, 6, 7, 8];
+    }
+    if (jsonModules && jsonModules[code] && jsonModules[code].offeredSemesters)
+        return jsonModules[code].offeredSemesters;
+    const el = findElective(code);
+    if (el && el.semesters) return el.semesters;
+    return [1, 2, 3, 4, 5, 6, 7, 8];
+}
+
+function getAssignedArea(entry) {
+    if (entry.source === 'bio' || entry.source === 'geo' || entry.source === 'math' || entry.source === 'cs') return 'wp2';
+    const el = findElective(entry.code);
+    if (!el) return entry.area || 'wp2';
+    const nativeArea = el.area;
+
+    if (nativeArea === 'ep' || nativeArea === 'tp') {
+        const sameAreaPicked = selected.filter(s => {
+            const e2 = findElective(s.code);
+            return e2 && e2.area === nativeArea;
+        });
+        const idx = sameAreaPicked.findIndex(s => s.code === entry.code);
+        return idx === 0 ? nativeArea : 'wp1';
+    }
+    if (nativeArea === 'hs') {
+        const hsPicked = selected.filter(s => {
+            const e2 = findElective(s.code);
+            return e2 && e2.area === 'hs';
+        });
+        const idx = hsPicked.findIndex(s => s.code === entry.code);
+        return idx === 0 ? 'hs' : 'wp1';
+    }
+    return nativeArea;
+}
+
+function getAreaTotals() {
+    const totals = { ep: 0, tp: 0, hs: 0, wp1: 0, wp1_intro: 0, wp1_deep: 0, wp2: 0 };
+    selected.forEach(s => {
+        if (s.zusatz) return;
+        const assigned = getAssignedArea(s);
+        totals[assigned] = (totals[assigned] || 0) + s.lp;
+        if (assigned === 'wp1') {
+            const el = findElective(s.code);
+            if (el && el.sub === 'intro') totals.wp1_intro += s.lp;
+            else if (el && el.sub === 'deep') totals.wp1_deep += s.lp;
+            else if (el && (el.area === 'ep' || el.area === 'tp')) totals.wp1_deep += s.lp;
+            else if (el && el.area === 'hs') totals.wp1_intro += s.lp;
+        }
+    });
+    return totals;
+}
+
+function getZusatzLP() {
+    return selected.filter(s => !!s.zusatz).reduce((sum, s) => sum + (s.lp || 0), 0);
+}
+
+function getSemesterLP(sem) {
+    const fixedLP = getCompulsoryForSem(sem).reduce((s, m) => s + m.lp, 0);
+    const elecLP = selected.filter(s => s.semester === sem).reduce((s, m) => s + m.lp, 0);
+    return fixedLP + elecLP;
+}
+
+// ── RENDERING ─────────────────────────────────────────────────────
+
+function render() {
+    renderDashboard();
+    renderProgress();
+    renderSemesters();
+    renderValidation();
+    saveState();
+    updatePresetButtonsHighlight();
+}
+
+function renderDashboard() {
+    const t = getAreaTotals();
+    const totalElec = t.ep + t.tp + t.hs + t.wp1 + t.wp2;
+    const total = 140 + 15 + totalElec;
+    const left = Math.max(0, 240 - total);
+    const zusatz = getZusatzLP();
+
+    const cards = [
+        { cls: 'c-total', num: total, lbl: 'ECTS Título', sub: '/ 240', area: 'total' },
+        { cls: 'c-obl', num: 140, lbl: 'Obligatorios', sub: '140 fijo', area: 'obl' },
+        { cls: 'c-ep', num: t.ep, lbl: 'WP-EP', sub: '/ 10', area: 'ep' },
+        { cls: 'c-tp', num: t.tp, lbl: 'WP-TP', sub: '/ 10', area: 'tp' },
+        { cls: 'c-hs', num: t.hs, lbl: 'WP-HS', sub: '/ 5', area: 'hs' },
+        { cls: 'c-wp1', num: t.wp1, lbl: 'WP1 Espec.', sub: '/ 40', area: 'wp1' },
+        { cls: 'c-wp2', num: t.wp2, lbl: 'WP2 No-Fis.', sub: '/ 20', area: 'wp2' },
+        { cls: 'c-thesis', num: 15, lbl: 'Tesis', sub: '15 fijo', area: 'thesis' },
+        { cls: 'c-left', num: zusatz, lbl: 'Zusatz', sub: 'no cuenta al título', area: null },
+        { cls: 'c-left', num: left, lbl: 'Faltan', sub: '', area: null },
+    ];
+
+    document.getElementById('dashboard').innerHTML = cards.map(c =>
+        `<div class="dash-card ${c.cls}" ${c.area ? `onclick="toggleAreaDetail('${c.area}')"` : ''}>
+            <div class="num">${c.num}</div>
+            <div class="lbl">${c.lbl}</div>
+            <div class="sub">${c.sub}</div>
+        </div>`
+    ).join('');
+}
+
+let activeDetail = null;
+
+const AREA_MODAL_COLORS = {
+    total: '#2c3e50', obl: '#6c757d', ep: '#e74c3c', tp: '#9b59b6',
+    hs: '#e67e22', wp1: '#27ae60', wp2: '#3498db', thesis: '#f39c12',
+};
+
+function toggleAreaDetail(areaId) {
+    activeDetail = areaId;
+    renderAreaDetail(areaId);
+    document.getElementById('area-modal-overlay').classList.add('open');
+}
+
+function closeAreaModal() {
+    document.getElementById('area-modal-overlay').classList.remove('open');
+    activeDetail = null;
+    renderDashboard();
+}
+
+function renderAreaDetail(areaId) {
+    const color = AREA_MODAL_COLORS[areaId] || '#2c3e50';
+    const head = document.getElementById('area-modal-head');
+    head.style.background = `linear-gradient(135deg, ${color}, ${color}dd)`;
+
+    let html = '';
+    if (areaId === 'obl') {
+        document.getElementById('area-modal-title').textContent = 'Modulos Obligatorios — 140 LP';
+        html = renderDetailCompulsory();
+    } else if (areaId === 'thesis') {
+        document.getElementById('area-modal-title').textContent = 'Abschlussphase — 15 LP';
+        html = renderDetailThesis();
+    } else if (areaId === 'total') {
+        document.getElementById('area-modal-title').textContent = 'Resumen del Plan';
+        html = renderDetailTotal();
+    } else {
+        const area = AREAS.find(a => a.id === areaId);
+        document.getElementById('area-modal-title').textContent = `${area.short} — ${area.name}`;
+        html = renderDetailElective(areaId);
+    }
+
+    document.getElementById('area-modal-body').innerHTML = html;
+}
+
+function renderDetailCompulsory() {
+    let html = `<div class="area-detail-head">
+        <h3>Modulos Obligatorios</h3>
+        <span class="area-status done">140 LP fijo</span>
+    </div>
+    <div class="area-detail-desc">Estos modulos son fijos en cada semestre. No se pueden cambiar.</div>`;
+
+    for (let sem = 1; sem <= getNumSemesters(); sem++) {
+        const mods = getCompulsoryForSem(sem).filter(m => !m.thesis);
+        if (mods.length === 0) continue;
+        html += `<div class="area-detail-section"><h4>Semestre ${sem}</h4><div class="area-detail-grid">`;
+        mods.forEach(m => {
+            html += `<div class="area-mod picked" onclick="showModuleInfo('${m.code}')">
+                <div class="am-info"><div class="am-title">${m.title}</div><div class="am-sub">${m.code}</div></div>
+                <div class="am-lp">${m.lp} LP</div>
+            </div>`;
+        });
+        html += '</div></div>';
+    }
+    return html;
+}
+
+function renderDetailThesis() {
+    let mods = [];
+    let desc = '';
+
+    if (isSeidel2Plan()) {
+        mods = getCompulsoryForSem(10).filter(m => m.thesis);
+        desc = 'Bachelorarbeit (23 semanas) + Kolloquium en el semestre 10.';
+    } else if (isSeidel1Plan()) {
+        mods = getCompulsoryForSem(9).filter(m => m.thesis);
+        desc = 'Bachelorarbeit (23 semanas) + Kolloquium en el semestre 9.';
+    } else {
+        const thesisSem = isTontoPlan() ? 10 : 8;
+        mods = getCompulsoryForSem(thesisSem).filter(m => m.thesis);
+        desc = `Bachelorarbeit (23 semanas) + Kolloquium en el semestre ${thesisSem}.`;
+    }
+    let html = `<div class="area-detail-head">
+        <h3>Abschlussphase — Tesis</h3>
+        <span class="area-status done">15 LP fijo</span>
+    </div>
+    <div class="area-detail-desc">${desc}</div>
+    <div class="area-detail-grid">`;
+    mods.forEach(m => {
+        html += `<div class="area-mod picked" onclick="showModuleInfo('${m.code}')">
+            <div class="am-info"><div class="am-title">${m.title}</div><div class="am-sub">${m.code}</div></div>
+            <div class="am-lp">${m.lp} LP</div>
+        </div>`;
+    });
+    return html + '</div>';
+}
+
+function renderDetailTotal() {
+    const t = getAreaTotals();
+    const totalElec = t.ep + t.tp + t.hs + t.wp1 + t.wp2;
+    const total = 140 + 15 + totalElec;
+    const isDone = total >= 240;
+    const areas = [
+        { name: 'Obligatorios', lp: 140, req: 140, color: '#6c757d' },
+        { name: 'WP-EP', lp: t.ep, req: 10, color: '#e74c3c' },
+        { name: 'WP-TP', lp: t.tp, req: 10, color: '#9b59b6' },
+        { name: 'WP-HS', lp: t.hs, req: 5, color: '#e67e22' },
+        { name: 'WP1 Especializacion', lp: t.wp1, req: 40, color: '#27ae60' },
+        { name: 'WP2 No-Fisica', lp: t.wp2, req: 20, color: '#3498db' },
+        { name: 'Tesis + Coloquio', lp: 15, req: 15, color: '#f39c12' },
+    ];
+    let html = `<div class="area-detail-head">
+        <h3>Resumen del Plan</h3>
+        <span class="area-status ${isDone ? 'done' : 'pending'}">${total} / 240 LP</span>
+    </div><div class="area-detail-grid">`;
+    areas.forEach(a => {
+        const ok = a.lp >= a.req;
+        html += `<div class="area-mod ${ok ? 'picked' : 'available'}">
+            <div class="am-info">
+                <div class="am-title" style="color:${a.color}">${a.name}</div>
+            </div>
+            <div class="am-lp" style="color:${ok ? '#27ae60' : '#e74c3c'}">${a.lp} / ${a.req} LP</div>
+        </div>`;
+    });
+    return html + '</div>';
+}
+
+function renderDetailElective(areaId) {
+    const area = AREAS.find(a => a.id === areaId);
+    const t = getAreaTotals();
+    const current = t[areaId] || 0;
+    const isDone = current >= area.required;
+
+    let nativeMods = ELECTIVES.filter(e => e.area === areaId);
+
+    // For WP1, also include overflow from EP/TP/HS
+    let overflowMods = [];
+    if (areaId === 'wp1') {
+        overflowMods = selected.filter(s => {
+            const el = findElective(s.code);
+            return el && (el.area === 'ep' || el.area === 'tp' || el.area === 'hs') && getAssignedArea(s) === 'wp1';
+        });
+    }
+
+    let html = `<div class="area-detail-head">
+        <h3>${area.short} — ${area.name}</h3>
+        <span class="area-status ${isDone ? 'done' : 'pending'}">${current} / ${area.required} LP</span>
+    </div>
+    <div class="area-detail-desc">${area.description}</div>`;
+
+    // Selected modules for this area
+    const pickedInArea = selected.filter(s => getAssignedArea(s) === areaId);
+    if (pickedInArea.length > 0) {
+        html += `<div class="area-detail-section"><h4>Seleccionados</h4><div class="area-detail-grid">`;
+        pickedInArea.forEach(s => {
+            html += `<div class="area-mod picked" onclick="showModuleInfo('${s.code}')">
+                <div class="am-info">
+                    <div class="am-title">${s.title}</div>
+                    <div class="am-sub">${s.code} · Sem. ${s.semester}</div>
+                </div>
+                <div class="am-lp">${s.lp} LP</div>
+            </div>`;
+        });
+        html += '</div></div>';
+    }
+
+    // Available (not yet picked) — group by sub for WP1
+    const pickedCodes = new Set(selected.map(s => s.code));
+    const availableMods = nativeMods.filter(e => !pickedCodes.has(e.code));
+
+    if (areaId === 'wp1' && availableMods.length > 0) {
+        const intro = availableMods.filter(m => m.sub === 'intro');
+        const deep = availableMods.filter(m => m.sub === 'deep');
+        if (intro.length > 0) {
+            html += `<div class="area-detail-section"><h4>Disponibles — Introduccion (max 25 LP)</h4><div class="area-detail-grid">`;
+            intro.forEach(m => {
+                html += `<div class="area-mod available" onclick="showModuleInfo('${m.code}')">
+                    <div class="am-info"><div class="am-title">${m.title}</div><div class="am-sub">${m.code} · Sem. ${getOfferedSemesters(m.code).join(', ')}</div></div>
+                    <div class="am-lp">${m.lp} LP</div>
+                </div>`;
+            });
+            html += '</div></div>';
+        }
+        if (deep.length > 0) {
+            html += `<div class="area-detail-section"><h4>Disponibles — Profundizacion (min 15 LP)</h4><div class="area-detail-grid">`;
+            deep.forEach(m => {
+                html += `<div class="area-mod available" onclick="showModuleInfo('${m.code}')">
+                    <div class="am-info"><div class="am-title">${m.title}</div><div class="am-sub">${m.code} · Sem. ${getOfferedSemesters(m.code).join(', ')}</div></div>
+                    <div class="am-lp">${m.lp} LP</div>
+                </div>`;
+            });
+            html += '</div></div>';
+        }
+    } else if (availableMods.length > 0) {
+        html += `<div class="area-detail-section"><h4>Disponibles</h4><div class="area-detail-grid">`;
+        availableMods.forEach(m => {
+            html += `<div class="area-mod available" onclick="showModuleInfo('${m.code}')">
+                <div class="am-info"><div class="am-title">${m.title}</div><div class="am-sub">${m.code} · Sem. ${getOfferedSemesters(m.code).join(', ')}</div></div>
+                <div class="am-lp">${m.lp} LP</div>
+            </div>`;
+        });
+        html += '</div></div>';
+    }
+
+    if (areaId === 'wp2') {
+        const renderExtGroup = (mods, label, color) => {
+            if (mods.length === 0) return '';
+            let g = `<div class="area-detail-section"><h4 style="color:${color}">${label}</h4><div class="area-detail-grid">`;
+            mods.forEach(m => {
+                const isPicked = pickedCodes.has(m.code);
+                const prereqOk = arePrereqsMet(m);
+                const cls = isPicked ? 'area-mod picked' : 'area-mod available';
+                const lockStyle = !prereqOk && !isPicked ? 'opacity:0.4;' : '';
+                const semTag = m.semesterType === 'ws' ? 'WS' : m.semesterType === 'ss' ? 'SS' : 'WS+SS';
+                g += `<div class="${cls}" style="${lockStyle}" onclick="showModuleInfo('${m.code}')">
+                    <div class="am-info">
+                        <div class="am-title">${m.title}</div>
+                        <div class="am-sub">${m.code} · ${semTag}${!prereqOk && !isPicked ? ' · &#x1F512; Req.' : ''}</div>
+                    </div>
+                    <div class="am-lp">${m.lp} LP</div>
+                </div>`;
+            });
+            g += '</div></div>';
+            return g;
+        };
+        html += renderExtGroup(bioModules, 'Biologie (Uni Leipzig)', '#16a085');
+        html += renderExtGroup(geoModules, 'Geowissenschaften (MLU Halle)', '#d35400');
+        html += renderExtGroup(mathModules, 'Mathematik (Uni Leipzig)', '#9b59b6');
+        html += renderExtGroup(csModules, 'Informatik (Uni Leipzig)', '#34495e');
+    }
+
+    return html;
+}
+
+function renderProgress() {
+    const t = getAreaTotals();
+    const segs = [
+        { cls: 'prog-obl', w: 140, label: '140 Oblig.' },
+        { cls: 'prog-thesis', w: 15, label: '15 Tesis' },
+        { cls: 'prog-ep', w: t.ep, label: t.ep ? t.ep + ' EP' : '' },
+        { cls: 'prog-tp', w: t.tp, label: t.tp ? t.tp + ' TP' : '' },
+        { cls: 'prog-hs', w: t.hs, label: t.hs ? t.hs + ' HS' : '' },
+        { cls: 'prog-wp1', w: t.wp1, label: t.wp1 ? t.wp1 + ' WP1' : '' },
+        { cls: 'prog-wp2', w: t.wp2, label: t.wp2 ? t.wp2 + ' WP2' : '' },
+    ];
+    document.getElementById('progress-bar').innerHTML = segs.map(s =>
+        `<div class="prog-seg ${s.cls}" style="width:${(s.w / 240 * 100).toFixed(1)}%">${s.label}</div>`
+    ).join('');
+}
+
+function renderSemesters() {
+    let html = '';
+    for (let sem = 1; sem <= getNumSemesters(); sem++) {
+        const compMods = getCompulsoryForSem(sem);
+        const elecMods = selected.filter(s => s.semester === sem);
+        const totalLP = getSemesterLP(sem);
+        const loadPct = Math.min(100, totalLP / 35 * 100);
+        const loadCls = totalLP > 35 ? 'over' : totalLP > 30 ? 'warn' : '';
+
+        html += `<div class="sem-card s${sem}">
+            <div class="sem-head">
+                <span>Sem. ${sem} — ${getSemLabel(sem)}</span>
+                <span class="sem-lp">${totalLP} LP</span>
+            </div>
+            <div class="sem-body" data-sem="${sem}" ondragover="onDragOver(event,${sem})" ondragleave="onDragLeave(event)" ondrop="onDrop(event,${sem})">
+                <div class="sem-load"><div class="sem-load-fill ${loadCls}" style="width:${loadPct}%"></div></div>`;
+
+        compMods.forEach(m => {
+            const cls = m.thesis ? 'thesis-mod' : 'fixed';
+            html += `<div class="mod-pill ${cls}" onclick="showModuleInfo('${m.code}')">
+                <div class="mod-info">
+                    <div class="mod-title">${m.title}</div>
+                </div>
+                <div class="mod-lp">${m.lp} LP</div>
+            </div>`;
+        });
+
+        elecMods.forEach(s => {
+            const assigned = getAssignedArea(s);
+            const areaInfo = AREAS.find(a => a.id === assigned);
+            const tagLabel = s.zusatz ? 'ZUS' : (s.source === 'bio' ? 'BIO' : s.source === 'geo' ? 'GEO' : s.source === 'math' ? 'MAT' : s.source === 'cs' ? 'INF' : (areaInfo ? areaInfo.short : assigned.toUpperCase()));
+            const tagCls = s.zusatz ? 'tag-zusatz' : (s.source ? 'tag-' + s.source : 'tag-' + assigned);
+            html += `<div class="mod-pill area-${assigned}" data-module-code="${s.code}" draggable="true" ondragstart="onDragStart(event,'${s.code}')" ondragend="onDragEnd(event)" onclick="showModuleInfo('${s.code}')">
+                <div class="mod-info">
+                    <div class="mod-title">${s.title} <span class="mod-area-tag ${tagCls}">${tagLabel}</span></div>
+                    <div class="mod-code">${s.code}</div>
+                </div>
+                <div class="mod-lp">${s.lp} LP</div>
+                <button class="remove-btn" onclick="event.stopPropagation(); removeElective('${s.code}')" title="Quitar">&times;</button>
+            </div>`;
+        });
+
+        html += `<button class="add-btn" onclick="openModal(${sem})">+ Agregar electiva</button>
+            </div></div>`;
+    }
+    document.getElementById('sem-grid').innerHTML = html;
+}
+
+function renderValidation() {
+    const t = getAreaTotals();
+    const total = 140 + 15 + t.ep + t.tp + t.hs + t.wp1 + t.wp2;
+    const msgs = [];
+
+    const epCount = selected.filter(s => { const e = findElective(s.code); return e && e.area === 'ep'; }).length;
+    const tpCount = selected.filter(s => { const e = findElective(s.code); return e && e.area === 'tp'; }).length;
+    const hsCount = selected.filter(s => { const e = findElective(s.code); return e && e.area === 'hs'; }).length;
+    const hsInWP1 = selected.filter(s => { const e = findElective(s.code); return e && e.area === 'hs' && getAssignedArea(s) === 'wp1'; }).length;
+
+    if (t.ep < 10) msgs.push({ type: 'error', text: `WP-EP: Faltan ${10 - t.ep} LP — elige 1 modulo experimental avanzado (10 LP)` });
+    if (epCount > 2) msgs.push({ type: 'warn', text: 'WP-EP: Solo hay 2 modulos EP disponibles.' });
+
+    if (t.tp < 10) msgs.push({ type: 'error', text: `WP-TP: Faltan ${10 - t.tp} LP — elige 1 modulo teorico avanzado (10 LP)` });
+
+    if (t.hs < 5) msgs.push({ type: 'error', text: `WP-HS: Faltan ${5 - t.hs} LP — elige 1 seminario (5 LP)` });
+    if (hsInWP1 > 1) msgs.push({ type: 'warn', text: 'WP-HS: Solo 1 seminario adicional puede contar en WP1.' });
+
+    if (t.wp1 < 40) msgs.push({ type: 'error', text: `WP1: Faltan ${40 - t.wp1} LP para especializacion fisica (necesitas 40 LP)` });
+    if (t.wp1_intro > 25) msgs.push({ type: 'warn', text: `WP1 Intro: Tienes ${t.wp1_intro} LP pero el maximo es 25 LP.` });
+    if (t.wp1 >= 40 && t.wp1_deep < 15) msgs.push({ type: 'warn', text: `WP1 Deep: Solo ${t.wp1_deep} LP de profundizacion (minimo 15 LP requeridos).` });
+
+    if (t.wp2 < 20) msgs.push({ type: 'error', text: `WP2: Faltan ${20 - t.wp2} LP en electivas no-fisicas (necesitas 20 LP)` });
+
+    // Check exclusive sustainability modules
+    const hasSust64 = selected.some(s => s.code === '12-SQM-64');
+    const hasSustBNE1 = selected.some(s => s.code === '12-PHY-BMWBNE1');
+    if (hasSust64 && hasSustBNE1) {
+        msgs.push({ type: 'warn', text: 'Solo uno de "Sust. Development — Risk Assessment" y "Sust. Development — Fundamental" puede contarse.' });
+    }
+
+    // Check semester overloads
+    for (let sem = 1; sem <= getNumSemesters(); sem++) {
+        const lp = getSemesterLP(sem);
+        if (lp > 35) msgs.push({ type: 'warn', text: `Semestre ${sem}: ${lp} LP — carga elevada (recomendado ~30 LP).` });
+    }
+
+    // Check semester availability (uses JSON data when loaded, else ELECTIVES)
+    selected.forEach(s => {
+        if (s.zusatz) return;
+        const offered = getOfferedSemesters(s.code);
+        let semNorm = ((s.semester - 1) % 8) + 1;
+        if (offered.length < 8) {
+            // Mapeo de numeración UI -> catálogo (1–8) para evitar warnings falsos.
+            let candidates = [s.semester, s.semester - 2];
+            if (isSeidel1Plan() || isSeidel2Plan()) candidates = [s.semester, s.semester - 2, s.semester - 1];
+            const chosen = candidates.filter(v => v >= 1 && v <= 8).find(c => offered.includes(c));
+            if (chosen) semNorm = chosen;
+        }
+        if (offered.length < 8 && !offered.includes(semNorm)) {
+            msgs.push({ type: 'warn', text: `"${s.title}" no se ofrece normalmente en semestre ${s.semester} (disponible: ${offered.join(', ')}).` });
+        }
+    });
+
+    if (total >= 240 && t.ep >= 10 && t.tp >= 10 && t.hs >= 5 && t.wp1 >= 40 && t.wp2 >= 20 && t.wp1_deep >= 15 && t.wp1_intro <= 25 && hsInWP1 <= 1) {
+        msgs.push({ type: 'ok', text: 'Tu plan cumple con los 240 ECTS y todas las restricciones del Studienordnung.' });
+    }
+
+    if (msgs.length === 0) {
+        msgs.push({ type: 'info', text: 'Agrega electivas a tus semestres para completar tu plan de estudios.' });
+    }
+
+    document.getElementById('validation').innerHTML = msgs.map(m =>
+        `<div class="val-msg ${m.type}">${m.text}</div>`
+    ).join('');
+}
+
+// ── MODAL ─────────────────────────────────────────────────────────
+
+function openModal(sem) {
+    modalSemester = sem;
+    document.getElementById('modal-title').textContent = `Agregar electiva — Semestre ${sem}`;
+
+    let tabs = AREAS.map((a, i) => {
+        const bgCls = 'bg-' + a.id;
+        return `<div class="modal-tab ${i === 0 ? 'active' : ''}" data-area="${a.id}" onclick="switchModalTab('${a.id}')">
+            ${a.short} <span class="tab-badge ${bgCls}">${a.id === 'wp1' ? '40' : a.required}</span>
+        </div>`;
+    }).join('');
+    tabs += `<div class="modal-tab" data-area="bio" onclick="switchModalTab('bio')">
+        Biologie <span class="tab-badge bg-bio">${bioModules.length}</span>
+    </div>`;
+    tabs += `<div class="modal-tab" data-area="geo" onclick="switchModalTab('geo')">
+        Geowiss. <span class="tab-badge bg-geo">${geoModules.length}</span>
+    </div>`;
+    tabs += `<div class="modal-tab" data-area="math" onclick="switchModalTab('math')">
+        Mathematik <span class="tab-badge bg-math">${mathModules.length}</span>
+    </div>`;
+    document.getElementById('modal-tabs').innerHTML = tabs;
+
+    activeModalTab = AREAS[0].id;
+    renderModalBody();
+    document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() {
+    document.getElementById('modal-overlay').classList.remove('open');
+    modalSemester = null;
+}
+
+function switchModalTab(areaId) {
+    activeModalTab = areaId;
+    document.querySelectorAll('.modal-tab').forEach(t => t.classList.toggle('active', t.dataset.area === areaId));
+    renderModalBody();
+}
+
+function renderModalBody() {
+    if (activeModalTab === 'bio' || activeModalTab === 'geo' || activeModalTab === 'math') {
+        renderExternalModalBody();
+        return;
+    }
+    const area = AREAS.find(a => a.id === activeModalTab);
+    const sem = modalSemester;
+    let mods = ELECTIVES.filter(e => {
+        if (activeModalTab === 'wp1') return e.area === 'wp1' || e.area === 'ep' || e.area === 'tp' || e.area === 'hs';
+        return e.area === activeModalTab;
+    });
+
+    // For WP1 tab, only show EP/TP/HS modules that would overflow into WP1
+    if (activeModalTab === 'wp1') {
+        mods = mods.filter(e => {
+            if (e.area === 'wp1') return true;
+            // Show EP/TP/HS modules that are NOT the first pick in their area
+            const sameAreaPicked = selected.filter(s => {
+                const e2 = findElective(s.code);
+                return e2 && e2.area === e.area;
+            });
+            if (e.area === 'ep' || e.area === 'tp') return sameAreaPicked.length >= 1;
+            if (e.area === 'hs') return sameAreaPicked.length >= 1;
+            return false;
+        });
+    }
+
+    let subGroups = {};
+    if (activeModalTab === 'wp1') {
+        subGroups = { 'Introduccion (max 25 LP)': [], 'Profundizacion (min 15 LP)': [], 'Desde EP/TP/HS no elegidos': [] };
+        mods.forEach(m => {
+            if (m.area !== 'wp1') subGroups['Desde EP/TP/HS no elegidos'].push(m);
+            else if (m.sub === 'intro') subGroups['Introduccion (max 25 LP)'].push(m);
+            else subGroups['Profundizacion (min 15 LP)'].push(m);
+        });
+    } else {
+        subGroups = { '': mods };
+    }
+
+    let html = `<div class="modal-area-info">${area.description}</div>`;
+
+    if (activeModalTab === 'wp2') {
+        html += `<div class="modal-area-info" style="background:#e3f2fd; border:1px solid #90caf9;">
+            Puedes agregar modulos personalizados para los 10 LP libres de cualquier programa de la Uni Leipzig.
+        </div>`;
+    }
+
+    for (const [groupName, groupMods] of Object.entries(subGroups)) {
+        if (groupMods.length === 0 && groupName) continue;
+        if (groupName) html += `<h4 style="margin:12px 0 8px; font-size:0.9em; color:#495057;">${groupName}</h4>`;
+        html += '<div class="pick-grid">';
+        groupMods.forEach(m => {
+            const isSelected = selected.some(s => s.code === m.code);
+            const offered = getOfferedSemesters(m.code);
+            let available = offered.includes(sem);
+            if (!available && (isSeidel2Plan() || isSeidel1Plan())) {
+                // Mapear semestres extra (UI) -> catálogo (1–8) para evitar que cards aparezcan como “unavailable”.
+                let candidates = [sem, sem - 2];
+                if (isSeidel1Plan() || isSeidel2Plan()) candidates = [sem, sem - 2, sem - 1];
+                candidates = candidates.filter(v => v >= 1 && v <= 8);
+                available = candidates.some(c => offered.includes(c));
+            }
+            const placedIn = selected.find(s => s.code === m.code);
+            let cls = 'pick-card';
+            if (isSelected) cls += ' selected';
+            if (!available && !isSelected) cls += ' unavailable';
+
+            html += `<div class="${cls}" onclick="${!available && !isSelected ? '' : `togglePick('${m.code}')`}" title="${m.code}">
+                <div class="pk-title">${m.title} <span style="cursor:pointer;opacity:0.5;font-size:0.85em;" onclick="event.stopPropagation(); showModuleInfo('${m.code}')" title="Ver info">&#9432;</span></div>
+                <div class="pk-code">${m.code}</div>
+                <div class="pk-meta">
+                    <span class="pk-lp">${m.lp} LP</span>
+                    <span class="pk-sem">Sem. ${offered.join(', ')}${available ? '' : ' (no este sem.)'}</span>
+                </div>
+                ${placedIn ? `<div class="pk-placed">En semestre ${placedIn.semester}</div>` : ''}
+            </div>`;
+        });
+        html += '</div>';
+    }
+
+    if (activeModalTab === 'wp2') {
+        const renderExtPickSection = (mods, label, color, source) => {
+            if (mods.length === 0) return '';
+            let s = `<h4 style="margin:16px 0 8px; font-size:0.9em; color:${color}; border-top:2px solid ${color}; padding-top:12px;">${label} — Sem. ${sem} = ${sem % 2 === 1 ? 'WS' : 'SS'}</h4>`;
+            s += '<div class="pick-grid">';
+            mods.forEach(m => {
+                const isSelected = selected.some(sel => sel.code === m.code);
+                const prereqOk = arePrereqsMet(m);
+                const semOk = isExtAvailableInSem(m, sem);
+                const placedIn = selected.find(sel => sel.code === m.code);
+                let cls = 'pick-card';
+                if (isSelected) cls += ' selected';
+                else if (!prereqOk || !semOk) cls += ' locked';
+
+                const canClick = isSelected || (prereqOk && semOk);
+                const onclick = canClick ? `toggleExtPick('${m.code}','${m.source}')` : '';
+
+                let blockReason = '';
+                if (!isSelected && !prereqOk) blockReason = `<div class="pk-prereq">&#x1F512; ${m.prereqText}</div>`;
+                else if (!isSelected && !semOk) blockReason = `<div class="pk-prereq">No disp. en ${sem % 2 === 1 ? 'WS' : 'SS'} — solo ${extSemLabel(m)}</div>`;
+                else if (m.prereqText) blockReason = `<div class="pk-prereq" style="color:#6c757d">Req: ${m.prereqText}</div>`;
+
+                const semTag = m.semesterType === 'ws' ? 'WS' : m.semesterType === 'ss' ? 'SS' : 'WS+SS';
+
+                s += `<div class="${cls}" onclick="${onclick}" title="${m.titleDe || m.title}">
+                    <div class="pk-title">${m.title} <span style="cursor:pointer;opacity:0.5;font-size:0.85em;" onclick="event.stopPropagation(); showModuleInfo('${m.code}')" title="Ver info">&#9432;</span></div>
+                    <div class="pk-code">${m.code}</div>
+                    <div class="pk-meta">
+                        <span class="pk-lp">${m.lp} LP</span>
+                        <span class="pk-sem" style="color:${color}">${semTag}</span>
+                    </div>
+                    ${blockReason}
+                    ${placedIn ? `<div class="pk-placed">En semestre ${placedIn.semester}</div>` : ''}
+                </div>`;
+            });
+            s += '</div>';
+            return s;
+        };
+        html += renderExtPickSection(bioModules, 'Biologie (Uni Leipzig)', '#16a085', 'bio');
+        html += renderExtPickSection(geoModules, 'Geowissenschaften (MLU Halle)', '#d35400', 'geo');
+        html += renderExtPickSection(mathModules, 'Mathematik (Uni Leipzig)', '#9b59b6', 'math');
+        html += renderExtPickSection(csModules, 'Informatik (Uni Leipzig)', '#34495e', 'cs');
+
+        html += `<div class="custom-add">
+            <div><label>Nombre del modulo</label><input type="text" id="custom-name" placeholder="Ej: Intro Informatik"></div>
+            <div><label>LP</label><input type="number" id="custom-lp" value="5" min="1" max="30"></div>
+            <button onclick="addCustom()">Agregar</button>
+        </div>`;
+    }
+
+    document.getElementById('modal-body').innerHTML = html;
+}
+
+function togglePick(code) {
+    const existing = selected.findIndex(s => s.code === code);
+    if (existing >= 0) {
+        selected = selected.filter(s => s.code !== code);
+    } else {
+        const el = findElective(code);
+        if (el) {
+            selected.push({
+                code: el.code,
+                title: el.title,
+                lp: el.lp,
+                semester: modalSemester,
+                area: el.area,
+            });
+        }
+    }
+    render();
+    renderModalBody();
+}
+
+function addCustom() {
+    const nameEl = document.getElementById('custom-name');
+    const lpEl = document.getElementById('custom-lp');
+    const name = nameEl.value.trim();
+    const lp = parseInt(lpEl.value) || 5;
+    if (!name) return;
+
+    const code = 'CUSTOM-' + Date.now();
+    selected.push({
+        code,
+        title: name,
+        lp,
+        semester: modalSemester,
+        area: 'wp2',
+        custom: true,
+    });
+    nameEl.value = '';
+    render();
+    renderModalBody();
+}
+
+function removeElective(code) {
+    selected = selected.filter(s => s.code !== code);
+    // Cascade: remove external modules whose prerequisites are no longer met
+    let changed = true;
+    while (changed) {
+        changed = false;
+        selected = selected.filter(s => {
+            const ext = findExtModule(s.code);
+            if (ext && !arePrereqsMet(ext)) { changed = true; return false; }
+            return true;
+        });
+    }
+    render();
+}
+
+// ── EXTERNAL MODULE PICKER (Bio / Geo) ────────────────────────────
+
+function extSemLabel(mod) {
+    if (mod.semesterType === 'ws') return 'WS';
+    if (mod.semesterType === 'ss') return 'SS';
+    return 'WS+SS';
+}
+
+function renderExternalModalBody() {
+    const isBio = activeModalTab === 'bio';
+    const isGeo = activeModalTab === 'geo';
+    const isMath = activeModalTab === 'math';
+    const mods = isBio ? bioModules : isGeo ? geoModules : mathModules;
+    const label = isBio ? 'Biologie (Uni Leipzig)' : isGeo ? 'Angewandte Geowissenschaften (MLU Halle)' : 'Mathematik (Uni Leipzig)';
+    const color = isBio ? '#16a085' : isGeo ? '#d35400' : '#9b59b6';
+    const sem = modalSemester;
+
+    let html = `<div class="modal-area-info" style="border-left:3px solid ${color}">
+        <strong>${label}</strong> — Estos modulos cuentan como WP2 (No-Fisica). Sem. ${sem} = ${sem % 2 === 1 ? 'Wintersemester' : 'Sommersemester'}.
+    </div>`;
+
+    html += '<div class="pick-grid">';
+    mods.forEach(m => {
+        const isSelected = selected.some(s => s.code === m.code);
+        const prereqOk = arePrereqsMet(m);
+        const semOk = isExtAvailableInSem(m, sem);
+        const placedIn = selected.find(s => s.code === m.code);
+        let cls = 'pick-card';
+        if (isSelected) cls += ' selected';
+        else if (!prereqOk || !semOk) cls += ' locked';
+
+        const canClick = isSelected || (prereqOk && semOk);
+        const onclick = canClick ? `toggleExtPick('${m.code}','${m.source}')` : '';
+
+        let blockReason = '';
+        if (!isSelected && !prereqOk) blockReason = `<div class="pk-prereq">&#x1F512; ${m.prereqText}</div>`;
+        else if (!isSelected && !semOk) blockReason = `<div class="pk-prereq">No disp. en ${sem % 2 === 1 ? 'WS' : 'SS'} — solo ${extSemLabel(m)}</div>`;
+        else if (m.prereqText) blockReason = `<div class="pk-prereq" style="color:#6c757d">Req: ${m.prereqText}</div>`;
+
+        const semTag = m.semesterType === 'ws' ? 'WS' : m.semesterType === 'ss' ? 'SS' : 'WS+SS';
+
+        html += `<div class="${cls}" onclick="${onclick}" title="${m.titleDe || m.title}">
+            <div class="pk-title">${m.title} <span style="cursor:pointer;opacity:0.5;font-size:0.85em;" onclick="event.stopPropagation(); showModuleInfo('${m.code}')" title="Ver info">&#9432;</span></div>
+            <div class="pk-code">${m.code}</div>
+            <div class="pk-meta">
+                <span class="pk-lp">${m.lp} LP</span>
+                <span class="pk-sem" style="color:${color}">${semTag}</span>
+            </div>
+            ${blockReason}
+            ${placedIn ? `<div class="pk-placed">En semestre ${placedIn.semester}</div>` : ''}
+        </div>`;
+    });
+    html += '</div>';
+
+    document.getElementById('modal-body').innerHTML = html;
+}
+
+function toggleExtPick(code, source) {
+    const existing = selected.findIndex(s => s.code === code);
+    if (existing >= 0) {
+        selected.splice(existing, 1);
+    } else {
+        const ext = findExtModule(code);
+        if (ext && arePrereqsMet(ext)) {
+            selected.push({
+                code: ext.code,
+                title: ext.title,
+                lp: ext.lp,
+                semester: modalSemester,
+                area: 'wp2',
+                source: ext.source,
+            });
+        }
+    }
+    render();
+    renderModalBody();
+}
+
+// ── DRAG & DROP ───────────────────────────────────────────────────
+
+let draggedCode = null;
+
+function canAssignModuleToSemester(code, sem) {
+    const offered = getOfferedSemesters(code);
+    let semNorm = ((sem - 1) % 8) + 1;
+    if (offered.length < 8) {
+        // Mapeo UI -> catálogo (1–8) para permitir drop en semestres extra.
+        let candidates = [sem, sem - 2];
+        if (isSeidel1Plan() || isSeidel2Plan()) candidates = [sem, sem - 2, sem - 1];
+        const chosen = candidates.filter(v => v >= 1 && v <= 8).find(c => offered.includes(c));
+        if (chosen) semNorm = chosen;
+    }
+    if (offered.length < 8 && !offered.includes(semNorm)) return false;
+
+    const ext = findExtModule(code);
+    if (ext && !isExtAvailableInSem(ext, sem)) return false;
+    return true;
+}
+
+function moveModuleToSemester(code, sem) {
+    if (!canAssignModuleToSemester(code, sem)) return;
+    const idx = selected.findIndex(s => s.code === code);
+    if (idx >= 0) {
+        selected[idx].semester = sem;
+        render();
+    }
+}
+
+function onDragStart(e, code) {
+    draggedCode = code;
+    e.dataTransfer.effectAllowed = 'move';
+    setTimeout(() => { const el = e.target.closest('.mod-pill'); if (el) el.classList.add('dragging'); }, 0);
+}
+
+function onDragEnd() {
+    draggedCode = null;
+    document.querySelectorAll('.mod-pill.dragging').forEach(el => el.classList.remove('dragging'));
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+}
+
+function onDragOver(e, sem) {
+    if (!draggedCode) return;
+    if (!canAssignModuleToSemester(draggedCode, sem)) return;
+    e.preventDefault();
+    e.currentTarget.classList.add('drag-over');
+}
+
+function onDragLeave(e) {
+    if (e.currentTarget.contains(e.relatedTarget)) return;
+    e.currentTarget.classList.remove('drag-over');
+}
+
+function onDrop(e, sem) {
+    e.preventDefault();
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+    if (!draggedCode) return;
+    moveModuleToSemester(draggedCode, sem);
+    draggedCode = null;
+}
+
+// iPhone/Safari: HTML5 drag & drop no funciona bien -> “toque para mover”
+let touchDraggedCode = null;
+let touchDraggedPill = null;
+let touchHoverSemBody = null;
+
+document.addEventListener('touchstart', (e) => {
+    const pill = e.target && e.target.closest && e.target.closest('.mod-pill[draggable="true"]');
+    if (!pill) return;
+    if (e.target && e.target.closest && e.target.closest('button')) return; // no interfiera con el botón de quitar
+
+    const code = pill.getAttribute('data-module-code');
+    if (!code) return;
+
+    touchDraggedCode = code;
+    touchDraggedPill = pill;
+    touchHoverSemBody = null;
+
+    // Evita que iOS intente seleccionar/cambiar a modo copiar
+    e.preventDefault();
+    e.stopPropagation();
+
+    pill.classList.add('dragging');
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+}, { passive: false });
+
+document.addEventListener('touchmove', (e) => {
+    if (!touchDraggedCode) return;
+    const t = e.touches && e.touches[0];
+    if (!t) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    const el = document.elementFromPoint(t.clientX, t.clientY);
+    const semBody = el && el.closest ? el.closest('.sem-body') : null;
+
+    document.querySelectorAll('.sem-body.drag-over').forEach(x => x.classList.remove('drag-over'));
+    touchHoverSemBody = semBody || null;
+    if (semBody) semBody.classList.add('drag-over');
+}, { passive: false });
+
+document.addEventListener('touchend', (e) => {
+    if (!touchDraggedCode) return;
+    const touch = e.changedTouches && e.changedTouches[0];
+    const code = touchDraggedCode;
+
+    const endEl = touch ? document.elementFromPoint(touch.clientX, touch.clientY) : null;
+    const endSemBody = endEl && endEl.closest ? endEl.closest('.sem-body') : null;
+
+    document.querySelectorAll('.sem-body.drag-over').forEach(x => x.classList.remove('drag-over'));
+
+    const pill = touchDraggedPill;
+    touchDraggedCode = null;
+    touchDraggedPill = null;
+    const semBody = touchHoverSemBody || endSemBody;
+    touchHoverSemBody = null;
+
+    if (pill) pill.classList.remove('dragging');
+
+    if (semBody && semBody.dataset && semBody.dataset.sem) {
+        const sem = Number(semBody.dataset.sem);
+        if (Number.isFinite(sem)) {
+            moveModuleToSemester(code, sem);
+            return;
+        }
+    }
+
+    // Si solo tocaste el módulo (sin “hover” a un semestre), abrimos info en vez de silenciar el toque.
+    showModuleInfo(code);
+}, { passive: false });
+
+document.addEventListener('touchcancel', () => {
+    if (touchDraggedPill) touchDraggedPill.classList.remove('dragging');
+    touchDraggedCode = null;
+    touchDraggedPill = null;
+    touchHoverSemBody = null;
+    document.querySelectorAll('.sem-body.drag-over').forEach(el => el.classList.remove('drag-over'));
+}, { passive: false });
+
+// ── PRESETS ────────────────────────────────────────────────────────
+
+const PRESETS = {
+    A: [
+        // Solo electivas: los módulos “EP/TP/Labs/Tesis” van como COMPULSORY.
+        // Plan A (tu estructura)
+
+        // Sem. 1
+        { code: '12-PHY-BIPC', title: 'Introduction to Chemistry', lp: 5, semester: 1, area: 'wp2' },
+
+        // Sem. 4
+        { code: '10-201-2001-1', title: 'Algorithms and Data Structures 1', lp: 5, semester: 4, area: 'wp2' },
+
+        // Sem. 5
+        { code: '12-PHY-BW3XAS1', title: 'Stellar Physics', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWXAS3', title: 'Extragalactic Astronomy & Cosmology', lp: 5, semester: 5, area: 'wp1' },
+        { code: '10-201-2001-2', title: 'Algorithms and Data Structures 2', lp: 5, semester: 5, area: 'wp2' },
+
+        // Sem. 6
+        { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semester: 6, area: 'wp2' },
+        { code: '12-PHY-BMWMMP1', title: 'Introduction to General Relativity', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-BMWXAS2', title: 'Stellar Physics Laboratory', lp: 5, semester: 6, area: 'wp1' },
+
+        // Sem. 7
+        { code: '12-PHY-MWPQFG2', title: 'Cosmology', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPKP1', title: 'Nuclear Physics', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-BMWXAS4', title: 'Extragalactic Astronomy Lab', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPXT2', title: 'Particle Physics', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPSMP', title: 'Specialised Topics of Theoretical and Mathematical Physics', lp: 5, semester: 7, area: 'hs' },
+
+        // Sem. 8
+        { code: '12-PHY-MWPE1', title: 'Advanced Solid State Physics', lp: 10, semester: 8, area: 'ep' },
+        { code: '12-PHY-MWPT2', title: 'Advanced Statistical Physics', lp: 10, semester: 8, area: 'tp' },
+    ],
+    MaPh: [
+        // Plan MaPh – Gajic (MaPh group, ITP). QFT y gravedad con foco en agujeros negros.
+        // Nichtphysikalisch recomendado
+        { code: '12-PHY-BIEPP',  title: 'External Project Oriented Course', lp: 5, semester: 7, area: 'wp2' },
+        { code: '12-PHY-BWNUM',  title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+        // Nichtphysikalisch libre (Informatik)
+        { code: '10-201-1011',   title: 'Analysis (Informatik)', lp: 10, semester: 1, area: 'wp2', source: 'cs' },
+        // WP1 Einführung
+        { code: '12-PHY-BMWXAS3', title: 'Extragalactic Astronomy & Cosmology', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWMME',  title: 'Mathematical Methods of Modern Physics', lp: 5, semester: 5, area: 'wp1' },
+        // EP / TP / HS placeholders
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-MWPT1',   title: 'Advanced Quantum Mechanics', lp: 10, semester: 7, area: 'tp' },
+        { code: '12-PHY-MWPSMP',  title: 'Specialised Topics of Theoretical and Mathematical Physics', lp: 5, semester: 8, area: 'hs' },
+        // WP1 Vertiefung (relatividad y QFT gravitacional)
+        { code: '12-PHY-MWPQFG1', title: 'General Relativity', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPMMP1', title: 'Black Holes', lp: 10, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPQFG6', title: 'Practical Course: QFT & Gravity', lp: 5, semester: 7, area: 'wp1' },
+    ],
+    QFG: [
+        // Plan QFG – Verch (QFG group, ITP). QFT en espaciotiempos curvos.
+        // Nichtphysikalisch recomendado
+        { code: '12-PHY-BIEPP',  title: 'External Project Oriented Course', lp: 5, semester: 7, area: 'wp2' },
+        { code: '12-PHY-BWNUM',  title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+        // Nichtphysikalisch libre (Informatik)
+        { code: '10-201-1802',   title: 'Wahrscheinlichkeitstheorie (Informatik)', lp: 5, semester: 4, area: 'wp2', source: 'cs' },
+        { code: '10-201-2315',   title: 'Foundations of Machine Learning', lp: 5, semester: 6, area: 'wp2', source: 'cs' },
+        // WP1 Einführung
+        { code: '12-PHY-BMWXAS3', title: 'Extragalactic Astronomy & Cosmology', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWMME',  title: 'Mathematical Methods of Modern Physics', lp: 5, semester: 5, area: 'wp1' },
+        // EP / TP / HS placeholders
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-MWPT1',   title: 'Advanced Quantum Mechanics', lp: 10, semester: 7, area: 'tp' },
+        { code: '12-PHY-MWPSTP',  title: 'Special Topics of Theoretical Physics', lp: 5, semester: 8, area: 'hs' },
+        // WP1 Vertiefung (QFT en espaciotiempos curvos)
+        { code: '12-PHY-MWPQFG1', title: 'General Relativity', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPQFG3', title: 'QFT on Curved Spacetimes', lp: 10, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPQFG6', title: 'Practical Course: QFT & Gravity', lp: 5, semester: 7, area: 'wp1' },
+    ],
+    TET: [
+        // Plan TET – Hollands/Casals (TET group, ITP). Relativistic QFT & particle physics.
+        // Nichtphysikalisch (Informatik + recomendados)
+        { code: '10-201-2001-1', title: 'Algorithms and Data Structures 1', lp: 5, semester: 2, area: 'wp2', source: 'cs' },
+        { code: '12-PHY-BWNUM',  title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+        { code: '10-201-1802',   title: 'Wahrscheinlichkeitstheorie (Informatik)', lp: 5, semester: 4, area: 'wp2', source: 'cs' },
+        // WP1 Einführung (astro + métodos)
+        { code: '12-PHY-BMWXAS3', title: 'Extragalactic Astronomy & Cosmology', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWMME',  title: 'Mathematical Methods of Modern Physics', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BW3XAS1', title: 'Stellar Physics', lp: 5, semester: 5, area: 'wp1' },
+        // Sem. 6 – Sólido & Relatividad
+        { code: '12-PHY-BMWMMP1', title: 'Introduction to General Relativity', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-MWPE1',   title: 'Advanced Solid State Physics', lp: 10, semester: 6, area: 'ep' },
+        // Sem. 7 – Especialización
+        { code: '12-PHY-BIEPP',   title: 'External Project Oriented Course', lp: 5, semester: 7, area: 'wp2' },
+        { code: '12-PHY-MWPT1',   title: 'Advanced Quantum Mechanics', lp: 10, semester: 7, area: 'tp' },
+        { code: '12-PHY-MWPQFG1', title: 'General Relativity', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPXT2',  title: 'Particle Physics', lp: 5, semester: 7, area: 'wp1' },
+        // Sem. 8 – Tesis (HS + TP avanzada)
+        { code: '12-PHY-MWPSTP',  title: 'Special Topics of Theoretical Physics', lp: 5, semester: 8, area: 'hs' },
+        { code: '12-PHY-MWPTET4', title: 'Relativistic QFT', lp: 10, semester: 8, area: 'wp1' },
+    ],
+    Tonto: [
+        // Plan Tonto – versión 10 semestres (240 LP al título + 30 LP Zusatz).
+        // Sem 1 (WP2 recomendado)
+        { code: '12-PHY-BIPC',    title: 'Introduction to Chemistry', lp: 5,  semester: 1,  area: 'wp2' },
+        // Sem 2
+        { code: '11-BIO-126',     title: 'Grundlagen der Zellbiologie', lp: 5,  semester: 2,  area: 'wp2', source: 'bio' },
+        // Sem 4 (WP2 recomendado)
+        { code: '12-PHY-BWNUM',   title: 'Numerical Methods in Physics', lp: 5,  semester: 4,  area: 'wp2' },
+        // Sem 5 (WP2 libre)
+        { code: '11-BCH-0312',    title: 'Grundlagen der Biochemie', lp: 10, semester: 5,  area: 'wp2', source: 'bio' },
+        // Sem 6 (WP-TP)
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics', lp: 10, semester: 6,  area: 'tp' },
+        // Sem 7 (WP1 deepening + intro + Zusatz)
+        { code: '12-PHY-MWPSTP2', title: 'Statistical Mechanics of Deep Learning', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5,  semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM1',   title: 'Cellular Biophysics 1', lp: 5,  semester: 7, area: 'wp1' },
+        { code: '12-PHY-BW3MO1',  title: 'Introduction to Photonics I', lp: 5,  semester: 5, area: 'wp1' },
+        { code: '11-BIO-0520',    title: 'Evolution', lp: 10, semester: 7, area: 'wp2', source: 'bio', zusatz: true },
+        // Sem 8 (WP-EP + WP1 intro + deepening + Zusatz)
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-BMWMO2',  title: 'Introduction to Polymer Physics', lp: 5,  semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPM3',   title: 'Cellular Biophysics 2', lp: 5,  semester: 8, area: 'wp1' },
+        { code: '12-PHY-BIEPP',   title: 'External Project – grupo Seidel', lp: 5,  semester: 8, area: 'wp2' },
+        // Sem 9 (WP1 intro + HS + Zusatz)
+        { code: '12-PHY-BMWEMB',  title: 'Introduction to Biophysical Methods', lp: 5,  semester: 9, area: 'wp1' },
+        { code: '12-PHY-MWPSWM',  title: 'Spec. Topics of Soft Matter Physics', lp: 5,  semester: 9, area: 'hs' },
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 9, area: 'wp1' },
+    ],
+    TontoExtreme: [
+        // Plan Tonto Extreme – versión original 8 semestres.
+        { code: '11-BCH-0312',    title: 'Grundlagen der Biochemie', lp: 10, semester: 1, area: 'wp2', source: 'bio' },
+        { code: '11-BIO-126',     title: 'Grundlagen der Zellbiologie', lp: 5,  semester: 2, area: 'wp2', source: 'bio' },
+        { code: '11-BIO-0520',    title: 'Evolution', lp: 10, semester: 3, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-BWNUM',   title: 'Numerical Methods in Physics', lp: 5,  semester: 4, area: 'wp2' },
+
+        { code: '12-PHY-BMWEMB',  title: 'Introduction to Biophysical Methods', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-BW3MO1',  title: 'Introduction to Photonics I', lp: 5, semester: 5, area: 'wp1' },
+
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics', lp: 10, semester: 6, area: 'tp' },
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-BMWMO2',  title: 'Introduction to Polymer Physics', lp: 5,  semester: 6, area: 'wp1' },
+
+        { code: '12-PHY-MWPSTP2', title: 'Statistical Mechanics of Deep Learning', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-BIEPP',   title: 'External Project Oriented Course', lp: 5,  semester: 7, area: 'wp2' },
+        { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5,  semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM1',   title: 'Cellular Biophysics 1', lp: 5,  semester: 7, area: 'wp1' },
+
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPSTP',  title: 'Special Topics of Theoretical Physics', lp: 5,  semester: 8, area: 'hs' },
+        { code: '12-PHY-MWPM3',   title: 'Cellular Biophysics 2', lp: 5,  semester: 8, area: 'wp1' },
+    ],
+    C: [
+        // Plan C – Biological Physics (Käs lab, PDI). Perfil: mecánica celular, física del cáncer, materia activa, citoesqueleto.
+        // WP2 – Biología y bioquímica
+        { code: '09-BIO-103',  title: 'Allg. und Anorg. Chemie für Biologen', lp: 5,  semester: 1, area: 'wp2', source: 'bio' },
+        { code: '11-BIO-126',  title: 'Grundlagen der Zellbiologie',          lp: 5,  semester: 4, area: 'wp2', source: 'bio' },
+        { code: '11-BCH-0312', title: 'Grundlagen der Biochemie',             lp: 10, semester: 5, area: 'wp2', source: 'bio' },
+        // WP1 intro (10 LP)
+        { code: '12-PHY-BMWEMB', title: 'Introduction to Biophysical Methods', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWESB', title: 'Introduction to Systems Biophysics',  lp: 5, semester: 7, area: 'wp1' },
+        // WP1 deep (30 LP)
+        { code: '12-PHY-MWPMON3', title: 'Active Matter Physics',                       lp: 5,  semester: 6, area: 'wp1' },
+        { code: '12-PHY-MWPPOC1', title: 'Physics of Cancer I',                         lp: 5,  semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM1',   title: 'Cellular Biophysics 1',                       lp: 5,  semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM3',   title: 'Cellular Biophysics 2',                       lp: 5,  semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPTKS2', title: 'Non-linear Dynamics and Pattern Formation',   lp: 10, semester: 7, area: 'wp1' },
+        // EP / TP placeholders + HS
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter and Biological Physics', lp: 10, semester: 6, area: 'ep' }, // WP EP-Placeholder
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics',       lp: 10, semester: 8, area: 'tp' }, // WP TP-Placeholder
+        { code: '12-PHY-MWPSWM',  title: 'Specialised Topics of Soft Matter Physics', lp: 5, semester: 7, area: 'hs' },
+    ],
+    BH: [
+        // Plan BH – Perfil MPI MiS: agujeros negros, relatividad, geometría (como en el planificador)
+        // WP2 (20 LP): 15 LP Math + 5 LP External Project
+        { code: '10-MAT-BM101',   title: 'Differential Equations and Dynamical Systems', lp: 5, semester: 4, area: 'wp2', source: 'math' },
+        { code: '12-PHY-BIEPP',   title: 'External Project Oriented Course', lp: 5, semester: 7, area: 'wp2' },
+        { code: '10-MAT-BM303',   title: 'Geometry on Manifolds', lp: 10, semester: 8, area: 'wp2', source: 'math' },
+        // Sem 5–6 – WP1 / EP
+        { code: '12-PHY-BMWMME',  title: 'Mathematical Methods of Modern Physics', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-MWPCQM3', title: 'Geometry and Topology in Quantum Matter', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-BMWMMP1', title: 'Introduction to General Relativity', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter and Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        // Sem 7 – TP, WP1, HS
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics', lp: 10, semester: 7, area: 'tp' },
+        { code: '12-PHY-MWPQFG1', title: 'General Relativity', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPSMP',  title: 'Specialised Topics of Theoretical and Mathematical Physics', lp: 5, semester: 7, area: 'hs' },
+        // Sem 8 – WP1 (QIT, Black Holes) + Math
+        { code: '12-PHY-BMWQIT',  title: 'Quantum Information Theory', lp: 5, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPMMP1', title: 'Black Holes', lp: 10, semester: 8, area: 'wp1' },
+    ],
+    // Plan Ångström (Seidel) — Biofísica Molecular (PDI). Pinzas ópticas/magnéticas, fluorescencia de molécula única, DNA, CRISPR, helicasas.
+    Seidel: [
+        // Sem 1
+        { code: '12-PHY-BIPC',    title: 'Introduction to Chemistry', lp: 5, semester: 1, area: 'wp2' },
+
+        // Sem 4
+        { code: '12-PHY-BWNUM',   title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+
+        // Sem 5
+        { code: '11-BCH-0312',    title: 'Grundlagen der Biochemie', lp: 10, semester: 5, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-BW3MO1',  title: 'Introduction to Photonics I', lp: 5, semester: 5, area: 'wp1' },
+
+        // Sem 6
+        { code: '12-PHY-BMWEMB',  title: 'Introduction to Biophysical Methods', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics', lp: 10, semester: 6, area: 'tp' },
+
+        // Sem 7
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPSTP2', title: 'Statistical Mechanics of Deep Learning', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-BMWMO2',  title: 'Introduction to Polymer Physics', lp: 5, semester: 7, area: 'wp1' },
+
+        // Sem 8 (Tesis fijo via COMPULSORY + electivas)
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPSWM',  title: 'Spec. Topics of Soft Matter Physics', lp: 5, semester: 8, area: 'hs' },
+    ],
+
+    // Plan Ångström 1 — 9 semestres
+    // Estructura como en tu formato: Genetics II en Sem. 8.
+    Seidel1: [
+        // Sem 1 — Fundamentos
+        { code: '12-PHY-BIPC', title: 'Introduction to Chemistry', lp: 5, semester: 1, area: 'wp2' },
+
+        // Sem 4 — Atomica & QM
+        { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+
+        // Sem 5 — Soft Matter & Stat.
+        { code: '11-BCH-0312', title: 'Grundlagen der Biochemie', lp: 10, semester: 5, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-BIEPP',  title: 'External Project Oriented Course', lp: 5, semester: 5, area: 'wp2' },
+
+        // Sem 6 — Solido & Lab Avanz.
+        { code: '12-PHY-BMWEMB',  title: 'Introduction to Biophysical Methods', lp: 5, semester: 6, area: 'wp1' },
+        { code: '10-201-2001-1',  title: 'Algorithms and Data Structures 1', lp: 5, semester: 6, area: 'wp2', source: 'cs' },
+        { code: '12-PHY-BMWMO2',  title: 'Introduction to Polymer Physics', lp: 5, semester: 6, area: 'wp1' },
+
+        // Sem 7 — Especializacion
+        { code: '10-201-2001-2', title: 'Algorithms and Data Structures 2', lp: 5, semester: 7, area: 'wp2', source: 'cs' },
+        { code: '11-BIO-106',     title: 'Genetics I', lp: 10, semester: 7, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPMON3', title: 'Active Matter Physics', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM1',   title: 'Cellular Biophysics 1', lp: 5, semester: 7, area: 'wp1' },
+
+        // Sem 8 — Especializacion
+        { code: '12-PHY-MWPT2',   title: 'Advanced Statistical Physics', lp: 10, semester: 8, area: 'tp' },
+        { code: '12-PHY-MWPASM',  title: 'Soft Matter & Biological Physics', lp: 10, semester: 8, area: 'ep' },
+        { code: '11-BIO-123',     title: 'Genetics II', lp: 10, semester: 8, area: 'wp2', source: 'bio' },
+
+        // Sem 9 — Tesis
+        { code: '12-PHY-BW3CS1',  title: 'Introduction to Computer Simulation I', lp: 5, semester: 9, area: 'wp1' },
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 9, area: 'wp1' },
+        { code: '12-PHY-MWPSWM',  title: 'Specialized Topics of Soft Matter Physics', lp: 5, semester: 9, area: 'hs' },
+    ],
+    // Plan Ångström 2 (Seidel2) — 10 semestres, tesis + coloquio juntos en Sem. 10.
+    Seidel2: [
+        // Sem 1 — Fundamentos (electiva)
+        { code: '12-PHY-BIPC', title: 'Introduction to Chemistry', lp: 5, semester: 1, area: 'wp2' },
+
+        // Sem 4 — Atómica & QM (electiva)
+        { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+
+        // Sem 5 — Soft Matter & Stat. (electivas)
+        { code: '11-BCH-0312', title: 'Grundlagen der Biochemie', lp: 10, semester: 5, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-BMWEMB', title: 'Introduction to Biophysical Methods', lp: 5, semester: 5, area: 'wp1' },
+
+        // Sem 6 — Solido & Lab Avanz. (electivas)
+        { code: '12-PHY-BIEPP', title: 'External Project Oriented Course', lp: 5, semester: 6, area: 'wp2' },
+        { code: '10-201-2001-1', title: 'Algorithms and Data Structures 1', lp: 5, semester: 6, area: 'wp2', source: 'cs' },
+        { code: '11-BIO-126', title: 'Grundlagen der Zellbiologie', lp: 5, semester: 6, area: 'wp2', source: 'bio' },
+
+        // Sem 7 — Especialización (electivas)
+        { code: '12-PHY-BMWMO2', title: 'Introduction to Polymer Physics', lp: 5, semester: 7, area: 'wp1' },
+        { code: '10-201-2001-2', title: 'Algorithms and Data Structures 2', lp: 5, semester: 7, area: 'wp2', source: 'cs' },
+        { code: '11-BIO-106', title: 'Genetics I', lp: 10, semester: 7, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-MWPEMSP', title: 'Single-Molecule Spectroscopy', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPM1', title: 'Cellular Biophysics 1', lp: 5, semester: 7, area: 'wp1' },
+
+        // Sem 8 — Tesis (electivas)
+        { code: '12-PHY-MWPASM', title: 'Soft Matter & Biological Physics', lp: 10, semester: 8, area: 'ep' },
+        { code: '12-PHY-MWPSMP', title: 'Specialized Topics: Theoretical & Soft Matter Physics', lp: 5, semester: 8, area: 'hs' },
+        { code: '11-BIO-123', title: 'Genetics II', lp: 10, semester: 8, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-MWPM3', title: 'Cellular Biophysics 2', lp: 5, semester: 8, area: 'wp1' },
+
+        // Sem 9 — Avanzado & Electivas (electivas)
+        { code: '12-PHY-MWPSWM', title: 'Specialized Topics of Soft Matter Physics', lp: 5, semester: 9, area: 'hs' },
+        { code: '12-PHY-MWPT2', title: 'Advanced Statistical Physics', lp: 10, semester: 9, area: 'tp' },
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 9, area: 'wp1' },
+        { code: '12-PHY-BW3CS1', title: 'Introduction to Computer Simulation I', lp: 5, semester: 9, area: 'wp1' },
+    ],
+    // Plan Metastasis (Mierke) — Física Biológica (PDI). Mecánica celular, invasión tumoral, AFM, física del cáncer.
+    Mierke: [
+        { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+        { code: '11-201-5101', title: 'Einführung in die Biochemie', lp: 5, semester: 5, area: 'wp2' },
+        { code: '12-PHY-BMWEMB', title: 'Introduction to Biophysical Methods', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-BMWNUM', title: 'Numerical Approaches to Theoretical Physics', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-MWPASM', title: 'Soft Matter & Biological Physics', lp: 10, semester: 7, area: 'ep' },
+        { code: '11-BIO-126', title: 'Grundlagen der Zellbiologie', lp: 5, semester: 6, area: 'wp2', source: 'bio' },
+        { code: '12-PHY-BMWMO2', title: 'Introduction to Polymer Physics', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-MWPT2', title: 'Advanced Statistical Physics', lp: 10, semester: 6, area: 'tp' },
+        { code: '12-PHY-MWPM1', title: 'Cellular Biophysics 1', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPPOC1', title: 'Physics of Cancer I', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPSWM', title: 'Spec. Topics of Soft Matter Physics', lp: 5, semester: 7, area: 'hs' },
+        { code: '12-PHY-BIEPP', title: 'External Project Oriented Course', lp: 5, semester: 7, area: 'wp2' },
+        { code: '12-PHY-MWPM3', title: 'Cellular Biophysics 2', lp: 5, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPPOC2', title: 'Physics of Cancer II', lp: 5, semester: 8, area: 'wp1' },
+        { code: '12-PHY-BMWMED1', title: 'Introduction to Medical Physics 1', lp: 5, semester: 8, area: 'wp1' },
+    ],
+    // Plan Quimio (Taute) — Biofísica de Sistemas (PDI). Motilidad bacteriana, quimiotaxis, microswimmers, dinámica estocástica.
+    Taute: [
+        { code: '12-PHY-BWNUM', title: 'Numerical Methods in Physics', lp: 5, semester: 4, area: 'wp2' },
+        { code: '11-201-5103', title: 'Grundlagen der Evolution', lp: 5, semester: 5, area: 'wp2' },
+        { code: '11-201-5101', title: 'Einführung in die Biochemie', lp: 5, semester: 5, area: 'wp2' },
+        { code: '12-PHY-BMWESB', title: 'Introduction to Systems Biophysics', lp: 5, semester: 5, area: 'wp1' },
+        { code: '12-PHY-MWPASM', title: 'Soft Matter & Biological Physics', lp: 10, semester: 6, area: 'ep' },
+        { code: '12-PHY-BIEPP', title: 'External Project Oriented Course', lp: 5, semester: 6, area: 'wp2' },
+        { code: '12-PHY-MWPMON3', title: 'Active Matter Physics', lp: 5, semester: 6, area: 'wp1' },
+        { code: '12-PHY-MWPTKS1', title: 'Stochastic Processes in Physics, Biology and Earth Sciences', lp: 10, semester: 7, area: 'wp1' },
+        { code: '12-PHY-BW3CS1', title: 'Introduction to Computer Simulation I', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPSWM', title: 'Spec. Topics of Soft Matter Physics', lp: 5, semester: 7, area: 'hs' },
+        { code: '12-PHY-BMWEMB', title: 'Introduction to Biophysical Methods', lp: 5, semester: 7, area: 'wp1' },
+        { code: '12-PHY-MWPT2', title: 'Advanced Statistical Physics', lp: 10, semester: 8, area: 'tp' },
+        { code: '12-PHY-BMWNUM', title: 'Numerical Approaches to Theoretical Physics', lp: 5, semester: 8, area: 'wp1' },
+        { code: '12-PHY-MWPQSB', title: 'Quantitative Systems Biophysics', lp: 5, semester: 8, area: 'wp1' },
+    ],
+};
+
+function loadPreset(name, fromUrl) {
+    const preset = PRESETS[name];
+    if (!preset) return;
+    const presetLabel = { Seidel: 'Ångström', Seidel1: 'Ångström 1', Seidel2: 'Ångström 2', Mierke: 'Metastasis', Taute: 'Quimio', Tonto: 'Tonto', TontoExtreme: 'Tonto Extreme' }[name] || name;
+    if (!fromUrl && selected.length > 0 && !confirm(`Cargar Plan ${presetLabel}? Esto reemplaza tus electivas actuales.`)) return;
+    selected = preset.map(p => ({ ...p }));
+    currentPresetName = name;
+    render();
+}
+
+function getPlanFromUrl() {
+    const p = new URLSearchParams(window.location.search).get('plan');
+    return (p && PRESETS[p]) ? p : null;
+}
+
+function resetAll() {
+    if (!confirm('Resetear todo el plan?')) return;
+    selected = [];
+    currentPresetName = null;
+    render();
+}
+
+function updatePresetButtonsHighlight() {
+    document.querySelectorAll('.preset-btn').forEach(btn => {
+        btn.classList.toggle('active', (btn.dataset.preset || '') === (currentPresetName || ''));
+    });
+}
+
+function getModuleDataForExport(code) {
+    if (jsonModules && jsonModules[code]) return jsonModules[code];
+    if (extJsonData.bio && extJsonData.bio[code]) return extJsonData.bio[code];
+    if (extJsonData.geo && extJsonData.geo[code]) return extJsonData.geo[code];
+    if (extJsonData.math && extJsonData.math[code]) return extJsonData.math[code];
+    if (extJsonData.cs && extJsonData.cs[code]) return extJsonData.cs[code];
+    return null;
+}
+
+async function copyPlanToClipboard() {
+    if (!jsonLoaded && jsonLoadPromise) await jsonLoadPromise;
+    if (!jsonLoaded) await loadJSON();
+    const numSems = getNumSemesters();
+    const compLP = Array.from({ length: numSems }, (_, i) => i + 1)
+        .flatMap(sem => getCompulsoryForSem(sem))
+        .reduce((s, m) => s + m.lp, 0);
+    const lines = [];
+    lines.push('IPSP Honours — Plan de estudios (exportado ' + new Date().toLocaleString('es') + ')');
+    lines.push('Obligatorios: ' + compLP + ' LP');
+    const zusatzLP = getZusatzLP();
+    if (zusatzLP) lines.push('Zusatz (no cuenta al título): ' + zusatzLP + ' LP');
+    lines.push('');
+    const allCodes = new Set();
+    for (let sem = 1; sem <= numSems; sem++) {
+        lines.push('——— Semestre ' + sem + ' (' + (getSemLabel(sem) || '') + ') ———');
+        getCompulsoryForSem(sem).forEach(m => {
+            allCodes.add(m.code);
+            lines.push('  [Pflicht] ' + m.code + ' — ' + (m.title || '') + ' — ' + m.lp + ' LP');
+        });
+        selected.filter(s => s.semester === sem).forEach(s => {
+            allCodes.add(s.code);
+            lines.push('  [' + (s.zusatz ? 'Zusatz' : 'Electivo') + '] ' + s.code + ' — ' + (s.title || '') + ' — ' + s.lp + ' LP');
+        });
+        lines.push('');
+    }
+    lines.push('========== DETALLE POR MÓDULO (información del catálogo JSON) ==========');
+    lines.push('');
+    Array.from(allCodes).sort().forEach(code => {
+        const mod = getModuleDataForExport(code);
+        const title = mod && (mod.title_full || mod.short_title)
+            || selected.find(s => s.code === code)?.title
+            || Array.from({ length: numSems }, (_, i) => i + 1).flatMap(sem => getCompulsoryForSem(sem)).find(m => m.code === code)?.title
+            || code;
+        lines.push('——— ' + code + ' — ' + title + ' ———');
+        if (mod) {
+            try { lines.push(JSON.stringify(mod, null, 2)); } catch (e) { lines.push(String(mod)); }
+        } else {
+            lines.push('(Sin datos detallados en catálogo para este módulo)');
+        }
+        lines.push('');
+    });
+    const text = lines.join('\n');
+    try {
+        await navigator.clipboard.writeText(text);
+        const btn = document.getElementById('copy-plan-btn');
+        if (btn) { const t = btn.textContent; btn.textContent = 'Copiado'; setTimeout(() => { btn.textContent = t; }, 2000); }
+    } catch (e) { alert('No se pudo copiar al portapapeles.'); }
+}
+
+// ── MODULE INFO ───────────────────────────────────────────────────
+
+let jsonModules = null;
+
+/** Parse "Recommended for" / "Module availability" from physics JSON into offered semesters (1–8). */
+function parsePhysicsOfferedSemesters(mod) {
+    const fields = mod.table_fields || [];
+    const recField = fields.find(f => f.label === 'Recommended for');
+    const recVal = recField && (typeof recField.value === 'string' ? recField.value : String(recField.value || ''));
+    const nums = (recVal.match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= 8);
+    const unique = [...new Set(nums)].sort((a, b) => a - b);
+    if (unique.length > 0) return unique;
+    const availField = fields.find(f => f.label === 'Module availability');
+    const availVal = availField && (typeof availField.value === 'string' ? availField.value : String(availField.value || '')).toLowerCase();
+    if (availVal.includes('wintersemester') && !availVal.includes('sommersemester')) return [1, 3, 5, 7];
+    if (availVal.includes('sommersemester') && !availVal.includes('wintersemester')) return [2, 4, 6, 8];
+    return [1, 2, 3, 4, 5, 6, 7, 8];
+}
+
+function parseModuleJSON(data) {
+    jsonModules = {};
+    const mods = data.module || data.modules || [];
+    mods.forEach(m => {
+        const key = m.code || m.Modulnummer || m.moduleNo;
+        if (key) {
+            m.offeredSemesters = parsePhysicsOfferedSemesters(m);
+            jsonModules[key] = m;
+        }
+    });
+    jsonLoaded = true;
+    render();
+}
+
+async function loadJSON() {
+    try {
+        const resp = await fetch('physics-ipsp-honorous-bachelor-from-md.json');
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        parseModuleJSON(await resp.json());
+    } catch (e1) {
+        try {
+            const data = await new Promise((resolve, reject) => {
+                const xhr = new XMLHttpRequest();
+                xhr.open('GET', 'physics-ipsp-honorous-bachelor-from-md.json');
+                xhr.onload = () => { try { resolve(JSON.parse(xhr.responseText)); } catch (pe) { reject(pe); } };
+                xhr.onerror = reject;
+                xhr.send();
+            });
+            parseModuleJSON(data);
+        } catch (e2) {
+            console.error('Could not load module JSON:', e1, e2);
+            jsonModules = {};
+            jsonLoaded = true;
+        }
+    }
+}
+
+let jsonLoaded = false;
+let jsonLoadPromise = null;
+function showModuleInfo(code) {
+    if (!jsonLoaded) {
+        if (!jsonLoadPromise) jsonLoadPromise = loadJSON();
+        jsonLoadPromise.then(() => { jsonLoaded = true; showModuleInfo(code); });
+        return;
+    }
+
+    const mod = jsonModules[code]
+        || (extJsonData.bio && extJsonData.bio[code])
+        || (extJsonData.geo && extJsonData.geo[code])
+        || (extJsonData.math && extJsonData.math[code])
+        || (extJsonData.cs && extJsonData.cs[code]);
+    const overlay = document.getElementById('info-modal-overlay');
+    const title = document.getElementById('info-modal-title');
+    const body = document.getElementById('info-modal-body');
+
+    if (!mod) {
+        title.textContent = code;
+        body.innerHTML = `<div class="mi-empty">No hay informacion detallada para este modulo en el JSON.</div>`;
+        overlay.classList.add('open');
+        return;
+    }
+
+    title.textContent = mod.title_full || mod.short_title || mod.title_en || code;
+    let html = '';
+    const isMath = !!(extJsonData.math && extJsonData.math[code]);
+    const isCS = !!(extJsonData.cs && extJsonData.cs[code]);
+
+    // Table fields
+    const SKIP_LABELS = isCS ? new Set() : new Set(['Teaching units (SWS / tutorial hours / private study hours)',
+        'Objectives', 'Ziele', 'Content', 'Inhalt', 'Literature', 'Literaturangabe']);
+    if (mod.table_fields && mod.table_fields.length > 0) {
+        html += '<div class="mi-section"><h4>Informacion General</h4><div class="mi-table">';
+        mod.table_fields.forEach(f => {
+            if (SKIP_LABELS.has(f.label)) return;
+            html += `<div class="mi-label">${f.label}</div>`;
+            if (Array.isArray(f.value)) {
+                html += `<div class="mi-value">${f.value.map(v => typeof v === 'object' ? JSON.stringify(v) : v).join('<br>')}</div>`;
+            } else {
+                html += `<div class="mi-value">${f.value}</div>`;
+            }
+        });
+        html += '</div>';
+
+        // Teaching units (IPSP: "Teaching units...", Bio: "Lehrformen", Geo: "Lehr- und Lernformen")
+        const tuField = mod.table_fields.find(f => f.label && (f.label.startsWith('Teaching units') || f.label === 'Lehrformen' || f.label === 'Lehr- und Lernformen'));
+        if (tuField && Array.isArray(tuField.value)) {
+            html += '<div style="margin-top:12px"><h4 style="font-size:0.82em;color:#495057;margin-bottom:8px;">Unidades Didacticas</h4><div class="mi-units">';
+            tuField.value.forEach(u => {
+                if (typeof u === 'object' && u.Typ) {
+                    const meta = u['Studentische Arbeitszeit in Stunden']
+                        ? `${u.SWS || '?'} SWS · ${u['Studentische Arbeitszeit in Stunden']}h total`
+                        : `${u.SWS || '?'} SWS · ${u['Präsenzzeit (h)'] || '?'}h presencial · ${u['Selbststudium (h)'] || '?'}h autoestudio`;
+                    html += `<div class="mi-unit">
+                        <div class="mu-type">${u.Typ}</div>
+                        <div class="mu-title">${u.Titel || ''}</div>
+                        <div class="mu-meta">${meta}</div>
+                    </div>`;
+                }
+            });
+            html += '</div></div>';
+        }
+        html += '</div>';
+    }
+
+    // Objectives — from old-format field OR table_fields OR math ziele
+    const objVal = mod.objectives || mod.ziele || mod.table_fields?.find(f => f.label === 'Objectives' || f.label === 'Ziele')?.value;
+    if (objVal) {
+        const obj = Array.isArray(objVal) ? objVal.join(' ') : objVal;
+        html += `<div class="mi-section"><h4>Objetivos</h4><div class="mi-text">${typeof obj === 'string' ? obj.replace(/\n/g, '<br>') : obj}</div></div>`;
+    }
+
+    // Content — from old-format field OR table_fields OR math inhalt
+    const fromTableContent = mod.table_fields?.find(f => f.label === 'Content' || f.label === 'Inhalt')?.value;
+    const contVal = mod.content?.length ? mod.content : (fromTableContent || ((isMath || isCS) && mod.inhalt ? mod.inhalt : null));
+    if (contVal) {
+        const items = Array.isArray(contVal) ? contVal : String(contVal).split('\n').filter(Boolean);
+        html += '<div class="mi-section"><h4>Contenido</h4><ul class="mi-list">';
+        items.forEach(c => { html += `<li>${c}</li>`; });
+        html += '</ul></div>';
+    } else if ((isMath || isCS) && mod.inhalt) {
+        html += `<div class="mi-section"><h4>Contenido (Inhalt)</h4><div class="mi-text">${String(mod.inhalt).replace(/\n/g, '<br>')}</div></div>`;
+    }
+
+    // Lehrformen (math / teaching forms)
+    if ((isMath || isCS) && mod.lehrformen) {
+        html += `<div class="mi-section"><h4>Lehrformen</h4><div class="mi-text">${String(mod.lehrformen).replace(/\n/g, '<br>')}</div></div>`;
+    }
+
+    // References — from old-format field OR table_fields OR math literaturangabe
+    const fromTableRefs = mod.table_fields?.find(f => f.label === 'Literature' || f.label === 'Literaturangabe')?.value;
+    const refVal = mod.references?.length ? mod.references : (fromTableRefs || ((isMath || isCS) && mod.literaturangabe ? mod.literaturangabe : null));
+    if (refVal) {
+        const refs = Array.isArray(refVal) ? refVal : String(refVal).split('\n').filter(Boolean);
+        html += '<div class="mi-section"><h4>Referencias</h4><ul class="mi-list mi-refs">';
+        refs.forEach(r => { html += `<li>${r}</li>`; });
+        html += '</ul></div>';
+    } else if ((isMath || isCS) && mod.literaturangabe) {
+        html += `<div class="mi-section"><h4>Referencias (Literaturangabe)</h4><div class="mi-text">${String(mod.literaturangabe).replace(/\n/g, '<br>')}</div></div>`;
+    }
+
+    // Math extra: verantwortlich, dauer, verwendbarkeit, teilnahmevoraussetzungen
+    if ((isMath || isCS) && (mod.verantwortlich || mod.dauer || mod.verwendbarkeit || mod.teilnahmevoraussetzungen)) {
+        html += '<div class="mi-section"><h4>Información adicional</h4><div class="mi-table">';
+        if (mod.verantwortlich) { html += `<div class="mi-label">Verantwortlich</div><div class="mi-value">${mod.verantwortlich}</div>`; }
+        if (mod.dauer) { html += `<div class="mi-label">Dauer</div><div class="mi-value">${mod.dauer}</div>`; }
+        if (mod.verwendbarkeit) { html += `<div class="mi-label">Verwendbarkeit</div><div class="mi-value">${String(mod.verwendbarkeit).replace(/\n/g, '<br>')}</div>`; }
+        if (mod.teilnahmevoraussetzungen) { html += `<div class="mi-label">Teilnahmevoraussetzungen</div><div class="mi-value">${String(mod.teilnahmevoraussetzungen).replace(/\n/g, '<br>')}</div>`; }
+        html += '</div></div>';
+    }
+
+    body.innerHTML = html;
+    overlay.classList.add('open');
+}
+
+function closeInfoModal() {
+    document.getElementById('info-modal-overlay').classList.remove('open');
+}
+
+// ── PERSISTENCE ───────────────────────────────────────────────────
+
+const STORAGE_KEY = 'ipsp-planner-v1';
+
+function saveState() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(selected));
+}
+
+function loadState() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (Array.isArray(saved)) selected = saved;
+    } catch (e) {}
+}
+
+// ── INIT ──────────────────────────────────────────────────────────
+
+document.getElementById('modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('modal-overlay')) closeModal();
+});
+
+document.getElementById('area-modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('area-modal-overlay')) closeAreaModal();
+});
+
+document.getElementById('info-modal-overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('info-modal-overlay')) closeInfoModal();
+});
+
+document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const infoOpen = document.getElementById('info-modal-overlay').classList.contains('open');
+    const pickerOpen = document.getElementById('modal-overlay').classList.contains('open');
+    const areaOpen = document.getElementById('area-modal-overlay').classList.contains('open');
+    if (infoOpen) { closeInfoModal(); return; }
+    if (pickerOpen) { closeModal(); return; }
+    if (areaOpen) { closeAreaModal(); }
+});
+
+loadState();
+var urlPlan = getPlanFromUrl();
+if (urlPlan) loadPreset(urlPlan, true);
+Promise.all([loadJSON(), loadExternalModules()]).then(() => render());
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Metastasis — Grupo Mierke · Plan Futuro</title>
+    <style>
+        :root { --accent: #c0392b; --accent-light: #e74c3c; --accent-bg: rgba(192,57,43,0.08); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #fafbfc;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        .nav {
+            background: white;
+            border-bottom: 1px solid #e9ecef;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nav a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+        .nav a:hover { text-decoration: underline; }
+        .copy-btn {
+            margin-left: auto;
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .copy-btn:hover { opacity: 0.9; }
+        .hero {
+            background: linear-gradient(135deg, #c0392b 0%, #e74c3c 50%, #ec7063 100%);
+            color: white;
+            padding: 48px 24px 56px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 2.2em; font-weight: 700; letter-spacing: 0.5px; }
+        .hero p { font-size: 1.1em; opacity: 0.95; margin-top: 8px; font-weight: 300; }
+        .wrap {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 24px 48px;
+        }
+        section {
+            margin-top: 40px;
+            padding-top: 28px;
+            border-top: 1px solid #e9ecef;
+        }
+        section:first-of-type { margin-top: 32px; padding-top: 0; border-top: 0; }
+        h2 {
+            font-size: 1.35em;
+            color: var(--accent);
+            margin-bottom: 14px;
+            font-weight: 700;
+        }
+        h3 {
+            font-size: 1.1em;
+            color: #444;
+            margin: 20px 0 10px;
+            font-weight: 700;
+        }
+        h3:first-child { margin-top: 0; }
+        .meta {
+            display: grid;
+            gap: 6px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .meta strong { color: #333; }
+        p { margin-bottom: 12px; }
+        ul { margin: 12px 0 12px 20px; }
+        li { margin-bottom: 6px; }
+        .semester {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #e9ecef;
+            margin-bottom: 16px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+        }
+        .semester-head {
+            background: var(--accent-bg);
+            padding: 12px 18px;
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 1em;
+        }
+        .semester-body { padding: 14px 18px 18px; }
+        .mod {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.92em;
+        }
+        .mod:last-child { border-bottom: 0; }
+        .mod-name { font-weight: 600; color: #2c3e50; }
+        .mod-meta { font-size: 0.85em; color: #666; margin-top: 2px; }
+        .mod-desc { font-size: 0.88em; color: #555; margin-top: 6px; line-height: 1.5; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.75em; font-weight: 600; margin-left: 6px; }
+        .badge.obligatorio { background: #ffebee; color: #c62828; }
+        .badge.wp { background: #fce4ec; color: #ad1457; }
+        .badge.tesis { background: #fff3e0; color: #e65100; }
+        .badge.nicht { background: #f3e5f5; color: #6a1b9a; }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.7em; }
+            .wrap { padding: 0 16px 32px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="../index.html">← Plan Futuro</a>
+        <a href="../UniLeipzig/physics-ipsp-honorous/planificador.html?plan=Mierke">Planificador BSc</a>
+        <a href="../UniLeipzig/physics-ipsp-master/planificador.html?plan=Mierke">Planificador MSc</a>
+        <button type="button" id="copy-plan-btn" class="copy-btn" onclick="copyPlanToClipboard()">Copiar plan</button>
+    </nav>
+
+    <header class="hero">
+        <h1>Plan Metastasis</h1>
+        <p>Grupo Mierke · Biological Physics · PDI Leipzig</p>
+    </header>
+
+    <div class="wrap">
+        <section>
+            <h2>Instituto</h2>
+            <p><strong>Peter Debye Institut für Physik der weichen Materie</strong> · Linnéstraße 5, 04103 Leipzig</p>
+        </section>
+
+        <section>
+            <h2>Biological Physics — Head: Prof. Dr. Claudia Mierke (grupo principal)</h2>
+            <h3>Enfoque del grupo</h3>
+            <p>Las células cancerosas no solo proliferan — también se mueven, invaden tejidos vecinos y viajan por el cuerpo (metástasis). Ese proceso de invasión tiene física: las células ejercen fuerzas sobre la matriz que las rodea, sienten la rigidez del entorno, y ajustan su comportamiento mecánico en función de esas señales físicas. Mierke estudia exactamente eso. La pregunta central es: ¿por qué una célula tumoral invade y una célula sana no? La respuesta, según este grupo, está en parte en las propiedades mecánicas — rigidez, capacidad de deformación, fuerzas que ejerce — que son distintas entre células tumorales e inofensivas.</p>
+            <h3>Qué harías concretamente en Mierke</h3>
+            <p>Cultivarías células cancerosas (por ejemplo células de carcinoma de mama o glioblastoma) dentro de matrices de colágeno 3D artificiales — una red de proteínas que imita el tejido real, con rigidez controlada. Con un microscopio de fuerza atómica (AFM) tocarías las células con una punta nanométrica para medir qué tan rígidas son — las células cancerosas invasivas tienden a ser más blandas que las sanas, lo que les permite deformarse para atravesar tejido. Usarías traction force microscopy para medir las fuerzas que las células ejercen sobre la matriz mientras migran — básicamente verías las huellas de fuerza que deja la célula al moverse. Observarías todo con microscopía de fluorescencia, tiñendo el citoesqueleto de actina (la estructura interna de la célula) para ver cómo se reorganiza durante la invasión. En la computadora: analizarías imágenes de microscopía, calcularías campos de desplazamiento y fuerza en 2D y 3D, y modelarías las células como materiales viscoelásticos activos.</p>
+            <h3>Futuro desde Mierke</h3>
+            <ul>
+                <li>Doctorado en biofísica del cáncer o mechanobiology, un campo en expansión directamente ligado a la investigación oncológica</li>
+                <li>PostDoc en institutos de investigación del cáncer: DKFZ Heidelberg, NCT Leipzig, grupos en Reino Unido o EEUU especializados en mechanobiology tumoral</li>
+                <li>Investigador en medtech o biotech desarrollando diagnósticos basados en propiedades mecánicas de células — área emergente donde la rigidez celular se usa como biomarcador de malignidad</li>
+                <li>Carrera académica en biofísica médica o bioingeniería, perfil con alta empleabilidad por la conexión directa con medicina</li>
+                <li>Industria farmacéutica analizando biofísicamente cómo células tumorales responden a fármacos anticancerígenos</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Biotechnology and Biomedicine — Head: Prof. Dr. Mareike Zink (grupo secundario)</h2>
+            <h3>Enfoque del grupo</h3>
+            <p>Zink trabaja en el lado opuesto de la moneda a Mierke: no en enfermedad sino en regeneración. Estudia cómo se comportan las células madre en distintos entornos mecánicos, cómo fabricar biomateriales (andamios artificiales que imitan el tejido) que guíen a las células hacia la regeneración del tejido correcto, y cómo las propiedades físicas del entorno — rigidez, topografía, composición química — determinan si una célula madre se convierte en hueso, cartílago o músculo. Las técnicas son en gran parte las mismas que en Mierke: AFM, matrices 3D, microscopía de fuerza, cultivo celular avanzado.</p>
+            <h3>Qué harías concretamente en Zink</h3>
+            <p>Fabricarías hidrogeles de distinta rigidez (variando la concentración de polímeros como el poliacrilamida o el colágeno) y cultivarías células madre mesenquimales sobre ellos. Medirías con AFM cómo la célula madre siente la rigidez del sustrato y cómo cambia su morfología y citoesqueleto en respuesta. Observarías si las células se diferencian hacia linaje óseo (en sustratos rígidos) o adiposo (en sustratos blandos) — un fenómeno llamado mechanosensing que Zink estudia en detalle. También diseñarías y caracterizarías biomateriales: andamios de fibras poliméricas con determinada arquitectura, y medirías cómo las células los colonizan, los remodelan y producen matriz extracelular nueva. La parte computacional: análisis de imágenes de microscopía, cálculo de propiedades mecánicas de los materiales, y modelado de la interacción célula-sustrato.</p>
+            <h3>Futuro desde Zink</h3>
+            <ul>
+                <li>Doctorado en biofísica de biomateriales, ingeniería de tejidos o medicina regenerativa</li>
+                <li>PostDoc en institutos de medicina regenerativa o en grupos de bioingeniería tisular con aplicación clínica</li>
+                <li>Industria de biomateriales: empresas que fabrican implantes, andamios para ingeniería de tejidos, o sistemas de cultivo celular 3D — un mercado en fuerte crecimiento</li>
+                <li>Investigador en empresas de terapia celular avanzada, donde las propiedades mecánicas de los materiales de soporte son críticas para el éxito de los tratamientos</li>
+                <li>Carrera académica en bioingeniería o biofísica médica aplicada</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>B.Sc. IPSP Honours — 240 LP — 8 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 1 (WS, 25 LP) — Fundamentos</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP1 — Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Fuerzas, movimiento, conservación de energía. El AFM mide fuerzas en piconewtons sobre células; esta base es el fundamento conceptual.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP1 — Classical Mechanics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Lagrange; pensamiento en energías y potenciales, fundamental para modelar materiales blandos como células.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 1</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Álgebra lineal y cálculo en 1D.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 2 (SS, 30 LP) — Thermo & ED</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP2 — Thermo & Electrodynamics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Termodinámica; las células son sistemas termodinámicos y la viscoelasticidad que Mierke mide es un fenómeno termodinámico.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP2 — Electrodynamics 1</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Electromagnetismo; los microscopios de fluorescencia funcionan con luz.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 2</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo multivariable; los campos de desplazamiento y fuerza en traction force microscopy son campos vectoriales en 3D.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Computer-based Modelling</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Python; analizarás imágenes y calcularás campos de fuerza con Python.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 3 (WS, 30 LP) — Ondas EM & Cuántica</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP3 — EM Waves & Quantum</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Óptica y cuántica; la microscopía de fluorescencia para el citoesqueleto de actina depende de fenómenos ópticos.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP3 — Classical Mechanics 2 & Electrodynamics 2</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Formalismo avanzado; base para mecánica de medios continuos (célula como material).</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Mathematics 3</span> <span class="badge obligatorio">9 LP · Obligatorio</span>
+                        <div class="mod-desc">Cálculo vectorial y EDPs; deformación de materiales viscoelásticos se describe con EDPs.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 1</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Rigor experimental.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 4 (SS, 30 LP) — Atómica & QM</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP4 — Atomic & Molecular Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Espectroscopía; la fluorescencia para marcar proteínas del citoesqueleto es un fenómeno espectroscópico.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP4 — Quantum Mechanics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">QM formal; base para entender fluorescencia a nivel molecular.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">General Physics Lab 2</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Experimentos avanzados incluyendo óptica.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Order of Magnitude Physics</span> <span class="badge obligatorio">5 LP · Obligatorio</span>
+                        <div class="mod-desc">Estimaciones; ¿es detectable la fuerza de la célula? ¿Cuánto tarda en migrar?</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Numerical Methods in Physics</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Traction force microscopy requiere resolver sistemas lineales grandes numéricamente.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 5 (WS, 30 LP) — Materia blanda & Estadística</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP5 — Soft Matter</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Polímeros, coloides, materia biológica. Células y matriz de colágeno son materia blanda.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">TP5 — Statistical Physics</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Propiedades mecánicas de células fluctúan; entender fluctuaciones y promedios requiere esta base.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Einführung in die Biochemie (11-201-5101)</span> <span class="badge nicht">5 LP · Nichtphysikalisch libre</span>
+                        <div class="mod-desc">Bioquímica introductoria: proteínas, enzimas, metabolismo. Citoesqueleto e integrinas son proteínas.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Biophysical Methods (12-PHY-BMWEMB)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Panorama de técnicas biofísicas; AFM es la técnica central de Mierke.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Numerical Approaches to Theoretical Physics (12-PHY-BMWNUM)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Python/Julia para simulaciones; análisis de imágenes y campos de desplazamiento.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 6 (SS, 35 LP) — Sólido & Lab Avanzado ★</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">EP6 — Solid State Physics</span> <span class="badge obligatorio">7 LP · Obligatorio</span>
+                        <div class="mod-desc">Último módulo experimental obligatorio grande.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Advanced Departmental Lab</span> <span class="badge obligatorio">8 LP · Obligatorio</span>
+                        <div class="mod-desc">Seis experimentos avanzados incluyendo AFM — primer entrenamiento con el instrumento que usarás en Mierke.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Soft Matter & Biological Physics (12-PHY-MWPASM)</span> <span class="badge wp">10 LP · EP Avanzada</span>
+                        <div class="mod-desc">Membranas, polímeros, viscoelasticidad, biología a nivel físico. Células como materia blanda activa.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Grundlagen der Zellbiologie (11-BIO-126)</span> <span class="badge nicht">5 LP · Nichtphysikalisch libre</span>
+                        <div class="mod-desc">Citoesqueleto (actina, tubulina), señalización, división celular. Mierke estudia cómo el citoesqueleto determina la mecánica celular.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Polymer Physics (12-PHY-BMWMO2)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Actina del citoesqueleto es un polímero semiflexible; mismos modelos que para ADN en otros grupos.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 7 (WS, 30 LP) — Especialización</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Advanced Statistical Physics (12-PHY-MWPT2)</span> <span class="badge wp">10 LP · TP Avanzada</span>
+                        <div class="mod-desc">Sistemas fuera del equilibrio; células cancerosas son sistemas activos que gastan energía para moverse.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Cellular Biophysics 1 (12-PHY-MWPM1)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Membrana, organelos, citoesqueleto, adhesiones focales, migración celular. Objeto de estudio directo de Mierke.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Physics of Cancer I (12-PHY-MWPPOC1)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Biofísica del cáncer: propiedades mecánicas y estructurales de células tumorales e invasión. Línea de investigación del grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Spec. Topics of Soft Matter Physics (12-PHY-MWPSWM)</span> <span class="badge wp">5 LP · Hauptseminar</span>
+                        <div class="mod-desc">Seminario de investigación actual.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">External Project — grupo Mierke (12-PHY-BIEPP)</span> <span class="badge nicht">5 LP · Nichtphysikalisch recomendado</span>
+                        <div class="mod-desc">Pasantía en el laboratorio: AFM sobre células, matrices 3D, microscopía. Entrada estratégica al grupo.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 8 (SS, 30 LP) — Tesis BSc</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Bachelor Thesis + Kolloquium</span> <span class="badge tesis">15 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas en el grupo Mierke: rigidez de células tumorales, efecto de rigidez de matriz en invasión, etc.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Cellular Biophysics 2 (12-PHY-MWPM3)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Técnicas de medición: microscopía óptica, espectroscopía, dispersión de luz. Complementa CB1.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Physics of Cancer II (12-PHY-MWPPOC2)</span> <span class="badge wp">5 LP · WP1 Vertiefung</span>
+                        <div class="mod-desc">Profundización en física del cáncer; perfil completo del campo del grupo.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Introduction to Medical Physics 1 (12-PHY-BMWMED1)</span> <span class="badge wp">5 LP · WP1 Einführung</span>
+                        <div class="mod-desc">Imágenes diagnósticas, dosimetría, instrumentación médica; contexto en biofísica médica.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>M.Sc. IPSP — 60 LP — 2 semestres</h2>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 9 (WS, 30 LP) — Vertiefung + Forschung</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Research Practice — grupo Mierke (12-PHY-MFS)</span> <span class="badge obligatorio">15 LP · Obligatorio MSc</span>
+                        <div class="mod-desc">Inserción en el laboratorio: protocolos de matrices de colágeno, cultivo 3D, AFM, análisis de traction force microscopy. Define el proyecto de la Masterarbeit.</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Theory of Soft and Bio Matter (12-PHY-MWPTKM3)</span> <span class="badge wp">10 LP · Electivo MSc</span>
+                        <div class="mod-desc">Teorías de campo, integrales funcionales; modelos teóricos avanzados de mecánica celular (fluidos activos).</div>
+                    </div>
+                    <div class="mod">
+                        <span class="mod-name">Quantitative Systems Biophysics (12-PHY-MWPQSB)</span> <span class="badge wp">5 LP · Electivo MSc</span>
+                        <div class="mod-desc">Metabolismo, expresión génica, señalización, estocasticidad; conectar datos mecánicos con biología.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="semester">
+                <div class="semester-head">Semestre 10 (SS, 30 LP) — Masterarbeit</div>
+                <div class="semester-body">
+                    <div class="mod">
+                        <span class="mod-name">Masterarbeit + Verteidigung</span> <span class="badge tesis">30 LP · Tesis</span>
+                        <div class="mod-desc">23 semanas de investigación original en el grupo Mierke; defensa pública y puerta al doctorado.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <p style="margin-top: 32px;"><a href="../index.html" style="color: var(--accent); font-weight: 600;">← Volver al hub Plan Futuro</a></p>
+    </div>
+    <script>
+        function copyPlanToClipboard() {
+            var wrap = document.querySelector('.wrap');
+            var text = (wrap ? wrap.innerText : document.body.innerText) || '';
+            var title = document.querySelector('.hero h1');
+            if (title) text = title.textContent + '\n' + (document.querySelector('.hero p') ? document.querySelector('.hero p').textContent + '\n\n' : '') + text;
+            navigator.clipboard.writeText(text).then(function() {
+                var btn = document.getElementById('copy-plan-btn');
+                if (btn) { var t = btn.textContent; btn.textContent = 'Copiado'; setTimeout(function() { btn.textContent = t; }, 2000); }
+            }).catch(function() { alert('No se pudo copiar al portapapeles.'); });
+        }
+    </script>
+</body>
+</html>
